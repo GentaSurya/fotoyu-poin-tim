@@ -222,11 +222,12 @@
       </div>
     </div>
 
-    <div class="hint">Auto-refresh otomatis tiap 60 detik</div>
+    <div class="hint">Auto-refresh otomatis tiap 30 detik</div>
   </div>
 
   <script>
     const DATA_URL = "./data.json";
+    const INSTANT_GH_URL = "https://api.github.com/repos/GentaSurya/fotoyu-poin-tim/contents/data.json";
     const MONTHS = ['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
 
     function fmtYmd(ymd) {
@@ -251,14 +252,45 @@
       }[c]));
     }
 
-    async function loadData() {
+    async function fetchJsonStatic() {
+      const sep = DATA_URL.includes('?') ? '&' : '?';
+      const res = await fetch(DATA_URL + sep + 't=' + Date.now(), { cache: 'no-store' });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return await res.json();
+    }
+
+    async function fetchJsonInstant() {
+      if (!INSTANT_GH_URL) return null;
+      const res = await fetch(INSTANT_GH_URL + '?t=' + Date.now(), {
+        cache: 'no-store',
+        headers: { Accept: 'application/vnd.github.raw+json' },
+      });
+      if (!res.ok) return null;
+      return await res.json();
+    }
+
+    function pickNewest(a, b) {
+      if (!a) return b;
+      if (!b) return a;
+      const ta = Date.parse(a.updatedAt || '') || 0;
+      const tb = Date.parse(b.updatedAt || '') || 0;
+      return tb > ta ? b : a;
+    }
+
+    async function loadData(preferInstant) {
       const btn = document.getElementById('refreshBtn');
       btn.textContent = '...';
       try {
-        const sep = DATA_URL.includes('?') ? '&' : '?';
-        const res = await fetch(DATA_URL + sep + 't=' + Date.now(), { cache: 'no-store' });
-        if (!res.ok) throw new Error('HTTP ' + res.status);
-        const data = await res.json();
+        let data = null;
+        if (preferInstant && INSTANT_GH_URL) {
+          const [sRes, iRes] = await Promise.allSettled([fetchJsonStatic(), fetchJsonInstant()]);
+          const sData = sRes.status === 'fulfilled' ? sRes.value : null;
+          const iData = iRes.status === 'fulfilled' ? iRes.value : null;
+          data = pickNewest(sData, iData);
+          if (!data) throw new Error('Data tidak tersedia');
+        } else {
+          data = await fetchJsonStatic();
+        }
 
         document.getElementById('weekLabel').textContent =
           'Jum, ' + fmtYmd(data.weekStart) + ' – Kam, ' + fmtYmd(data.weekEnd);
@@ -290,15 +322,15 @@
         }
       } catch (err) {
         document.getElementById('tbody').innerHTML =
-          '<tr><td class="state-msg">Gagal memuat data (' + esc(err.message) + '). Coba klik Refresh.</td></tr>';
+          '<tr><td colspan="9" class="state-msg">Gagal memuat data (' + esc(err.message) + '). Coba klik Refresh.</td></tr>';
       } finally {
         btn.textContent = 'Refresh';
       }
     }
 
-    document.getElementById('refreshBtn').addEventListener('click', loadData);
-    loadData();
-    setInterval(loadData, 60000);
+    document.getElementById('refreshBtn').addEventListener('click', () => loadData(true));
+    loadData(true);
+    setInterval(() => loadData(false), 30000);
   </script>
 </body>
 </html>
