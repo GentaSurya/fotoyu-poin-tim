@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-01T07:50:17.886Z",
+  "updatedAt": "2026-12-01T08:20:32.350Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -47,11 +47,11 @@
         2,
         60,
         18,
-        13,
+        14,
         0,
         0
       ],
-      "totalPoints": 93
+      "totalPoints": 94
     },
     {
       "name": "ASEP",
@@ -73,11 +73,11 @@
         3,
         1,
         2,
-        0,
+        1,
         0,
         0
       ],
-      "totalPoints": 9
+      "totalPoints": 10
     },
     {
       "name": "FAISAL",
@@ -86,24 +86,24 @@
         3,
         6,
         3,
-        0,
+        3,
         0,
         0
       ],
-      "totalPoints": 14
+      "totalPoints": 17
     },
     {
       "name": "FENDI",
       "dailyPoints": [
         7,
         9,
-        44,
-        8,
-        4,
+        9,
+        2,
+        2,
         0,
         0
       ],
-      "totalPoints": 72
+      "totalPoints": 29
     },
     {
       "name": "FERMAN",
@@ -112,11 +112,11 @@
         2,
         26,
         11,
-        5,
+        6,
         0,
         0
       ],
-      "totalPoints": 47
+      "totalPoints": 48
     },
     {
       "name": "JUNI",
@@ -138,11 +138,11 @@
         13,
         21,
         7,
-        3,
+        5,
         0,
         0
       ],
-      "totalPoints": 48
+      "totalPoints": 50
     },
     {
       "name": "YUBI",
@@ -151,11 +151,11 @@
         4,
         14,
         7,
-        2,
+        3,
         0,
         0
       ],
-      "totalPoints": 31
+      "totalPoints": 32
     }
   ]
 }
