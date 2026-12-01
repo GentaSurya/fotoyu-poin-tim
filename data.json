@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-01T10:32:31.362Z",
+  "updatedAt": "2026-12-01T10:35:31.646Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -47,11 +47,11 @@
         2,
         60,
         18,
-        17,
+        19,
         0,
         0
       ],
-      "totalPoints": 97
+      "totalPoints": 99
     },
     {
       "name": "ASEP",
