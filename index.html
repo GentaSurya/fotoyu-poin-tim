@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#1a1b1e" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Poin Mingguan Tim</title>
+  <style>
+    :root {
+      --bg-window: #1a1b1e;
+      --bg-top: #212226;
+      --bg-chips: #17181b;
+      --bg-card: #25272c;
+      --border-subtle: #2c2e34;
+      --border-card: #2f323a;
+      --text-primary: #f3f4f6;
+      --text-muted: #9ca3af;
+      --text-dim: #6b7280;
+      --accent: #60a5fa;
+      --price: #86efac;
+      --ok-bg: #1b3326;
+      --ok-fg: #4ade80;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg-window);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      min-height: 100%;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 14px 12px 28px;
+    }
+    .header {
+      background: var(--bg-top);
+      border: 1px solid var(--border-card);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .title-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--ok-fg);
+      box-shadow: 0 0 8px rgba(74, 222, 128, 0.7);
+      flex-shrink: 0;
+    }
+    h1 {
+      font-size: 15px;
+      font-weight: 700;
+      margin: 0;
+      letter-spacing: -0.01em;
+    }
+    .week-badge {
+      margin-top: 4px;
+      font-size: 12px;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .meta-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .updated {
+      font-size: 11px;
+      color: var(--text-muted);
+      text-align: right;
+    }
+    .btn-refresh {
+      background: var(--bg-card);
+      color: var(--text-primary);
+      border: 1px solid var(--border-card);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-refresh:active { opacity: 0.75; }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-card);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .table-scroll {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    thead th {
+      background: var(--bg-chips);
+      color: var(--text-muted);
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 9px 7px;
+      border-bottom: 1px solid var(--border-subtle);
+      text-align: center;
+      white-space: nowrap;
+    }
+    thead th .sub {
+      display: block;
+      font-size: 9.5px;
+      font-weight: 500;
+      color: var(--text-dim);
+      text-transform: none;
+      margin-top: 1px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    thead th.col-name, tbody td.col-name {
+      text-align: left;
+      padding-left: 12px;
+      padding-right: 10px;
+      position: sticky;
+      left: 0;
+      z-index: 2;
+      white-space: nowrap;
+    }
+    thead th.col-name { background: var(--bg-chips); }
+    tbody td.col-name {
+      background: var(--bg-card);
+      font-weight: 600;
+      color: var(--text-primary);
+      border-right: 1px solid var(--border-subtle);
+    }
+    thead th.col-total, tbody td.col-total {
+      text-align: right;
+      padding-left: 10px;
+      padding-right: 12px;
+      position: sticky;
+      right: 0;
+      z-index: 2;
+      white-space: nowrap;
+    }
+    thead th.col-total {
+      background: var(--bg-chips);
+      color: var(--price);
+      border-left: 1px solid var(--border-subtle);
+    }
+    tbody td.col-total {
+      background: #1f2b25;
+      color: var(--price);
+      font-weight: 800;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      border-left: 1px solid var(--border-subtle);
+    }
+    tbody td {
+      padding: 10px 7px;
+      text-align: center;
+      border-bottom: 1px solid var(--border-subtle);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody td.zero {
+      color: #4b5563;
+      font-weight: 400;
+    }
+    .state-msg {
+      padding: 28px 16px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+    .hint {
+      margin-top: 10px;
+      text-align: center;
+      font-size: 10.5px;
+      color: var(--text-dim);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="header">
+      <div>
+        <div class="title-row">
+          <span class="live-dot"></span>
+          <h1>Poin Mingguan Tim</h1>
+        </div>
+        <div id="weekLabel" class="week-badge">Memuat periode...</div>
+      </div>
+      <div class="meta-right">
+        <div id="updatedAt" class="updated">-</div>
+        <button id="refreshBtn" class="btn-refresh" type="button">Refresh</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="table-scroll">
+        <table>
+          <thead id="thead"></thead>
+          <tbody id="tbody">
+            <tr><td class="state-msg">Memuat data poin...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="hint">Auto-refresh otomatis tiap 60 detik</div>
+  </div>
+
+  <script>
+    const DATA_URL = "./data.json";
+    const MONTHS = ['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
+
+    function fmtYmd(ymd) {
+      if (!ymd) return '-';
+      const p = ymd.split('-');
+      if (p.length !== 3) return ymd;
+      return parseInt(p[2], 10) + ' ' + (MONTHS[parseInt(p[1], 10) - 1] || p[1]) + ' ' + p[0];
+    }
+
+    function fmtUpdated(iso) {
+      if (!iso) return '-';
+      const d = new Date(iso);
+      if (isNaN(d.getTime())) return iso;
+      return 'Update: ' + d.toLocaleString('id-ID', {
+        day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit'
+      });
+    }
+
+    function esc(s) {
+      return String(s ?? '').replace(/[&<>"']/g, c => ({
+        '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+      }[c]));
+    }
+
+    async function loadData() {
+      const btn = document.getElementById('refreshBtn');
+      btn.textContent = '...';
+      try {
+        const sep = DATA_URL.includes('?') ? '&' : '?';
+        const res = await fetch(DATA_URL + sep + 't=' + Date.now(), { cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+
+        document.getElementById('weekLabel').textContent =
+          'Jum, ' + fmtYmd(data.weekStart) + ' – Kam, ' + fmtYmd(data.weekEnd);
+        document.getElementById('updatedAt').textContent = fmtUpdated(data.updatedAt);
+
+        const days = Array.isArray(data.days) ? data.days : [];
+        const rows = Array.isArray(data.rows) ? data.rows : [];
+
+        const headHtml =
+          '<tr>' +
+          '<th class="col-name">Nama</th>' +
+          days.map(d => '<th>' + esc(d.dayShort) + '<span class="sub">' + esc(d.dayLabel) + '</span></th>').join('') +
+          '<th class="col-total">Total</th>' +
+          '</tr>';
+        document.getElementById('thead').innerHTML = headHtml;
+
+        if (rows.length === 0) {
+          document.getElementById('tbody').innerHTML =
+            '<tr><td colspan="' + (days.length + 2) + '" class="state-msg">Belum ada data poin minggu ini.</td></tr>';
+        } else {
+          document.getElementById('tbody').innerHTML = rows.map(r => {
+            const pts = Array.isArray(r.dailyPoints) ? r.dailyPoints : [];
+            return '<tr>' +
+              '<td class="col-name">' + esc(r.name) + '</td>' +
+              pts.map(v => '<td class="' + (v > 0 ? '' : 'zero') + '">' + esc(v) + '</td>').join('') +
+              '<td class="col-total">' + esc(r.totalPoints) + '</td>' +
+              '</tr>';
+          }).join('');
+        }
+      } catch (err) {
+        document.getElementById('tbody').innerHTML =
+          '<tr><td class="state-msg">Gagal memuat data (' + esc(err.message) + '). Coba klik Refresh.</td></tr>';
+      } finally {
+        btn.textContent = 'Refresh';
+      }
+    }
+
+    document.getElementById('refreshBtn').addEventListener('click', loadData);
+    loadData();
+    setInterval(loadData, 60000);
+  </script>
+</body>
+</html>
