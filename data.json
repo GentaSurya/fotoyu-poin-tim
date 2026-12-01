@@ -1,161 +1,161 @@
 {
-  "weekStart": "2026-11-20",
-  "weekEnd": "2026-11-26",
-  "updatedAt": "2026-12-01T12:25:38.185Z",
+  "weekStart": "2026-11-13",
+  "weekEnd": "2026-11-19",
+  "updatedAt": "2026-12-01T12:26:02.578Z",
   "days": [
     {
-      "dateLocal": "2026-11-20",
+      "dateLocal": "2026-11-13",
       "dayShort": "Jum",
-      "dayLabel": "20 Nov"
+      "dayLabel": "13 Nov"
     },
     {
-      "dateLocal": "2026-11-21",
+      "dateLocal": "2026-11-14",
       "dayShort": "Sab",
-      "dayLabel": "21 Nov"
+      "dayLabel": "14 Nov"
     },
     {
-      "dateLocal": "2026-11-22",
+      "dateLocal": "2026-11-15",
       "dayShort": "Min",
-      "dayLabel": "22 Nov"
+      "dayLabel": "15 Nov"
     },
     {
-      "dateLocal": "2026-11-23",
+      "dateLocal": "2026-11-16",
       "dayShort": "Sen",
-      "dayLabel": "23 Nov"
+      "dayLabel": "16 Nov"
     },
     {
-      "dateLocal": "2026-11-24",
+      "dateLocal": "2026-11-17",
       "dayShort": "Sel",
-      "dayLabel": "24 Nov"
+      "dayLabel": "17 Nov"
     },
     {
-      "dateLocal": "2026-11-25",
+      "dateLocal": "2026-11-18",
       "dayShort": "Rab",
-      "dayLabel": "25 Nov"
+      "dayLabel": "18 Nov"
     },
     {
-      "dateLocal": "2026-11-26",
+      "dateLocal": "2026-11-19",
       "dayShort": "Kam",
-      "dayLabel": "26 Nov"
+      "dayLabel": "19 Nov"
     }
   ],
   "rows": [
     {
       "name": "ALDAN",
       "dailyPoints": [
-        7,
         2,
-        79,
-        9,
-        3,
+        2,
         6,
-        4
+        2,
+        0,
+        0,
+        1
       ],
-      "totalPoints": 110
+      "totalPoints": 13
     },
     {
       "name": "ASEP",
       "dailyPoints": [
+        2,
         1,
         5,
-        29,
-        13,
-        9,
-        8,
-        4
+        1,
+        0,
+        0,
+        2
       ],
-      "totalPoints": 69
+      "totalPoints": 11
     },
     {
       "name": "DARMA",
       "dailyPoints": [
         2,
-        9,
-        20,
-        9,
         1,
         4,
-        2
+        3,
+        0,
+        6,
+        3
       ],
-      "totalPoints": 47
+      "totalPoints": 19
     },
     {
       "name": "FAISAL",
       "dailyPoints": [
         1,
-        2,
-        22,
-        5,
-        1,
-        4,
-        2
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "totalPoints": 37
+      "totalPoints": 1
     },
     {
       "name": "FENDI",
       "dailyPoints": [
-        11,
-        20,
-        23,
-        4,
-        7,
-        7,
-        4
+        24,
+        17,
+        35,
+        16,
+        6,
+        6,
+        7
       ],
-      "totalPoints": 76
+      "totalPoints": 111
     },
     {
       "name": "FERMAN",
       "dailyPoints": [
-        3,
-        11,
-        41,
-        9,
-        1,
-        4,
-        1
+        10,
+        8,
+        35,
+        16,
+        29,
+        5,
+        3
       ],
-      "totalPoints": 70
+      "totalPoints": 106
     },
     {
       "name": "JUNI",
       "dailyPoints": [
+        4,
         3,
-        3,
-        89,
-        12,
-        3,
-        7,
-        2
+        1,
+        1,
+        0,
+        1,
+        0
       ],
-      "totalPoints": 119
+      "totalPoints": 10
     },
     {
       "name": "YONA",
       "dailyPoints": [
-        5,
-        5,
-        76,
-        20,
-        10,
-        11,
-        4
+        3,
+        1,
+        1,
+        0,
+        0,
+        7,
+        7
       ],
-      "totalPoints": 131
+      "totalPoints": 19
     },
     {
       "name": "YUBI",
       "dailyPoints": [
         1,
         3,
-        23,
-        13,
-        5,
-        5,
-        8
+        0,
+        2,
+        0,
+        1,
+        0
       ],
-      "totalPoints": 58
+      "totalPoints": 7
     }
   ]
 }
