@@ -150,10 +150,7 @@
     thead th.col-total, tbody td.col-total {
       text-align: right;
       padding-left: 10px;
-      padding-right: 12px;
-      position: sticky;
-      right: 0;
-      z-index: 2;
+      padding-right: 10px;
       white-space: nowrap;
     }
     thead th.col-total {
@@ -167,6 +164,30 @@
       font-weight: 800;
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
       border-left: 1px solid var(--border-subtle);
+    }
+    thead th.col-bonus, tbody td.col-bonus {
+      text-align: right;
+      padding-left: 8px;
+      padding-right: 12px;
+      white-space: nowrap;
+    }
+    thead th.col-bonus {
+      background: var(--bg-chips);
+      color: #fbbf24;
+      border-left: 1px solid var(--border-subtle);
+    }
+    tbody td.col-bonus {
+      background: #232018;
+      color: #fbbf24;
+      font-weight: 700;
+      font-size: 11.5px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      border-left: 1px solid var(--border-subtle);
+    }
+    tbody td.col-bonus.zero {
+      background: var(--bg-card);
+      color: #4b5563;
+      font-weight: 400;
     }
     tbody td {
       padding: 10px 7px;
@@ -186,6 +207,90 @@
       text-align: center;
       color: var(--text-muted);
       font-size: 13px;
+    }
+    .bonus-card {
+      margin-top: 12px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-card);
+      border-radius: 12px;
+      padding: 12px;
+    }
+    .bonus-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .bonus-header h2 {
+      font-size: 13px;
+      font-weight: 700;
+      color: #fbbf24;
+    }
+    .bonus-header span {
+      font-size: 10.5px;
+      color: var(--text-muted);
+    }
+    .tier-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .tier-item {
+      background: var(--bg-chips);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 9px 10px;
+    }
+    .tier-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .tier-target {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    .tier-prize {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--price);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .tier-steps {
+      margin-top: 6px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    .step-chip {
+      background: var(--bg-card);
+      border: 1px solid var(--border-card);
+      border-radius: 5px;
+      padding: 2px 6px;
+      font-size: 10.5px;
+      color: var(--text-muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .step-chip b {
+      color: var(--text-primary);
+    }
+    .step-chip.hl {
+      border-color: #2d543e;
+      background: #1b3326;
+      color: var(--price);
+    }
+    .step-chip.hl b {
+      color: var(--price);
+    }
+    .tier-note {
+      margin-top: 5px;
+      font-size: 11px;
+      color: var(--text-muted);
     }
     .hint {
       margin-top: 10px;
@@ -222,6 +327,49 @@
       </div>
     </div>
 
+    <div class="bonus-card">
+      <div class="bonus-header">
+        <h2>Tabel Bonus Mingguan</h2>
+        <span>Berdasarkan Total Poin (Jum–Kam)</span>
+      </div>
+      <div class="tier-list">
+        <div class="tier-item">
+          <div class="tier-top">
+            <span class="tier-target">Target 55 Poin</span>
+            <span class="tier-prize">Rp 100.000</span>
+          </div>
+          <div class="tier-steps">
+            <span class="step-chip"><b>52</b> = Rp 10rb</span>
+            <span class="step-chip"><b>53</b> = Rp 40rb</span>
+            <span class="step-chip"><b>54</b> = Rp 70rb</span>
+            <span class="step-chip hl"><b>55–83</b> = Rp 100rb</span>
+          </div>
+        </div>
+        <div class="tier-item">
+          <div class="tier-top">
+            <span class="tier-target">Target 90 Poin</span>
+            <span class="tier-prize">Rp 300.000</span>
+          </div>
+          <div class="tier-steps">
+            <span class="step-chip"><b>84</b> = Rp 120rb</span>
+            <span class="step-chip"><b>85</b> = Rp 150rb</span>
+            <span class="step-chip"><b>86</b> = Rp 180rb</span>
+            <span class="step-chip"><b>87</b> = Rp 210rb</span>
+            <span class="step-chip"><b>88</b> = Rp 240rb</span>
+            <span class="step-chip"><b>89</b> = Rp 270rb</span>
+            <span class="step-chip hl"><b>90–109</b> = Rp 300rb</span>
+          </div>
+        </div>
+        <div class="tier-item">
+          <div class="tier-top">
+            <span class="tier-target">Target 110 Poin</span>
+            <span class="tier-prize">Rp 400.000</span>
+          </div>
+          <div class="tier-note">Tidak ada nilai dekat — bonus Rp 400.000 hanya jika mencapai minimal <b>110 poin</b>.</div>
+        </div>
+      </div>
+    </div>
+
     <div class="hint">Auto-refresh otomatis tiap 30 detik</div>
   </div>
 
@@ -244,6 +392,21 @@
       return 'Update: ' + d.toLocaleString('id-ID', {
         day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit'
       });
+    }
+
+    function calcWorkerBonus(totalPoints) {
+      const pt = Math.floor(Number(totalPoints) || 0);
+      if (pt >= 110) return 400000;
+      if (pt >= 90) return 300000;
+      if (pt >= 84) return 300000 - (90 - pt) * 30000;
+      if (pt >= 55) return 100000;
+      if (pt >= 52) return 100000 - (55 - pt) * 30000;
+      return 0;
+    }
+
+    function fmtBonus(amount) {
+      if (!amount || amount <= 0) return '-';
+      return 'Rp ' + amount.toLocaleString('id-ID');
     }
 
     function esc(s) {
@@ -304,25 +467,28 @@
           '<th class="col-name">Nama</th>' +
           days.map(d => '<th>' + esc(d.dayShort) + '<span class="sub">' + esc(d.dayLabel) + '</span></th>').join('') +
           '<th class="col-total">Total</th>' +
+          '<th class="col-bonus">Bonus</th>' +
           '</tr>';
         document.getElementById('thead').innerHTML = headHtml;
 
         if (rows.length === 0) {
           document.getElementById('tbody').innerHTML =
-            '<tr><td colspan="' + (days.length + 2) + '" class="state-msg">Belum ada data poin minggu ini.</td></tr>';
+            '<tr><td colspan="' + (days.length + 3) + '" class="state-msg">Belum ada data poin minggu ini.</td></tr>';
         } else {
           document.getElementById('tbody').innerHTML = rows.map(r => {
             const pts = Array.isArray(r.dailyPoints) ? r.dailyPoints : [];
+            const bonus = calcWorkerBonus(r.totalPoints);
             return '<tr>' +
               '<td class="col-name">' + esc(r.name) + '</td>' +
               pts.map(v => '<td class="' + (v > 0 ? '' : 'zero') + '">' + esc(v) + '</td>').join('') +
               '<td class="col-total">' + esc(r.totalPoints) + '</td>' +
+              '<td class="col-bonus' + (bonus > 0 ? '' : ' zero') + '">' + esc(fmtBonus(bonus)) + '</td>' +
               '</tr>';
           }).join('');
         }
       } catch (err) {
         document.getElementById('tbody').innerHTML =
-          '<tr><td colspan="9" class="state-msg">Gagal memuat data (' + esc(err.message) + '). Coba klik Refresh.</td></tr>';
+          '<tr><td colspan="10" class="state-msg">Gagal memuat data (' + esc(err.message) + '). Coba klik Refresh.</td></tr>';
       } finally {
         btn.textContent = 'Refresh';
       }
