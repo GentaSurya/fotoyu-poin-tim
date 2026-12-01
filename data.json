@@ -1,0 +1,148 @@
+{
+  "weekStart": "2026-11-27",
+  "weekEnd": "2026-12-03",
+  "updatedAt": "2026-12-01T07:44:27.697Z",
+  "days": [
+    {
+      "dateLocal": "2026-11-27",
+      "dayShort": "Jum",
+      "dayLabel": "27 Nov"
+    },
+    {
+      "dateLocal": "2026-11-28",
+      "dayShort": "Sab",
+      "dayLabel": "28 Nov"
+    },
+    {
+      "dateLocal": "2026-11-29",
+      "dayShort": "Min",
+      "dayLabel": "29 Nov"
+    },
+    {
+      "dateLocal": "2026-11-30",
+      "dayShort": "Sen",
+      "dayLabel": "30 Nov"
+    },
+    {
+      "dateLocal": "2026-12-01",
+      "dayShort": "Sel",
+      "dayLabel": "1 Des"
+    },
+    {
+      "dateLocal": "2026-12-02",
+      "dayShort": "Rab",
+      "dayLabel": "2 Des"
+    },
+    {
+      "dateLocal": "2026-12-03",
+      "dayShort": "Kam",
+      "dayLabel": "3 Des"
+    }
+  ],
+  "rows": [
+    {
+      "name": "ALDAN",
+      "dailyPoints": [
+        0,
+        2,
+        60,
+        18,
+        13,
+        0,
+        0
+      ],
+      "totalPoints": 93
+    },
+    {
+      "name": "ASEP",
+      "dailyPoints": [
+        1,
+        0,
+        19,
+        8,
+        1,
+        0,
+        0
+      ],
+      "totalPoints": 29
+    },
+    {
+      "name": "DARMA",
+      "dailyPoints": [
+        3,
+        3,
+        1,
+        2,
+        0,
+        0,
+        0
+      ],
+      "totalPoints": 9
+    },
+    {
+      "name": "FAISAL",
+      "dailyPoints": [
+        2,
+        3,
+        6,
+        3,
+        0,
+        0,
+        0
+      ],
+      "totalPoints": 14
+    },
+    {
+      "name": "FENDI",
+      "dailyPoints": [
+        7,
+        9,
+        44,
+        8,
+        4,
+        0,
+        0
+      ],
+      "totalPoints": 72
+    },
+    {
+      "name": "FERMAN",
+      "dailyPoints": [
+        3,
+        2,
+        26,
+        11,
+        5,
+        0,
+        0
+      ],
+      "totalPoints": 47
+    },
+    {
+      "name": "YONA",
+      "dailyPoints": [
+        4,
+        13,
+        21,
+        7,
+        3,
+        0,
+        0
+      ],
+      "totalPoints": 48
+    },
+    {
+      "name": "YUBI",
+      "dailyPoints": [
+        4,
+        4,
+        14,
+        7,
+        2,
+        0,
+        0
+      ],
+      "totalPoints": 31
+    }
+  ]
+}
