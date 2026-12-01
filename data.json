@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-20",
   "weekEnd": "2026-11-26",
-  "updatedAt": "2026-12-01T12:25:13.249Z",
+  "updatedAt": "2026-12-01T12:25:38.185Z",
   "days": [
     {
       "dateLocal": "2026-11-20",
@@ -56,15 +56,15 @@
     {
       "name": "ASEP",
       "dailyPoints": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        4,
+        1,
+        5,
+        29,
+        13,
+        9,
+        8,
         4
       ],
-      "totalPoints": 8
+      "totalPoints": 69
     },
     {
       "name": "DARMA",
@@ -134,15 +134,15 @@
     {
       "name": "YONA",
       "dailyPoints": [
-        0,
-        0,
-        0,
-        3,
-        0,
-        7,
-        3
+        5,
+        5,
+        76,
+        20,
+        10,
+        11,
+        4
       ],
-      "totalPoints": 13
+      "totalPoints": 131
     },
     {
       "name": "YUBI",
