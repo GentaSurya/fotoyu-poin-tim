@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-02T00:09:49.677Z",
+  "updatedAt": "2026-12-02T00:12:49.579Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -139,10 +139,10 @@
         17,
         4,
         2,
-        0,
+        1,
         0
       ],
-      "totalPoints": 36
+      "totalPoints": 37
     },
     {
       "name": "YUBI",
