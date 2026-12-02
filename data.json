@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-02T13:47:37.658Z",
+  "updatedAt": "2026-12-02T13:48:11.964Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -1106,7 +1106,7 @@
         "YONA",
         "YUBI"
       ],
-      "code3": "ACE, FND, MAA, O2H, WIN, YBI",
+      "code3": "000, ACE, FND, MAA, O2H, WIN, YBI",
       "fototreeName": "Paket Sabtu Juli",
       "filename": "386 foto klaim",
       "status": "COMPLETED",
@@ -1140,7 +1140,7 @@
       "memberNames": [
         "FAISAL"
       ],
-      "code3": "FSL",
+      "code3": "000, FSL",
       "fototreeName": "Paket Selasa Juli",
       "filename": "37 foto klaim",
       "status": "COMPLETED",
