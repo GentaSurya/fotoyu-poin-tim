@@ -292,6 +292,170 @@
       font-size: 11px;
       color: var(--text-muted);
     }
+    .history-card {
+      margin-top: 12px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-card);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .history-head {
+      padding: 10px 12px;
+      background: var(--bg-top);
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .history-title {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    .history-cnt {
+      font-size: 10px;
+      color: var(--text-muted);
+      background: var(--bg-chips);
+      border: 1px solid var(--border-subtle);
+      border-radius: 5px;
+      padding: 2px 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .history-ctrls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .history-select {
+      background: var(--bg-chips);
+      color: var(--text-primary);
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      padding: 4px 7px;
+      font-size: 11px;
+      outline: none;
+      color-scheme: dark;
+    }
+    .pager {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--bg-chips);
+      border: 1px solid var(--border-subtle);
+      border-radius: 7px;
+      padding: 2px 4px;
+    }
+    .pager button {
+      border: none;
+      background: transparent;
+      color: var(--text-primary);
+      font-size: 13px;
+      font-weight: 700;
+      width: 24px;
+      height: 22px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .pager button:disabled { opacity: 0.3; cursor: default; }
+    .pager button:active:not(:disabled) { background: var(--bg-card); }
+    .pager span {
+      font-size: 10.5px;
+      color: var(--text-muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      padding: 0 4px;
+      white-space: nowrap;
+    }
+    .history-list { display: flex; flex-direction: column; }
+    .h-item {
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .h-item:last-child { border-bottom: none; }
+    .h-thumb {
+      width: 44px;
+      height: 44px;
+      border-radius: 7px;
+      background: var(--bg-chips);
+      border: 1px solid var(--border-card);
+      overflow: hidden;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+    .h-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .h-body { min-width: 0; flex: 1; }
+    .h-top { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; }
+    .h-name { font-size: 12px; font-weight: 700; color: var(--text-primary); }
+    .h-code {
+      font-size: 10px; font-weight: 700; padding: 1px 5px; border-radius: 4px;
+      background: var(--bg-chips); border: 1px solid var(--border-card);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: var(--text-primary);
+    }
+    .h-badge {
+      font-size: 9.5px; font-weight: 700; padding: 1px 5px; border-radius: 4px; border: 1px solid transparent;
+    }
+    .b-photo { background: #1c2838; border-color: #2e4868; color: #60a5fa; }
+    .b-video { background: #362b14; border-color: #5c481e; color: #fbbf24; }
+    .b-pkg { background: #2a1f36; border-color: #4c3566; color: #d8b4fe; }
+    .b-sls { background: #1b3326; border-color: #2d543e; color: #4ade80; }
+    .b-hr { background: #362b14; border-color: #5c481e; color: #fbbf24; }
+    .b-pnd { background: #1c2838; border-color: #2e4868; color: #60a5fa; }
+    .h-sub {
+      margin-top: 2px;
+      font-size: 10.5px;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .h-right { text-align: right; flex-shrink: 0; }
+    .h-pt {
+      font-size: 12px; font-weight: 800; color: var(--price);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .h-dt {
+      margin-top: 2px; font-size: 10px; color: var(--text-dim);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .history-foot {
+      padding: 8px 12px;
+      background: var(--bg-chips);
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 10.5px;
+      color: var(--text-muted);
+    }
+    .zoom-bg {
+      position: fixed; inset: 0; z-index: 60; background: rgba(0,0,0,0.82);
+      display: none; align-items: center; justify-content: center; padding: 16px;
+    }
+    .zoom-bg.show { display: flex; }
+    .zoom-box {
+      max-width: 420px; width: 100%; background: var(--bg-window);
+      border: 1px solid var(--border-card); border-radius: 12px; overflow: hidden;
+    }
+    .zoom-top {
+      padding: 8px 12px; background: var(--bg-top); border-bottom: 1px solid var(--border-subtle);
+      display: flex; align-items: center; justify-content: space-between; font-size: 12px;
+    }
+    .zoom-img { width: 100%; max-height: 62vh; object-fit: contain; display: block; background: #111214; }
+    .zoom-cap { padding: 8px 12px; font-size: 11px; color: var(--text-muted); display: flex; justify-content: space-between; gap: 8px; }
     .hint {
       margin-top: 10px;
       text-align: center;
@@ -370,7 +534,47 @@
       </div>
     </div>
 
+    <div class="history-card" id="historyCard">
+      <div class="history-head">
+        <div class="history-title">
+          <span>History Pembelian Poin</span>
+          <span class="history-cnt" id="historyCount">0</span>
+        </div>
+        <div class="history-ctrls">
+          <select id="historyFilter" class="history-select">
+            <option value="ALL">Semua Nama</option>
+          </select>
+          <div class="pager">
+            <button id="histPrev" type="button" aria-label="Sebelumnya">&lt;</button>
+            <span id="histPageInfo">1/1</span>
+            <button id="histNext" type="button" aria-label="Berikutnya">&gt;</button>
+          </div>
+        </div>
+      </div>
+      <div id="historyList" class="history-list">
+        <div class="state-msg">Memuat history...</div>
+      </div>
+      <div id="historyFoot" class="history-foot" style="display:none">
+        <span id="histRange">-</span>
+        <span style="font-size:10px;color:var(--text-dim)">Geser / klik &lt; &gt;</span>
+      </div>
+    </div>
+
     <div class="hint">Auto-refresh otomatis tiap 30 detik</div>
+  </div>
+
+  <div id="zoomBg" class="zoom-bg" onclick="closeZoom()">
+    <div class="zoom-box" onclick="event.stopPropagation()">
+      <div class="zoom-top">
+        <b id="zoomTitle">-</b>
+        <button class="btn-refresh" style="padding:3px 8px;font-size:11px" type="button" onclick="closeZoom()">Tutup</button>
+      </div>
+      <img id="zoomImg" class="zoom-img" src="" alt="Preview" />
+      <div class="zoom-cap">
+        <span id="zoomSub">-</span>
+        <b id="zoomPt" style="color:var(--price)">-</b>
+      </div>
+    </div>
   </div>
 
   <script>
@@ -440,6 +644,132 @@
       return tb > ta ? b : a;
     }
 
+    function fmtBuyDt(iso, fallbackYmd) {
+      const d = new Date(iso);
+      if (!isNaN(d.getTime())) {
+        return d.getDate() + ' ' + MONTHS[d.getMonth()] + ' ' +
+          String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0');
+      }
+      return fmtYmd(fallbackYmd);
+    }
+
+    const HIST_PAGE_SIZE = 10;
+    let allHistory = [];
+    let historyFilter = 'ALL';
+    let historyPage = 1;
+    let lastWheelAt = 0;
+    let touchStartX = 0;
+
+    function getFilteredHistory() {
+      if (historyFilter === 'ALL') return allHistory;
+      return allHistory.filter(h => Array.isArray(h.memberNames) && h.memberNames.includes(historyFilter));
+    }
+
+    window.openZoom = function(idx) {
+      const list = getFilteredHistory();
+      const item = list[idx];
+      if (!item || !item.thumbnailUrl) return;
+      document.getElementById('zoomTitle').textContent = (item.memberNames || []).join(', ') + ' · ' + (item.code3 || '');
+      document.getElementById('zoomImg').src = item.thumbnailUrl;
+      document.getElementById('zoomSub').textContent = (item.fototreeName || '-') + (item.filename ? ' · ' + item.filename : '');
+      document.getElementById('zoomPt').textContent = '+' + item.points + ' pt';
+      document.getElementById('zoomBg').className = 'zoom-bg show';
+    };
+    window.closeZoom = function() {
+      document.getElementById('zoomBg').className = 'zoom-bg';
+    };
+
+    function renderHistory() {
+      const filtered = getFilteredHistory();
+      const totalPages = Math.max(1, Math.ceil(filtered.length / HIST_PAGE_SIZE));
+      if (historyPage > totalPages) historyPage = totalPages;
+      if (historyPage < 1) historyPage = 1;
+      const start = (historyPage - 1) * HIST_PAGE_SIZE;
+      const slice = filtered.slice(start, start + HIST_PAGE_SIZE);
+
+      document.getElementById('historyCount').textContent = filtered.length + ' item';
+      document.getElementById('histPageInfo').textContent = historyPage + '/' + totalPages;
+      document.getElementById('histPrev').disabled = historyPage <= 1;
+      document.getElementById('histNext').disabled = historyPage >= totalPages;
+
+      const listEl = document.getElementById('historyList');
+      const footEl = document.getElementById('historyFoot');
+      if (slice.length === 0) {
+        listEl.innerHTML = '<div class="state-msg">Belum ada history poin minggu ini.</div>';
+        footEl.style.display = 'none';
+        return;
+      }
+
+      listEl.innerHTML = slice.map((h, i) => {
+        const globalIdx = start + i;
+        const typeCls = h.saleType === 'video' ? 'b-video' : (h.saleType === 'package' ? 'b-pkg' : 'b-photo');
+        const typeTxt = h.saleType === 'video' ? 'Video' : (h.saleType === 'package' ? 'Paket' : 'Foto');
+        const stCls = h.status === 'COMPLETED' ? 'b-sls' : (h.status === 'WAITING_HIRES' ? 'b-hr' : 'b-pnd');
+        const stTxt = h.status === 'COMPLETED' ? 'Sls' : (h.status === 'WAITING_HIRES' ? 'HR' : 'Pnd');
+        const thumbHtml = h.thumbnailUrl
+          ? '<div class="h-thumb" onclick="openZoom(' + globalIdx + ')"><img src="' + esc(h.thumbnailUrl) + '" loading="lazy" decoding="async" alt="" /></div>'
+          : '<div class="h-thumb">' + (h.saleType === 'video' ? 'VID' : (h.saleType === 'package' ? 'PKT' : 'IMG')) + '</div>';
+        const pkgRatio = (h.saleType === 'package' && h.poolPoints && h.participantCount)
+          ? '<span style="font-size:9.5px;color:#c084fc;font-weight:500"> (' + h.poolPoints + '÷' + h.participantCount + ')</span>'
+          : '';
+        return '<div class="h-item">' +
+          thumbHtml +
+          '<div class="h-body">' +
+            '<div class="h-top">' +
+              '<span class="h-name">' + esc((h.memberNames || []).join(', ')) + '</span>' +
+              '<span class="h-code">' + esc(h.code3) + '</span>' +
+              '<span class="h-badge ' + typeCls + '">' + typeTxt + '</span>' +
+              '<span class="h-badge ' + stCls + '">' + stTxt + '</span>' +
+            '</div>' +
+            '<div class="h-sub">' + esc(h.fototreeName || '-') + (h.filename ? ' · ' + esc(h.filename) : '') + '</div>' +
+          '</div>' +
+          '<div class="h-right">' +
+            '<div class="h-pt">+' + esc(h.points) + ' pt' + pkgRatio + '</div>' +
+            '<div class="h-dt">' + esc(fmtBuyDt(h.transactionDateIso, h.transactionDateLocal)) + '</div>' +
+          '</div>' +
+        '</div>';
+      }).join('');
+
+      footEl.style.display = totalPages > 1 ? 'flex' : 'none';
+      document.getElementById('histRange').textContent =
+        'Item ' + (start + 1) + '–' + Math.min(start + HIST_PAGE_SIZE, filtered.length) + ' dari ' + filtered.length;
+    }
+
+    function stepHistoryPage(delta) {
+      const totalPages = Math.max(1, Math.ceil(getFilteredHistory().length / HIST_PAGE_SIZE));
+      const next = Math.min(totalPages, Math.max(1, historyPage + delta));
+      if (next !== historyPage) {
+        historyPage = next;
+        renderHistory();
+      }
+    }
+
+    document.getElementById('histPrev').addEventListener('click', () => stepHistoryPage(-1));
+    document.getElementById('histNext').addEventListener('click', () => stepHistoryPage(1));
+    document.getElementById('historyFilter').addEventListener('change', (e) => {
+      historyFilter = e.target.value || 'ALL';
+      historyPage = 1;
+      renderHistory();
+    });
+    const histCardEl = document.getElementById('historyCard');
+    histCardEl.addEventListener('wheel', (e) => {
+      const d = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : (e.shiftKey ? e.deltaY : 0);
+      if (Math.abs(d) < 28) return;
+      const now = Date.now();
+      if (now - lastWheelAt < 320) return;
+      lastWheelAt = now;
+      stepHistoryPage(d > 0 ? 1 : -1);
+    }, { passive: true });
+    histCardEl.addEventListener('touchstart', (e) => {
+      if (e.touches && e.touches.length === 1) touchStartX = e.touches[0].clientX;
+    }, { passive: true });
+    histCardEl.addEventListener('touchend', (e) => {
+      if (!touchStartX || !e.changedTouches || !e.changedTouches.length) return;
+      const dx = e.changedTouches[0].clientX - touchStartX;
+      touchStartX = 0;
+      if (Math.abs(dx) > 55) stepHistoryPage(dx < 0 ? 1 : -1);
+    }, { passive: true });
+
     async function loadData(preferInstant) {
       const btn = document.getElementById('refreshBtn');
       btn.textContent = '...';
@@ -486,6 +816,14 @@
               '</tr>';
           }).join('');
         }
+
+        // Update History member filter dropdown + paginated list
+        const sel = document.getElementById('historyFilter');
+        const prevVal = historyFilter;
+        sel.innerHTML = '<option value="ALL">Semua Nama</option>' +
+          rows.map(r => '<option value="' + esc(r.name) + '"' + (prevVal === r.name ? ' selected' : '') + '>' + esc(r.name) + '</option>').join('');
+        allHistory = Array.isArray(data.history) ? data.history : [];
+        renderHistory();
       } catch (err) {
         document.getElementById('tbody').innerHTML =
           '<tr><td colspan="10" class="state-msg">Gagal memuat data (' + esc(err.message) + '). Coba klik Refresh.</td></tr>';
