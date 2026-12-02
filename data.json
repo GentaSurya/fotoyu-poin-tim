@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-02T13:59:59.722Z",
+  "updatedAt": "2026-12-02T14:12:08.917Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -48,10 +48,10 @@
         62,
         20,
         27,
-        14,
+        15,
         0
       ],
-      "totalPoints": 125
+      "totalPoints": 126
     },
     {
       "name": "ASEP",
@@ -159,6 +159,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:261202522827GznL:B9MLZxR38j7E37bLn5XDEmJzn2vy1l6a",
+      "transactionDateIso": "2026-12-02T14:00:06.583Z",
+      "transactionDateLocal": "2026-12-02",
+      "saleType": "photo",
+      "memberNames": [
+        "ALDAN"
+      ],
+      "code3": "ALD",
+      "fototreeName": "Purwokerto Village Run 2026",
+      "filename": "ALD_5096.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/LoibSdFRn8KJ2FmoxPZeezDLZKzuagPE4UiBqsFjy9g/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYjhkOGFiMThlZTUwMDAxNDY4NTk5LmpwZWc.webp",
+      "contentId": "B9MLZxR38j7E37bLn5XDEmJzn2vy1l6a"
+    },
     {
       "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:261202222186M3JN:XoPyW87aOA1k2je6rAYBk4MLg36vQBJz",
       "transactionDateIso": "2026-12-02T13:56:25.441Z",
