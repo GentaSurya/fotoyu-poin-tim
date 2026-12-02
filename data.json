@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-02T02:45:49.238Z",
+  "updatedAt": "2026-12-02T02:48:49.407Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -113,10 +113,10 @@
         28,
         13,
         13,
-        2,
+        3,
         0
       ],
-      "totalPoints": 61
+      "totalPoints": 62
     },
     {
       "name": "JUNI",
