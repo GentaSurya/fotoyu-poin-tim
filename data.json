@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-02T13:48:11.964Z",
+  "updatedAt": "2026-12-02T13:59:59.722Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -152,13 +152,29 @@
         14,
         7,
         3,
-        0,
+        1,
         0
       ],
-      "totalPoints": 32
+      "totalPoints": 33
     }
   ],
   "history": [
+    {
+      "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:261202222186M3JN:XoPyW87aOA1k2je6rAYBk4MLg36vQBJz",
+      "transactionDateIso": "2026-12-02T13:56:25.441Z",
+      "transactionDateLocal": "2026-12-02",
+      "saleType": "photo",
+      "memberNames": [
+        "YUBI"
+      ],
+      "code3": "YBI",
+      "fototreeName": "Paket Rabu Juli",
+      "filename": "YBI_2050.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/l3jMa3hhC17M9h5EAMNHkqY_r0HZtp7aa2tDq51gAtc/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZmZmNTAwODBhODAwMDAxNGY2MjZhLmpwZWc.webp",
+      "contentId": "XoPyW87aOA1k2je6rAYBk4MLg36vQBJz"
+    },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612028189iPP3s5:XoPyW87aOA1k2jeKAQ9ek4MLg36vQBJz",
       "transactionDateIso": "2026-12-02T13:09:08.387Z",
