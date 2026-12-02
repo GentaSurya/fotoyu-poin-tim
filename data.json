@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-02T02:36:49.266Z",
+  "updatedAt": "2026-12-02T02:39:49.192Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -87,10 +87,10 @@
         6,
         3,
         5,
-        1,
+        2,
         0
       ],
-      "totalPoints": 20
+      "totalPoints": 21
     },
     {
       "name": "FENDI",
