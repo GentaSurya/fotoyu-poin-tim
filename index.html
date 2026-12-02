@@ -213,30 +213,39 @@
       background: var(--bg-card);
       border: 1px solid var(--border-card);
       border-radius: 12px;
-      padding: 12px;
+      overflow: hidden;
     }
     .bonus-header {
+      padding: 10px 12px;
+      background: var(--bg-top);
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 8px;
-      margin-bottom: 10px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid var(--border-subtle);
+      cursor: pointer;
+      user-select: none;
     }
     .bonus-header h2 {
       font-size: 13px;
       font-weight: 700;
       color: #fbbf24;
+      display: flex;
+      align-items: center;
+      gap: 6px;
     }
     .bonus-header span {
       font-size: 10.5px;
       color: var(--text-muted);
     }
     .tier-list {
-      display: flex;
+      padding: 10px 12px 12px;
+      border-top: 1px solid var(--border-subtle);
+      display: none;
       flex-direction: column;
       gap: 8px;
+    }
+    .bonus-card.open .tier-list {
+      display: flex;
     }
     .tier-item {
       background: var(--bg-chips);
@@ -497,10 +506,10 @@
       </div>
     </div>
 
-    <div class="bonus-card">
-      <div class="bonus-header">
-        <h2>Tabel Bonus Mingguan</h2>
-        <span>Berdasarkan Total Poin (Jum–Kam)</span>
+    <div class="bonus-card" id="bonusCard">
+      <div class="bonus-header" onclick="toggleBonusCard()">
+        <h2><span id="bonusArrow">▸</span> Tabel Bonus Mingguan</h2>
+        <span id="bonusHint">Klik untuk buka</span>
       </div>
       <div class="tier-list">
         <div class="tier-item">
@@ -541,12 +550,13 @@
     </div>
 
     <div class="history-card" id="historyCard">
-      <div class="history-head">
+      <div class="history-head" style="cursor:pointer;user-select:none" onclick="toggleHistoryCard()">
         <div class="history-title">
+          <span id="historyArrow">▸</span>
           <span>History Pembelian Poin</span>
           <span class="history-cnt" id="historyCount">0</span>
         </div>
-        <div class="history-ctrls">
+        <div class="history-ctrls" id="historyCtrls" style="display:none" onclick="event.stopPropagation()">
           <select id="historyFilter" class="history-select">
             <option value="ALL">Semua Nama</option>
           </select>
@@ -556,17 +566,20 @@
             <button id="histNext" type="button" aria-label="Berikutnya">&gt;</button>
           </div>
         </div>
+        <span id="historyHint" style="font-size:10.5px;color:var(--text-muted)">Klik untuk buka</span>
       </div>
-      <div id="historyList" class="history-list">
-        <div class="state-msg">Memuat history...</div>
-      </div>
-      <div id="historyFoot" class="history-foot" style="display:none">
-        <span id="histRange">-</span>
-        <span style="font-size:10px;color:var(--text-dim)">Geser / klik &lt; &gt;</span>
+      <div id="historyBody" style="display:none">
+        <div id="historyList" class="history-list">
+          <div class="state-msg">Memuat history...</div>
+        </div>
+        <div id="historyFoot" class="history-foot" style="display:none">
+          <span id="histRange">-</span>
+          <span style="font-size:10px;color:var(--text-dim)">Geser / klik &lt; &gt;</span>
+        </div>
       </div>
     </div>
 
-    <div class="hint">Auto-refresh otomatis tiap 30 detik</div>
+    <div class="hint">Klik tombol Refresh di atas untuk memuat data terbaru</div>
   </div>
 
   <div id="zoomBg" class="zoom-bg" onclick="closeZoom()">
@@ -663,8 +676,25 @@
     let allHistory = [];
     let historyFilter = 'ALL';
     let historyPage = 1;
+    let historyOpen = false;
     let lastWheelAt = 0;
     let touchStartX = 0;
+
+    window.toggleBonusCard = function() {
+      const card = document.getElementById('bonusCard');
+      const open = card.classList.toggle('open');
+      document.getElementById('bonusArrow').textContent = open ? '▾' : '▸';
+      document.getElementById('bonusHint').textContent = open ? 'Tutup' : 'Klik untuk buka';
+    };
+
+    window.toggleHistoryCard = function() {
+      historyOpen = !historyOpen;
+      document.getElementById('historyArrow').textContent = historyOpen ? '▾' : '▸';
+      document.getElementById('historyBody').style.display = historyOpen ? 'block' : 'none';
+      document.getElementById('historyCtrls').style.display = historyOpen ? 'flex' : 'none';
+      document.getElementById('historyHint').style.display = historyOpen ? 'none' : 'inline';
+      if (historyOpen) renderHistory();
+    };
 
     function getFilteredHistory() {
       if (historyFilter === 'ALL') return allHistory;
@@ -706,6 +736,9 @@
       document.getElementById('histPrev').disabled = historyPage <= 1;
       document.getElementById('histNext').disabled = historyPage >= totalPages;
 
+      // Lazy-render DOM & thumbnails ONLY when dropdown is open (zero overhead while closed!)
+      if (!historyOpen) return;
+
       const listEl = document.getElementById('historyList');
       const footEl = document.getElementById('historyFoot');
       if (slice.length === 0) {
@@ -718,8 +751,6 @@
         const globalIdx = start + i;
         const typeCls = h.saleType === 'video' ? 'b-video' : (h.saleType === 'package' ? 'b-pkg' : 'b-photo');
         const typeTxt = h.saleType === 'video' ? 'Video' : (h.saleType === 'package' ? 'Paket' : 'Foto');
-        const stCls = h.status === 'COMPLETED' ? 'b-sls' : (h.status === 'WAITING_HIRES' ? 'b-hr' : 'b-pnd');
-        const stTxt = h.status === 'COMPLETED' ? 'Sls' : (h.status === 'WAITING_HIRES' ? 'HR' : 'Pnd');
         const playBadge = h.saleType === 'video' ? '<span class="h-play-tag">▶</span>' : '';
         let thumbHtml;
         if (h.thumbnailUrl) {
@@ -739,7 +770,6 @@
               '<span class="h-name">' + esc((h.memberNames || []).join(', ')) + '</span>' +
               '<span class="h-code">' + esc(h.code3) + '</span>' +
               '<span class="h-badge ' + typeCls + '">' + typeTxt + '</span>' +
-              '<span class="h-badge ' + stCls + '">' + stTxt + '</span>' +
             '</div>' +
             '<div class="h-sub">' + esc(h.fototreeName || '-') + (h.filename ? ' · ' + esc(h.filename) : '') + '</div>' +
           '</div>' +
@@ -854,7 +884,6 @@
 
     document.getElementById('refreshBtn').addEventListener('click', () => loadData(true));
     loadData(true);
-    setInterval(() => loadData(false), 30000);
   </script>
 </body>
 </html>
