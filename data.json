@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-02T13:37:41.275Z",
+  "updatedAt": "2026-12-02T13:43:14.173Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -1545,7 +1545,7 @@
       "code3": "SAA",
       "fototreeName": "AHY Run Bandung 2026",
       "filename": "SAA_5464.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Cacnq1Cj_ubBsvNCeKyNQ4dViDdoRACL75mTOkSbdTQ/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZGYyNTZmOTJiOTYwMDAxYWM5MTFkLmpwZWc.webp",
       "contentId": "PJrOWmn72KqkZ4qx5z5rGavbegDy6Ml8"
