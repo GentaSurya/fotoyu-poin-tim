@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-02T01:21:49.725Z",
+  "updatedAt": "2026-12-02T01:24:49.677Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -100,10 +100,10 @@
         9,
         2,
         4,
-        2,
+        3,
         0
       ],
-      "totalPoints": 33
+      "totalPoints": 34
     },
     {
       "name": "FERMAN",
