@@ -380,6 +380,7 @@
     }
     .h-item:last-child { border-bottom: none; }
     .h-thumb {
+      position: relative;
       width: 44px;
       height: 44px;
       border-radius: 7px;
@@ -395,7 +396,12 @@
       color: var(--text-muted);
       cursor: pointer;
     }
-    .h-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .h-thumb img, .h-thumb video { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .h-play-tag {
+      position: absolute; bottom: 2px; right: 2px;
+      background: rgba(0,0,0,0.75); color: #fbbf24;
+      font-size: 8px; font-weight: 800; padding: 1px 3px; border-radius: 3px; line-height: 1;
+    }
     .h-body { min-width: 0; flex: 1; }
     .h-top { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; }
     .h-name { font-size: 12px; font-weight: 700; color: var(--text-primary); }
@@ -569,7 +575,7 @@
         <b id="zoomTitle">-</b>
         <button class="btn-refresh" style="padding:3px 8px;font-size:11px" type="button" onclick="closeZoom()">Tutup</button>
       </div>
-      <img id="zoomImg" class="zoom-img" src="" alt="Preview" />
+      <div id="zoomMediaWrap" style="background:#111214"></div>
       <div class="zoom-cap">
         <span id="zoomSub">-</span>
         <b id="zoomPt" style="color:var(--price)">-</b>
@@ -668,15 +674,23 @@
     window.openZoom = function(idx) {
       const list = getFilteredHistory();
       const item = list[idx];
-      if (!item || !item.thumbnailUrl) return;
+      if (!item || (!item.thumbnailUrl && !item.mediaUrl)) return;
       document.getElementById('zoomTitle').textContent = (item.memberNames || []).join(', ') + ' · ' + (item.code3 || '');
-      document.getElementById('zoomImg').src = item.thumbnailUrl;
+      const wrap = document.getElementById('zoomMediaWrap');
+      if (item.saleType === 'video' && item.mediaUrl) {
+        wrap.innerHTML = '<video class="zoom-img" src="' + esc(item.mediaUrl) + '"' +
+          (item.thumbnailUrl ? ' poster="' + esc(item.thumbnailUrl) + '"' : '') +
+          ' controls playsinline muted preload="metadata"></video>';
+      } else if (item.thumbnailUrl) {
+        wrap.innerHTML = '<img class="zoom-img" src="' + esc(item.thumbnailUrl) + '" alt="Preview" />';
+      }
       document.getElementById('zoomSub').textContent = (item.fototreeName || '-') + (item.filename ? ' · ' + item.filename : '');
       document.getElementById('zoomPt').textContent = '+' + item.points + ' pt';
       document.getElementById('zoomBg').className = 'zoom-bg show';
     };
     window.closeZoom = function() {
       document.getElementById('zoomBg').className = 'zoom-bg';
+      document.getElementById('zoomMediaWrap').innerHTML = '';
     };
 
     function renderHistory() {
@@ -706,9 +720,15 @@
         const typeTxt = h.saleType === 'video' ? 'Video' : (h.saleType === 'package' ? 'Paket' : 'Foto');
         const stCls = h.status === 'COMPLETED' ? 'b-sls' : (h.status === 'WAITING_HIRES' ? 'b-hr' : 'b-pnd');
         const stTxt = h.status === 'COMPLETED' ? 'Sls' : (h.status === 'WAITING_HIRES' ? 'HR' : 'Pnd');
-        const thumbHtml = h.thumbnailUrl
-          ? '<div class="h-thumb" onclick="openZoom(' + globalIdx + ')"><img src="' + esc(h.thumbnailUrl) + '" loading="lazy" decoding="async" alt="" /></div>'
-          : '<div class="h-thumb">' + (h.saleType === 'video' ? 'VID' : (h.saleType === 'package' ? 'PKT' : 'IMG')) + '</div>';
+        const playBadge = h.saleType === 'video' ? '<span class="h-play-tag">▶</span>' : '';
+        let thumbHtml;
+        if (h.thumbnailUrl) {
+          thumbHtml = '<div class="h-thumb" onclick="openZoom(' + globalIdx + ')"><img src="' + esc(h.thumbnailUrl) + '" loading="lazy" decoding="async" alt="" onerror="this.style.display=\'none\'" />' + playBadge + '</div>';
+        } else if (h.saleType === 'video' && h.mediaUrl) {
+          thumbHtml = '<div class="h-thumb" onclick="openZoom(' + globalIdx + ')"><video src="' + esc(h.mediaUrl) + '#t=0.5" muted playsinline preload="metadata"></video>' + playBadge + '</div>';
+        } else {
+          thumbHtml = '<div class="h-thumb">' + (h.saleType === 'video' ? '▶ VID' : (h.saleType === 'package' ? 'PKT' : 'IMG')) + '</div>';
+        }
         const pkgRatio = (h.saleType === 'package' && h.poolPoints && h.participantCount)
           ? '<span style="font-size:9.5px;color:#c084fc;font-weight:500"> (' + h.poolPoints + '÷' + h.participantCount + ')</span>'
           : '';
