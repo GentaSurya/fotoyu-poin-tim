@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-03T12:05:37.842Z",
+  "updatedAt": "2026-12-03T12:13:34.836Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -140,9 +140,9 @@
         4,
         2,
         4,
-        5
+        6
       ],
-      "totalPoints": 45
+      "totalPoints": 46
     },
     {
       "name": "YUBI",
@@ -159,6 +159,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:26120312523vUggY:gM1YO8Lo3nVGb3nN7AdKwx50lbAdXQRv",
+      "transactionDateIso": "2026-12-03T12:10:45.670Z",
+      "transactionDateLocal": "2026-12-03",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "Paket Kamis Juni",
+      "filename": "WIN_0482.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/L6seaivQHVH3w2S62e_SIAjKOSdaZICgMntcHhjosV0/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMTQ1OGY5ZDAyZDIwMDAxNmQyYjNhLmpwZWc.webp",
+      "contentId": "gM1YO8Lo3nVGb3nN7AdKwx50lbAdXQRv"
+    },
     {
       "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612039565abkW2I:Zred57vjp8BGXgDozPxWEDNA29LM0xal",
       "transactionDateIso": "2026-12-03T11:57:58.906Z",
@@ -1404,7 +1420,7 @@
       "code3": "ALD",
       "fototreeName": "Paket Rabu Juli",
       "filename": "ALD_7205.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/F99RWo7VUn3wkzACgPRHauGDGWdsV0I-5TYFVXfloI0/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZWM2YWMyOWZkNDkwMDAxNWQ3OGQ3LmpwZWc.webp",
       "contentId": "qR3pDjnZbyaPwr6N6nLnwW0NJ6Lr9lBo"
