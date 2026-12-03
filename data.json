@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-03T01:34:08.434Z",
+  "updatedAt": "2026-12-03T01:34:37.984Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -123,13 +123,13 @@
       "dailyPoints": [
         9,
         15,
-        55,
-        21,
+        20,
         8,
-        10,
-        3
+        2,
+        4,
+        2
       ],
-      "totalPoints": 121
+      "totalPoints": 60
     },
     {
       "name": "YONA",
@@ -190,22 +190,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Ti3FKRARMHdyhZ8VapsWwfvOz1D7SQA65lkDpyVBWiU/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMGFjZjg2NjI4ZjAwMDAxNGFiODVmLmpwZWc.webp",
       "contentId": "lWp53ja72QZkvpJqLP9qG9KoM1PXyNAg"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612034195HaOVxk:lWp53ja72QZkvpJ94yJAG9KoM1PXyNAg",
-      "transactionDateIso": "2026-12-03T00:46:22.416Z",
-      "transactionDateLocal": "2026-12-03",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_6620.JPG",
-      "status": "WAITING_HIRES",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Cmc0GHC2Ocbdn3V97OPHyPbquf-ZmLsGCyc-Cg5JBpE/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYmFiNjI2NjI4ZjAwMDAxMDE1ZmZlLmpwZWc.webp",
-      "contentId": "lWp53ja72QZkvpJ94yJAG9KoM1PXyNAg"
     },
     {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:26120352981to3aJ:a1vg0n4YxAKkP17Bb0vdERdBZeMNPQLJ",
@@ -608,54 +592,6 @@
       "contentId": "PJrOWmn72KqkZ4qDzqLqGavbegDy6Ml8"
     },
     {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612020931NfcZKy:qAlL0yW384VEaLoKxLYDkYZB5dKRz6e1",
-      "transactionDateIso": "2026-12-02T06:57:28.239Z",
-      "transactionDateLocal": "2026-12-02",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_4514.JPG",
-      "status": "PENDING",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/MGUWJYNaVQ4rQueccuA2HURQpTAoAZe8S08KXSTXqlo/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZmNhODBhYTMwNDIwMDAxMWViMDAwLmpwZWc.webp",
-      "contentId": "qAlL0yW384VEaLoKxLYDkYZB5dKRz6e1"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612023758bEV028:VbJK6MPQD4eG1x7oznBxEdj9mlOR3yoL",
-      "transactionDateIso": "2026-12-02T06:38:57.385Z",
-      "transactionDateLocal": "2026-12-02",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_0056.JPG",
-      "status": "PENDING",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/RvvRD3hNh85xU7jLRZuxa6JgfXEkVIZsCt5zKfAY5Pk/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZmNhN2UyOWZkNDkwMDAxNmQ0NjlmLmpwZWc.webp",
-      "contentId": "VbJK6MPQD4eG1x7oznBxEdj9mlOR3yoL"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612021463DmPYTh:gM1YO8Lo3nVGb3nxxQVKwx50lbAdXQRv",
-      "transactionDateIso": "2026-12-02T06:11:38.400Z",
-      "transactionDateLocal": "2026-12-02",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_7572.JPG",
-      "status": "PENDING",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/xJdoxXEbZAcFK0uJo45yT8rDxT8WMIl4fe4zFuUaG-c/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZmNhN2EwODBhODAwMDAxNDY2N2YwLmpwZWc.webp",
-      "contentId": "gM1YO8Lo3nVGb3nxxQVKwx50lbAdXQRv"
-    },
-    {
       "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612029382tagthn:onVBMrDJ9XQw50jdaoYvGpj6d7ZgWP20",
       "transactionDateIso": "2026-12-02T04:51:34.077Z",
       "transactionDateLocal": "2026-12-02",
@@ -670,22 +606,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/HOm5xk0mOVdSvisAQ2SFfJCH2Y0YFnECSNm1Ti5lXms/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZmNhNzVmOTM4N2QwMDAxOGJhOWIzLmpwZWc.webp",
       "contentId": "onVBMrDJ9XQw50jdaoYvGpj6d7ZgWP20"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612029458q3L6eT:7mnMVX8o2Aak4QW6mxMpE6p54ZY3zbQJ",
-      "transactionDateIso": "2026-12-02T03:39:39.498Z",
-      "transactionDateLocal": "2026-12-02",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_4410.JPG",
-      "status": "PENDING",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/fCIONtNvr5oGg0aamrjrBBEzOftUYH2ycI4QnqXwW7s/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZmNhNzJhYTMwNDIwMDAxMWVhZmZmLmpwZWc.webp",
-      "contentId": "7mnMVX8o2Aak4QW6mxMpE6p54ZY3zbQJ"
     },
     {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612023020faTonV:QB420VWgMpdEL17QmYvQGAvyoY5K18qO",
@@ -1010,38 +930,6 @@
       "contentId": "B9MLZxR38j7E37bzDpobEmJzn2vy1l6a"
     },
     {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612016768zgqVqY:5mgZbM0DyoWGQPnYAYKZEn4Bap2N8P3Q",
-      "transactionDateIso": "2026-12-01T23:31:30.605Z",
-      "transactionDateLocal": "2026-12-02",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_1344.JPG",
-      "status": "PENDING",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/i44WlsxjUyGc_W3OGrDcKT9qT8cVcljGgwzl5HkOBLw/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZmNhNmU5ZDAyZDIwMDAxNDM5NzI1LmpwZWc.webp",
-      "contentId": "5mgZbM0DyoWGQPnYAYKZEn4Bap2N8P3Q"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612016803MDZuFF:Zred57vjp8BGXgDMO4onEDNA29LM0xal",
-      "transactionDateIso": "2026-12-01T22:33:31.339Z",
-      "transactionDateLocal": "2026-12-02",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_0077.JPG",
-      "status": "PENDING",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/kREtiBoDiA_d3NsBZxG2A-TQxXMXU7xev95kyxzqe6I/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZmNhNmM5ZDAyZDIwMDAxNDM5NzI0LmpwZWc.webp",
-      "contentId": "Zred57vjp8BGXgDMO4onEDNA29LM0xal"
-    },
-    {
       "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612010464ANKLo4:3bJnYWrvK6OEJ46yNYnlwlmaVBxXZqjz",
       "transactionDateIso": "2026-12-01T15:39:25.429Z",
       "transactionDateLocal": "2026-12-01",
@@ -1250,22 +1138,6 @@
       "contentId": "QB420VWgMpdEL176Wq9PGAvyoY5K18qO"
     },
     {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612017842RirpPD:Rq71Qovb0eAkN6oMZ45akjp2WdDBym9O",
-      "transactionDateIso": "2026-12-01T10:29:16.806Z",
-      "transactionDateLocal": "2026-12-01",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_6269.JPG",
-      "status": "PENDING",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/nkmfThyp9_vIs7yZ0loKUCAKbQqO9HJaHmxKwtU_y_M/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZWQwNzRhYTMwNDIwMDAxMGJhYmVkLmpwZWc.webp",
-      "contentId": "Rq71Qovb0eAkN6oMZ45akjp2WdDBym9O"
-    },
-    {
       "id": "pkg:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612013596i62Ks5:pkg",
       "transactionDateIso": "2026-12-01T10:24:54.840Z",
       "transactionDateLocal": "2026-12-01",
@@ -1413,54 +1285,6 @@
       "contentId": "XbPKvmL0Nx4Gp19n1mLWw679WVrMaRBD"
     },
     {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:26120112599tIr4e:R3pDjnZbyaPwroLMz216kW0NJ6Lr9lBo",
-      "transactionDateIso": "2026-12-01T06:19:47.891Z",
-      "transactionDateLocal": "2026-12-01",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_0404.JPG",
-      "status": "PENDING",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/8nEtzKQyS33KypkTC6bBApT6KQGtrHvyx06hSIn6qhY/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZWQwNmU2NjI4ZjAwMDAxMmE5MGYwLmpwZWc.webp",
-      "contentId": "R3pDjnZbyaPwroLMz216kW0NJ6Lr9lBo"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:26120145016rHqqQ:Z0AjWQoxgbOExZDpAZBywmzpV8qeY6lP",
-      "transactionDateIso": "2026-12-01T05:58:22.072Z",
-      "transactionDateLocal": "2026-12-01",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_5732.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/aywkDNsYpnCH_Uikeo0A1YUvsURr7PRi8qeMynGqJy4/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZWQwNmY5ZDAyZDIwMDAxMzE1YzNlLmpwZWc.webp",
-      "contentId": "Z0AjWQoxgbOExZDpAZBywmzpV8qeY6lP"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:26120145016rHqqQ:QyPgMRXZq6NwzO8yzOlYk59K7zWYan2V",
-      "transactionDateIso": "2026-12-01T05:58:22.072Z",
-      "transactionDateLocal": "2026-12-01",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_5736.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/bTHPmOvvxaripWSKIuCQu5rjGnCTnrPEyLc6_ynqW5U/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZWQwNzEwODBhODAwMDAxMzM5YWVmLmpwZWc.webp",
-      "contentId": "QyPgMRXZq6NwzO8yzOlYk59K7zWYan2V"
-    },
-    {
       "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612010734ZYXl3s:QB420VWgMpdEL176dabzGAvyoY5K18qO",
       "transactionDateIso": "2026-12-01T05:55:39.491Z",
       "transactionDateLocal": "2026-12-01",
@@ -1475,22 +1299,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/iU3gyCwQffVPvNALTtL_m7Asa5cOKi9jjyl5gKtpQ-4/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZTZhZWJmOTJiOTYwMDAxYmEwNTJkLmpwZWc.webp",
       "contentId": "QB420VWgMpdEL176dabzGAvyoY5K18qO"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612011823NT8rVA:Zred57vjp8BGXgDW928QEDNA29LM0xal",
-      "transactionDateIso": "2026-12-01T05:38:26.448Z",
-      "transactionDateLocal": "2026-12-01",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_0267.JPG",
-      "status": "PENDING",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/iEuhuctdFEKhN1nBc9nmxK4QhvD5QaMAjMizTGb1VT4/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZWQwNjJmOTM4N2QwMDAxNzkzZDk0LmpwZWc.webp",
-      "contentId": "Zred57vjp8BGXgDW928QEDNA29LM0xal"
     },
     {
       "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612011048uegJL2:QyPgMRXZq6NwzO8WQ9YVk59K7zWYan2V",
@@ -1693,22 +1501,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/p64k14DqpH6qFO4vs4buwFsZhZImqSbcWuWlJuNNR2k/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZTMxYzRiZDJmNDEwMDAxNGUzYmZhLmpwZWc.webp",
       "contentId": "qPW7AgNKav4wWbn2qVK0GX2mndozRe93"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612014836M8E3Xc:Od4xMa526o0Ggz95r54oEDy9mQjWZ8Ye",
-      "transactionDateIso": "2026-12-01T01:37:02.571Z",
-      "transactionDateLocal": "2026-12-01",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_6560.JPG",
-      "status": "PENDING",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Sm6G9V54N-HqJNRjcNdHhtehT66J83bAT8_aMZrnP7s/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZTQ3YTk5ZDAyZDIwMDAxMWZiOWI5LmpwZWc.webp",
-      "contentId": "Od4xMa526o0Ggz95r54oEDy9mQjWZ8Ye"
     },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612017225MVnILX:aBgl14JvxKOw0XDjvPmLwyPZeYjN7bp0",
@@ -1983,22 +1775,6 @@
       "contentId": "XOlBnJYA0dKEnRODx6gdEmaZ34pz1PxM"
     },
     {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:26113059508Ys4NH:4zZoAOgp3YxwRDO5p5poENyvDWKLVJ1R",
-      "transactionDateIso": "2026-11-30T15:29:42.935Z",
-      "transactionDateLocal": "2026-11-30",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_2633.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/krSqThuBNdcuCGO8Bn_Et5WgZboLDe6lOsQqdkJCH48/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZTQ3YTdmOTM4N2QwMDAxNjg5MmRhLmpwZWc.webp",
-      "contentId": "4zZoAOgp3YxwRDO5p5poENyvDWKLVJ1R"
-    },
-    {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2611306977oBIexj:XbPKvmL0Nx4Gp19595m9w679WVrMaRBD",
       "transactionDateIso": "2026-11-30T15:09:39.709Z",
       "transactionDateLocal": "2026-11-30",
@@ -2029,22 +1805,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/MHEeu_o6pBTXkANlwGUQzyVxnHdijDPXU1akA4DbIIY/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZGY0Y2FhYTMwNDIwMDAxZWQ5MzQyLmpwZWc.webp",
       "contentId": "B9MLZxR38j7E37ml4KV6EmJzn2vy1l6a"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611301904kSMvff:RyWeJMQlqOdkDjg1aDaoG4m2n5xB806N",
-      "transactionDateIso": "2026-11-30T14:40:11.807Z",
-      "transactionDateLocal": "2026-11-30",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_6313.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ZqRRpY8ZDjzCRyt9t2NiysVjDeTuY6qbQP0t6KNFdfw/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZTQ3YThmOTJiOTYwMDAxYjliZGJhLmpwZWc.webp",
-      "contentId": "RyWeJMQlqOdkDjg1aDaoG4m2n5xB806N"
     },
     {
       "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2611302035Jkbg30:r6v4DPWYO5gkAnK1eZOlEa7mx9KoZpbe",
@@ -2093,22 +1853,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/8VzdKQZapRKM6kYan2pGQmCbyxOmUlCGGJaqWm1uxD8/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZDhhMmI5ZDAyZDIwMDAxMTE5MDQzLmpwZWc.webp",
       "contentId": "xa0V4y19jnKwKr7LdqvQG5dXDbZWo7lY"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611301697d95yt3:4yMZBN7lojWke49P9e7ewzrR3mbgAQ5O",
-      "transactionDateIso": "2026-11-30T13:54:42.188Z",
-      "transactionDateLocal": "2026-11-30",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_5773.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/8IgIVvhvQDkOHk9idQ5PSlQjNKPnPtQV7CXy1jmoN7A/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZTQ3YTdmOTM4N2QwMDAxNjg5MmRiLmpwZWc.webp",
-      "contentId": "4yMZBN7lojWke49P9e7ewzrR3mbgAQ5O"
     },
     {
       "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:2611307689MuRyqV:5xLOdKvo49aEBYxbXRA4k0n6BJVQjqWY",
@@ -2447,22 +2191,6 @@
       "contentId": "a1vg0n4YxAKkP178Lz9VERdBZeMNPQLJ"
     },
     {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:26113076206HiyZE:PJrOWmn72KqkZ4qY1jprGavbegDy6Ml8",
-      "transactionDateIso": "2026-11-30T08:28:13.260Z",
-      "transactionDateLocal": "2026-11-30",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_5532.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/criyrXkDWL-PbF2_eX-2CNOz7kdesQmdxf-49cB87pU/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZDNhNDEwODBhODAwMDAxMDg2MWI0LmpwZWc.webp",
-      "contentId": "PJrOWmn72KqkZ4qY1jprGavbegDy6Ml8"
-    },
-    {
       "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2611300341dkgCzM:Rq71Qovb0eAkN6o1P65mkjp2WdDBym9O",
       "transactionDateIso": "2026-11-30T08:24:47.184Z",
       "transactionDateLocal": "2026-11-30",
@@ -2509,38 +2237,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/0BSp_UvGJ6yVic5x1s1_adsmxtE6rvWc7m812ndstQ8/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZDJiNTk5ZDAyZDIwMDAxMDU4YzgxLmpwZWc.webp",
       "contentId": "ngZPDrmL1yVGON7VK9YpEaqXAYQboOJp"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611303340GHhiCc:aBgl14JvxKOw0X4ZNXB8wyPZeYjN7bp0",
-      "transactionDateIso": "2026-11-30T07:26:14.964Z",
-      "transactionDateLocal": "2026-11-30",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_6525.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ebvCwon5FGd_W3q1Jf9o0X_mnDD4-G07-_X2xzndl9s/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZDNhNDlmOTM4N2QwMDAxNGVmNDlkLmpwZWc.webp",
-      "contentId": "aBgl14JvxKOw0X4ZNXB8wyPZeYjN7bp0"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611306019zzOFLn:blZMQPLq4mnkdlyW2JP9kjrzK5Nx3BA1",
-      "transactionDateIso": "2026-11-30T07:08:09.046773Z",
-      "transactionDateLocal": "2026-11-30",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_1812.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/2kmdVKQ4d4hDiqqU5YwXAU2qf0mbalfHqojcOzSmEUg/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZDNhMWQ5ZDAyZDIwMDAxMDVhOGFkLmpwZWc.webp",
-      "contentId": "blZMQPLq4mnkdlyW2JP9kjrzK5Nx3BA1"
     },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2611305840bi51bw:LJjYmA6odDbElb94e8MVwpRvxzK8OPgQ",
@@ -2605,22 +2301,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/I2QpJ1I8HotGRZxOvLUUWbuToGcMHKm6kmmJT0LNl9g/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZDJlMWZiZDJmNDEwMDAxM2FmOTk3LmpwZWc.webp",
       "contentId": "Z0AjWQoxgbOExZD3OPWBwmzpV8qeY6lP"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611305899RqeEtB:VbJK6MPQD4eG1x7o6NMOEdj9mlOR3yoL",
-      "transactionDateIso": "2026-11-30T06:07:15.648Z",
-      "transactionDateLocal": "2026-11-30",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_2963.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/fUMj7VCxaBq1brc2y3lJR_8ZiED4C60AhjRcJJ5qYTo/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZDNhMjMyOWZkNDkwMDAxM2ZkN2FmLmpwZWc.webp",
-      "contentId": "VbJK6MPQD4eG1x7o6NMOEdj9mlOR3yoL"
     },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2611304310BWW78o:6yZDMYRevzbE9QLRLBRYE1W4x2gAqXO9",
@@ -2895,22 +2575,6 @@
       "contentId": "xa0V4y19jnKwKr7pWMOVG5dXDbZWo7lY"
     },
     {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:26113073042BGb2c:nbAW2zjK6gVGyAdMYKxXG0RL8O1o94p7",
-      "transactionDateIso": "2026-11-30T01:49:45.116996Z",
-      "transactionDateLocal": "2026-11-30",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_3725.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/9yum42BtK7kLFzuwoIrsF7yDV1RE4blqZrG_1zELEk4/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZDNhMjcwODBhODAwMDAxMDg2MTM5LmpwZWc.webp",
-      "contentId": "nbAW2zjK6gVGyAdMYKxXG0RL8O1o94p7"
-    },
-    {
       "id": "pkg:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2611309266JBF3Ym:pkg",
       "transactionDateIso": "2026-11-30T01:48:30.702278Z",
       "transactionDateLocal": "2026-11-30",
@@ -2928,22 +2592,6 @@
       "participantCount": 2,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/yNyIfVVtos72IbWhFENmlzscj8GSJX3YrTFG9Z6iUGc/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZGYzYTVmOTJiOTYwMDAxYWM5MTMwLmpwZWc.webp",
       "contentId": "4zZoAOgp3YxwRDONpLMDENyvDWKLVJ1R"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611301300a2Wjuk:N4Oz2gq8LdxEVZl1jgM4EPYBvXj1K3oV",
-      "transactionDateIso": "2026-11-30T01:46:28.119Z",
-      "transactionDateLocal": "2026-11-30",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_2283.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/evWh3nOpdODwENmnPnhCa5776vw6Brpm5dzKl1njYIM/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZDNhMjBiZDJmNDEwMDAxM2IwYzNhLmpwZWc.webp",
-      "contentId": "N4Oz2gq8LdxEVZl1jgM4EPYBvXj1K3oV"
     },
     {
       "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611309089twzwVd:xa0V4y19jnKwKr7vo92vG5dXDbZWo7lY",
@@ -3042,22 +2690,6 @@
       "contentId": "aBgl14JvxKOw0X4X6Wy5wyPZeYjN7bp0"
     },
     {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611305438xuT3xj:qAlL0yW384VEaLoKByXbkYZB5dKRz6e1",
-      "transactionDateIso": "2026-11-30T00:33:53.383Z",
-      "transactionDateLocal": "2026-11-30",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_5432.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ln2Bo6WO2UPZ-QHRv1Zp6bI35MKYmwbX3KcvY6xX9i4/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZDNhNDBiZDJmNDEwMDAxM2IwYzg2LmpwZWc.webp",
-      "contentId": "qAlL0yW384VEaLoKByXbkYZB5dKRz6e1"
-    },
-    {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2611307324nOJWmP:XOlBnJYA0dKEnROPP2R6EmaZ34pz1PxM",
       "transactionDateIso": "2026-11-30T00:30:53.747Z",
       "transactionDateLocal": "2026-11-30",
@@ -3072,38 +2704,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/bZUWV6pGk7-P93cljpCbgjm0o2fN23bUePxolQ8tFKY/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZDJiM2FmOTJiOTYwMDAxOWY1YWNiLmpwZWc.webp",
       "contentId": "XOlBnJYA0dKEnROPP2R6EmaZ34pz1PxM"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611305936j52aOc:XOlBnJYA0dKEnROybL1eEmaZ34pz1PxM",
-      "transactionDateIso": "2026-11-30T00:15:18.918Z",
-      "transactionDateLocal": "2026-11-30",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_6086.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ph40ts7QdgZMOQakfP7rv7oVNlkgJwEj8QmAwFIF6N0/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZDNhNDYwODBhODAwMDAxMDg2MWJiLmpwZWc.webp",
-      "contentId": "XOlBnJYA0dKEnROybL1eEmaZ34pz1PxM"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611306929qBtw2k:gM1YO8Lo3nVGb3negxJXwx50lbAdXQRv",
-      "transactionDateIso": "2026-11-30T00:01:53.253556Z",
-      "transactionDateLocal": "2026-11-30",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_1366.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/a5Fvh1Sy9TcPf9KxQkyhYU56NJ12caXMR4eq6tpjmMM/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZDNhMWE5ZDAyZDIwMDAxMDVhODgwLmpwZWc.webp",
-      "contentId": "gM1YO8Lo3nVGb3negxJXwx50lbAdXQRv"
     },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:26112987467dCF0p:XbPKvmL0Nx4Gp195aygJw679WVrMaRBD",
@@ -3154,22 +2754,6 @@
       "contentId": "r6v4DPWYO5gkAnKXxZW8Ea7mx9KoZpbe"
     },
     {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611299124LkZ4jV:5xLOdKvo49aEBYxBeMn0k0n6BJVQjqWY",
-      "transactionDateIso": "2026-11-29T20:58:54.384Z",
-      "transactionDateLocal": "2026-11-30",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_5826.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/75rO082FyiIsmxBArwXbxHn2cKmbjoaa3ySCCEFHEdo/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZDNhNDNmOTJiOTYwMDAxOWY3Y2JjLmpwZWc.webp",
-      "contentId": "5xLOdKvo49aEBYxBeMn0k0n6BJVQjqWY"
-    },
-    {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2611295446grQYE4:lWp53ja72QZkvpJvDr3OG9KoM1PXyNAg",
       "transactionDateIso": "2026-11-29T16:45:51.142826Z",
       "transactionDateLocal": "2026-11-30",
@@ -3184,22 +2768,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/qtkOypmIfJuRqSd3EsfiR6FEOmohSjG__5W6s1_JLQM/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzc1ZjY5ZDAyZDIwMDAxZmZhOWI2LmpwZWc.webp",
       "contentId": "lWp53ja72QZkvpJvDr3OG9KoM1PXyNAg"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611296228wl42Qd:rPbMo71avnYwMQ71gzMYweOALWNqRQd3",
-      "transactionDateIso": "2026-11-29T15:58:33.475Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_6876.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/BIWrVPhoYJn5nYhnuzgIBMRked536Qxc37naN0RQsdM/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZDNhNGNhYTMwNDIwMDAxZTBjNThmLmpwZWc.webp",
-      "contentId": "rPbMo71avnYwMQ71gzMYweOALWNqRQd3"
     },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2611296639Hj542c:gM1YO8Lo3nVGb3neMqb2wx50lbAdXQRv",
@@ -3266,38 +2834,6 @@
       "contentId": "onVBMrDJ9XQw50pA5JxAGpj6d7ZgWP20"
     },
     {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611294291q63YZD:onVBMrDJ9XQw50pAmjg6Gpj6d7ZgWP20",
-      "transactionDateIso": "2026-11-29T14:49:32.935Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_5383.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/0FP8uVcGVpPRJS4VeNFK4IeWZGzjcvIViL0U20W4zsM/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZDNhMmQ5ZDAxYmYwMDAxOGYyYTE4LmpwZWc.webp",
-      "contentId": "onVBMrDJ9XQw50pAmjg6Gpj6d7ZgWP20"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611299067YdblZ3:R3pDjnZbyaPwroL1nPmykW0NJ6Lr9lBo",
-      "transactionDateIso": "2026-11-29T14:42:00.792Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_9347.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/lESW0hFMs7jjSOlGQbRwHblN2QciKmCSRmVjZdgKBjA/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZDNhNWI5ZDAyZDIwMDAxMDVhOThiLmpwZWc.webp",
-      "contentId": "R3pDjnZbyaPwroL1nPmykW0NJ6Lr9lBo"
-    },
-    {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2611299998nsAI8n:Xdjv70WpeODE8Dbj3j0pEPLAyb8xVBQz",
       "transactionDateIso": "2026-11-29T14:29:55.077Z",
       "transactionDateLocal": "2026-11-29",
@@ -3328,22 +2864,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/NbJrqZFhnM_xccY3owog6na4G58ShW6ADKzIJWoKA-E/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwY2NiMzBkM2RiOTIwMDAxNzRhNDZmLmpwZWc.webp",
       "contentId": "LJjYmA6odDbElb9bO47YwpRvxzK8OPgQ"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:26112986661Py6FT:XOlBnJYA0dKEnROyLQ9dEmaZ34pz1PxM",
-      "transactionDateIso": "2026-11-29T14:16:20.891Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_4590.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/REefogtTH6dGLsfkFe0W2YSczT8Ilan-_rRehr7kduw/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZDNhMmFmOTJiOTYwMDAxOWY3YzhiLmpwZWc.webp",
-      "contentId": "XOlBnJYA0dKEnROyLQ9dEmaZ34pz1PxM"
     },
     {
       "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:26112992282BuSXU:R3pDjnZbyaPwroL9mXdokW0NJ6Lr9lBo",
@@ -3522,22 +3042,6 @@
       "contentId": "qPW7AgNKav4wWbnJJlM0GX2mndozRe93"
     },
     {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611296752dsBhek:XOlBnJYA0dKEnROyZ466EmaZ34pz1PxM",
-      "transactionDateIso": "2026-11-29T13:57:55.021293Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_8005.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/sU11b3d4nVqVg-LX63WRUMZ36qbHLhQY1whzJRW1_2o/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZDNhNTJmOTJiOTYwMDAxOWY3ZDAzLmpwZWc.webp",
-      "contentId": "XOlBnJYA0dKEnROyZ466EmaZ34pz1PxM"
-    },
-    {
       "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2611294519bxnusJ:4yMZBN7lojWke4915olvwzrR3mbgAQ5O",
       "transactionDateIso": "2026-11-29T13:56:49.362395Z",
       "transactionDateLocal": "2026-11-29",
@@ -3568,38 +3072,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/UWtczLSHLZipyf6nb53W45tZ4P39cJZGs3UEHdJQJiw/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzc2MThmOTM4N2QwMDAxNDhmZjY5LmpwZWc.webp",
       "contentId": "oVK7jM90WPxG6jYdAle4GXrmJdYvg23y"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611290970tco3si:XOlBnJYA0dKEnROMVQKyEmaZ34pz1PxM",
-      "transactionDateIso": "2026-11-29T13:42:24.455238Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_8793.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Bzg8lhXBp2QyCCIphvab38cn0b-igAzS34nVi2UhiI8/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZDNhNTZiZDJmNDEwMDAxM2IwY2NkLmpwZWc.webp",
-      "contentId": "XOlBnJYA0dKEnROMVQKyEmaZ34pz1PxM"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611290970tco3si:RyWeJMQlqOdkDjg6YQM6G4m2n5xB806N",
-      "transactionDateIso": "2026-11-29T13:42:24.455238Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_8794.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/S8pkrc1xJJnpIjFXglNeJOVXWTUUhSjLWWd6DGh-7eQ/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZDNhNTg2NjI4ZjAwMDAxMGFkM2Q1LmpwZWc.webp",
-      "contentId": "RyWeJMQlqOdkDjg6YQM6G4m2n5xB806N"
     },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:261129970414NgQm:a1vg0n4YxAKkP174RBodERdBZeMNPQLJ",
@@ -3827,22 +3299,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/--Hedaub_RPGq_xMzxsx3IcUjoSBCLs8UUWeOjHr7UE/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzFjMjk3NGU0OTUwMDAxZjE2OWI3LmpwZWc.webp",
       "contentId": "4zZoAOgp3YxwRDO49XJRENyvDWKLVJ1R"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611291564ix8jay:gM1YO8Lo3nVGb3nxR8DRwx50lbAdXQRv",
-      "transactionDateIso": "2026-11-29T12:16:02.985Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_0443.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/zaRsv1gvgqTZ5QFEagOF8golbz-MYBMrpbRJ0oFzv6o/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxOGJmOTJiNzAwMDAxNzRjYmNkLmpwZWc.webp",
-      "contentId": "gM1YO8Lo3nVGb3nxR8DRwx50lbAdXQRv"
     },
     {
       "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2611291288er2kR4:xa0V4y19jnKwKr7Mm0bVG5dXDbZWo7lY",
@@ -4133,22 +3589,6 @@
       "contentId": "PJrOWmn72KqkZ4qvb9R1GavbegDy6Ml8"
     },
     {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611293326I17jnf:XOlBnJYA0dKEnROPmpWxEmaZ34pz1PxM",
-      "transactionDateIso": "2026-11-29T11:14:13.841436Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_0764.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/zvsBZybEu36DYWXWYjgd2O2Zqx3ijO0j5KGi-8UrXDg/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxOGY1ZWY0OGQwMDAxMGVmNGYxLmpwZWc.webp",
-      "contentId": "XOlBnJYA0dKEnROPmpWxEmaZ34pz1PxM"
-    },
-    {
       "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2611293024gMqcA5:R3pDjnZbyaPwroLKBVOJkW0NJ6Lr9lBo",
       "transactionDateIso": "2026-11-29T11:13:47.089927Z",
       "transactionDateLocal": "2026-11-29",
@@ -4179,22 +3619,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/wqXB1GklEOqAfGBrJdkHdTCeoGVU6Lfdxb5Gw85O2No/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzFjMTJmOTJiNzAwMDAxNzQ5ZjVhLmpwZWc.webp",
       "contentId": "Rq71Qovb0eAkN6oVXeMRkjp2WdDBym9O"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611292377wtPETx:qAlL0yW384VEaLoKOyQYkYZB5dKRz6e1",
-      "transactionDateIso": "2026-11-29T11:06:13.650Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_0190.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/QauH9Pj7JhNgONTSkJUkznWjriZU9JM-io9KWyweEhw/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxODk2NjI4ZjAwMDAxMDVlNGU2LmpwZWc.webp",
-      "contentId": "qAlL0yW384VEaLoKOyQYkYZB5dKRz6e1"
     },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:26112952624MqOvP:rPbMo71avnYwMQ78bWAPweOALWNqRQd3",
@@ -4245,22 +3669,6 @@
       "contentId": "LJjYmA6odDbElb9ZbDAbwpRvxzK8OPgQ"
     },
     {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:26112909041b0lnc:5mgZbM0DyoWGQPnYaB91En4Bap2N8P3Q",
-      "transactionDateIso": "2026-11-29T10:42:50.654Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_1268.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/u5QmyDgxIh0xaOmTHbOPPkcBU3dfzv3Kksbj8-XsrQk/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxOTMxZDYxMDIwMDAxMjUwMjQ5LmpwZWc.webp",
-      "contentId": "5mgZbM0DyoWGQPnYaB91En4Bap2N8P3Q"
-    },
-    {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2611294097McFjPn:blZMQPLq4mnkdlype2v0kjrzK5Nx3BA1",
       "transactionDateIso": "2026-11-29T10:31:36.736Z",
       "transactionDateLocal": "2026-11-29",
@@ -4275,22 +3683,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/LQtCYeWBY9r-ePujhC06YxBlTqjTpWyKMcE-1ToBePs/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzEyOWFjMDg0MGYwMDAxMTYwNzc5LmpwZWc.webp",
       "contentId": "blZMQPLq4mnkdlype2v0kjrzK5Nx3BA1"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611295874q1NPSK:qPW7AgNKav4wWbnMpJP5GX2mndozRe93",
-      "transactionDateIso": "2026-11-29T10:24:40.843Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_5387.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/WUXdCQdiWAwgfNgbrvSkQg52KMKtttIS5Dvaapr1Q4A/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxZGY5NGYxMWYwMDAxY2E4MGEyLmpwZWc.webp",
-      "contentId": "qPW7AgNKav4wWbnMpJP5GX2mndozRe93"
     },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:261129463913Is74:VbJK6MPQD4eG1x7JeB8QEdj9mlOR3yoL",
@@ -4373,38 +3765,6 @@
       "contentId": "Od4xMa526o0Ggz9vbDbyEDy9mQjWZ8Ye"
     },
     {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611298157HCi7b5:XbPKvmL0Nx4Gp19Q6m8jw679WVrMaRBD",
-      "transactionDateIso": "2026-11-29T10:07:25.553Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_0874.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/lojMMLgqNtSKORqj_Q8ALq2s6YeMUKxohorvS_j0ACk/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxOTBkYjYwY2QwMDAxMGQ3Mjk2LmpwZWc.webp",
-      "contentId": "XbPKvmL0Nx4Gp19Q6m8jw679WVrMaRBD"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611298157HCi7b5:5mgZbM0DyoWGQPnM3ybVEn4Bap2N8P3Q",
-      "transactionDateIso": "2026-11-29T10:07:25.553Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_0880.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/0CZdp0LIiBEUfXUkC809SkQa0PQGRaMhmrZkyAdcVkk/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxOTJmOTJiNzAwMDAxNzRjYzMzLmpwZWc.webp",
-      "contentId": "5mgZbM0DyoWGQPnM3ybVEn4Bap2N8P3Q"
-    },
-    {
       "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:26112994942pn3i0:lWp53ja72QZkvplRKXB1G9KoM1PXyNAg",
       "transactionDateIso": "2026-11-29T10:06:40.343Z",
       "transactionDateLocal": "2026-11-29",
@@ -4485,22 +3845,6 @@
       "contentId": "onVBMrDJ9XQw50pjbQA1Gpj6d7ZgWP20"
     },
     {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611291405e2aq87:XbPKvmL0Nx4Gp19QbyDWw679WVrMaRBD",
-      "transactionDateIso": "2026-11-29T09:14:01.606Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_8710.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/GMZoMI5K3_fl5YA__khf3A5TLEQCh6kZ0OCKtw9pbWU/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxZTU3MjMzM2IwMDAxNDYyNTFlLmpwZWc.webp",
-      "contentId": "XbPKvmL0Nx4Gp19QbyDWw679WVrMaRBD"
-    },
-    {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2611297079pc0aUe:4yMZBN7lojWke49xl4AZwzrR3mbgAQ5O",
       "transactionDateIso": "2026-11-29T09:02:43.690787Z",
       "transactionDateLocal": "2026-11-29",
@@ -4515,22 +3859,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/gocoIc-j5NwjpL05dEf7KyvYt-IhPqX1G3Di5CNeph4/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYmY2MmFmOTJiNzAwMDAxNzJjZGQ0LmpwZWc.webp",
       "contentId": "4yMZBN7lojWke49xl4AZwzrR3mbgAQ5O"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611297934vr8Jkt:QyPgMRXZq6NwzO8yxdQVk59K7zWYan2V",
-      "transactionDateIso": "2026-11-29T08:55:35.244Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_0610.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/rwxUt38_FLqW6r3gJai-9zyBVqmMbR0yJVFZTrK1rcg/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxOGQ3MjMzM2IwMDAxNDYyNDM2LmpwZWc.webp",
-      "contentId": "QyPgMRXZq6NwzO8yxdQVk59K7zWYan2V"
     },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2611297318pYTJQ7:Zred57vjp8BGXgDbxOB8EDNA29LM0xal",
@@ -4629,22 +3957,6 @@
       "contentId": "Z0AjWQoxgbOExZDg2AbywmzpV8qeY6lP"
     },
     {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:26112914535wP7Dj:Xdjv70WpeODE8DbomQxpEPLAyb8xVBQz",
-      "transactionDateIso": "2026-11-29T08:19:52.310Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_9627.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/0iqmsm0xD3TBObeMKgpMqP6DlnrHyXJAOCwjtMzjz7w/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxZTg2MTVlNDAwMDAxYTVkY2ZlLmpwZWc.webp",
-      "contentId": "Xdjv70WpeODE8DbomQxpEPLAyb8xVBQz"
-    },
-    {
       "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2611291581UhFaO5:e3Rpm1927rawq4nrQODzGzdWKDAByN8j",
       "transactionDateIso": "2026-11-29T08:17:56.597Z",
       "transactionDateLocal": "2026-11-29",
@@ -4659,22 +3971,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/gxKWUcI8IZkNyalgqT5PV9Uvf2UYSW-MJXBeBYOMxxY/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYmU1NjYxZDYxMDIwMDAxMjJjMmNiLmpwZWc.webp",
       "contentId": "e3Rpm1927rawq4nrQODzGzdWKDAByN8j"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611298814AXB0Zi:oVK7jM90WPxG6jYoVJ7qGXrmJdYvg23y",
-      "transactionDateIso": "2026-11-29T08:12:48.003Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_2917.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/OxgWtnCOHUUtRIDTgghUPTgb6GkUb6dm3S23dt6EOLk/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxYTA3ZDdlYmQwMDAxNGI3ZWQ1LmpwZWc.webp",
-      "contentId": "oVK7jM90WPxG6jYoVJ7qGXrmJdYvg23y"
     },
     {
       "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2611290761DWlVfV:xa0V4y19jnKwKr7ly1pQG5dXDbZWo7lY",
@@ -4725,22 +4021,6 @@
       "contentId": "PJrOWmn72KqkZ4qDLm4nGavbegDy6Ml8"
     },
     {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611295290qTqOL2:LJjYmA6odDbElb9vQADXwpRvxzK8OPgQ",
-      "transactionDateIso": "2026-11-29T08:01:48.516Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_0477.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/fPrPIn24qEVdao-uWuEkoasEWlC1MYM_As1WkUNm3eE/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxOGMyMWI0ZWQwMDAxMjBkMmRhLmpwZWc.webp",
-      "contentId": "LJjYmA6odDbElb9vQADXwpRvxzK8OPgQ"
-    },
-    {
       "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611292046cn0dG4:blZMQPLq4mnkdlyln2XNkjrzK5Nx3BA1",
       "transactionDateIso": "2026-11-29T07:56:41.707134Z",
       "transactionDateLocal": "2026-11-29",
@@ -4771,22 +4051,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/D9f6pQYY6OPvY_PpsUSUyoIhqTK-Y9rt_oKouuMm-bw/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYmRlOWRjYWMyZDAwMDAxMmM0OWU3LmpwZWc.webp",
       "contentId": "3bJnYWrvK6OEJ47loDxQwlmaVBxXZqjz"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611294489JyJs2Z:qAlL0yW384VEaLoKZqyjkYZB5dKRz6e1",
-      "transactionDateIso": "2026-11-29T07:49:14.078Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_9502.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/mn6UJb9sz2_WWJB4pgGTPRiEqp_nfeHy2Fmo9epcV1g/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxZTc2ZTFjNjQwMDAxMTI1Y2E3LmpwZWc.webp",
-      "contentId": "qAlL0yW384VEaLoKZqyjkYZB5dKRz6e1"
     },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2611297397T9YtBW:r6v4DPWYO5gkAnK5enZrEa7mx9KoZpbe",
@@ -4853,22 +4117,6 @@
       "contentId": "gM1YO8Lo3nVGb3nngWVdwx50lbAdXQRv"
     },
     {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611293444Zf5JeD:XOlBnJYA0dKEnROP97jgEmaZ34pz1PxM",
-      "transactionDateIso": "2026-11-29T07:36:31.784Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_6766.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/odkN-alsnID0tU01iOk8Oh4eh_wLcFka2YyaEezBmdc/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxZTE2MTVlNDAwMDAxYTVkY2QyLmpwZWc.webp",
-      "contentId": "XOlBnJYA0dKEnROP97jgEmaZ34pz1PxM"
-    },
-    {
       "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2611295407uFuIKd:e3Rpm1927rawq4nVdXazGzdWKDAByN8j",
       "transactionDateIso": "2026-11-29T07:35:51.512929Z",
       "transactionDateLocal": "2026-11-29",
@@ -4933,38 +4181,6 @@
       "contentId": "N4Oz2gq8LdxEVZl5OxV4EPYBvXj1K3oV"
     },
     {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611294423agEpNM:WXxR0bzyMe3GmW9lymKjk7YPNVl58mQO",
-      "transactionDateIso": "2026-11-29T07:12:57.868777Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_4539.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/tAAx99wnIvGsF0z84NdnHIExuWjrtlw-jXi4t9QJUUI/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxYjMxNGM3NWYwMDAxNTgzMjY4LmpwZWc.webp",
-      "contentId": "WXxR0bzyMe3GmW9lymKjk7YPNVl58mQO"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611296396jNFce1:4zZoAOgp3YxwRDO1Bn90ENyvDWKLVJ1R",
-      "transactionDateIso": "2026-11-29T07:11:18.264Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_7587.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/F9y1TuRXgsAiZsz0Bd-p_M3xyFMpcMuymUqrtcFZaeo/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxZTMyMWI0ZWQwMDAxMjBkNTFkLmpwZWc.webp",
-      "contentId": "4zZoAOgp3YxwRDO1Bn90ENyvDWKLVJ1R"
-    },
-    {
       "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611295351Q5UTL5:4oAOZa086BWwo9O0lYQNERydM7eD9grj",
       "transactionDateIso": "2026-11-29T07:10:48.053Z",
       "transactionDateLocal": "2026-11-29",
@@ -4979,38 +4195,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/affZBIDylbBrH9SJEUNVRZX8v-TkECLqFT1YKEXFass/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzBhMjhkYjYwY2QwMDAxMGNhYzE1LmpwZWc.webp",
       "contentId": "4oAOZa086BWwo9O0lYQNERydM7eD9grj"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:26112924880dwI5j:blZMQPLq4mnkdlyA2Bd0kjrzK5Nx3BA1",
-      "transactionDateIso": "2026-11-29T07:09:15.849Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_6725.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/7Jg4OBQ8qRL-yfIcUhYXzI0NIB3kgKkOYXl5bvhcB1U/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxZTFkMzg2M2QwMDAxZTQ0ZTIxLmpwZWc.webp",
-      "contentId": "blZMQPLq4mnkdlyA2Bd0kjrzK5Nx3BA1"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611297485wLxhrO:e3Rpm1927rawq4ngb8e2GzdWKDAByN8j",
-      "transactionDateIso": "2026-11-29T07:00:52.233Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_8631.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/w1IuHM5bK1fXYQZLR5CZw7xUoyJvyO8ZnvHCCkkw8Fo/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxZTRlNjA4MWIwMDAxOTQ4ZjQ4LmpwZWc.webp",
-      "contentId": "e3Rpm1927rawq4ngb8e2GzdWKDAByN8j"
     },
     {
       "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2611295243ISw00e:J12QZxalLNvE7lnRxoXZG8mjKqVbnB3P",
@@ -5205,22 +4389,6 @@
       "contentId": "4yMZBN7lojWke49yzap0wzrR3mbgAQ5O"
     },
     {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611292251n7Qt8h:jbxQ2Pa4pJWEjRem8deoEor3B89ROy1Y",
-      "transactionDateIso": "2026-11-29T06:01:19.595Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_4451.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/d2xfJExxf8OOyu2m2ICDiT6OzzduNmdnzxxg_FRbwuY/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxYWNkMzg2M2QwMDAxZTQ0ZDExLmpwZWc.webp",
-      "contentId": "jbxQ2Pa4pJWEjRem8deoEor3B89ROy1Y"
-    },
-    {
       "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:2611297762llaNCh:qAlL0yW384VEaLoobqZykYZB5dKRz6e1",
       "transactionDateIso": "2026-11-29T06:00:25.295617Z",
       "transactionDateLocal": "2026-11-29",
@@ -5285,38 +4453,6 @@
       "contentId": "XoPyW87aOA1k2jeJ8vyzk4MLg36vQBJz"
     },
     {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611294955ke6ksT:blZMQPLq4mnkdlygvNMDkjrzK5Nx3BA1",
-      "transactionDateIso": "2026-11-29T05:33:04.142684Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_4997.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/H1vfq8JsQCg3sYhfJxQjeVhAsCFLONK20kPp5echHcs/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxZGRlNjA4MWIwMDAxOTQ4ZjJmLmpwZWc.webp",
-      "contentId": "blZMQPLq4mnkdlygvNMDkjrzK5Nx3BA1"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611297962Lf2U1D:XbPKvmL0Nx4Gp19QD8eWw679WVrMaRBD",
-      "transactionDateIso": "2026-11-29T05:19:32.487Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_4919.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/3iqoIjPKnbitMHqrmPdFwltj3TwVeQBPYi-DPYPWAbE/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxZGMyMWI0ZWQwMDAxMjBkNGRiLmpwZWc.webp",
-      "contentId": "XbPKvmL0Nx4Gp19QD8eWw679WVrMaRBD"
-    },
-    {
       "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2611292675nVDq5Y:Xdjv70WpeODE8DbeZjopEPLAyb8xVBQz",
       "transactionDateIso": "2026-11-29T05:17:20.994869Z",
       "transactionDateLocal": "2026-11-29",
@@ -5365,22 +4501,6 @@
       "contentId": "qAlL0yW384VEaLo8xqADkYZB5dKRz6e1"
     },
     {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611296149bchlmw:PJrOWmn72KqkZ4qYaLpZGavbegDy6Ml8",
-      "transactionDateIso": "2026-11-29T05:15:43.194Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_8722.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Jd3QYpy9dPIRdfkJqWZV4J2Ux2IsTjnY3VZVAMWNFWc/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxZTYzOGJiMzcwMDAxZjczMTQwLmpwZWc.webp",
-      "contentId": "PJrOWmn72KqkZ4qYaLpZGavbegDy6Ml8"
-    },
-    {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2611298040WXaMyT:a1vg0n4YxAKkP17K8WV9ERdBZeMNPQLJ",
       "transactionDateIso": "2026-11-29T05:14:39.710Z",
       "transactionDateLocal": "2026-11-29",
@@ -5411,22 +4531,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/AX-YqQdB1o9VRFN5FKfGgX4L0ysWYHQwhXZts24Niak/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYmRlODdmOTJiNzAwMDAxNzI3YzRjLmpwZWc.webp",
       "contentId": "Z0AjWQoxgbOExZD0V7RBwmzpV8qeY6lP"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:26112973101KyVhp:4zZoAOgp3YxwRDO6aWo0ENyvDWKLVJ1R",
-      "transactionDateIso": "2026-11-29T05:11:16.013Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_8813.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/D8JrvAmcibY52l4myz5LOciad1nDs9RqBf76ApREyuo/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxZTY1ZTVkMWYwMDAxMjE3NDg4LmpwZWc.webp",
-      "contentId": "4zZoAOgp3YxwRDO6aWo0ENyvDWKLVJ1R"
     },
     {
       "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:26112918775x09G5:XbPKvmL0Nx4Gp19neboRw679WVrMaRBD",
@@ -5491,22 +4595,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/I5wckSEyL4S6dEP841eNbcYQdHsi6Row1u0vVWYSZfo/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYmIxYWYyMWI0ZWQwMDAxMWNkYjMxLmpwZWc.webp",
       "contentId": "ngZPDrmL1yVGON7VDQmDEaqXAYQboOJp"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611293636OmaPpo:QB420VWgMpdEL17MWD6WGAvyoY5K18qO",
-      "transactionDateIso": "2026-11-29T04:57:23.981Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_5191.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/gjmeiCJ6aiFu9bTZAkJXpy0cWLPIJ49vNh91fGG_838/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxZGUyZWVhNmMwMDAxZmI0NTU5LmpwZWc.webp",
-      "contentId": "QB420VWgMpdEL17MWD6WGAvyoY5K18qO"
     },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2611295525Zyn2Gm:B9MLZxR38j7E37bo4oR9EmJzn2vy1l6a",
@@ -5619,38 +4707,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/VM2tMlGviaPS63Od7-FaU2rnemGpQWoMCgiMbhKovz4/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYmFmNmM3MjMzM2IwMDAxNDIxMDc3LmpwZWc.webp",
       "contentId": "xa0V4y19jnKwKr7D7nQVG5dXDbZWo7lY"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:26112942570RkqYh:4oAOZa086BWwo9OyQ2XKERydM7eD9grj",
-      "transactionDateIso": "2026-11-29T04:16:54.514718Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_6183.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/apZUSn-cerCJw4aU6btS0QMg6e5Ra82vY_Zt0pSDHRA/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxZTAzOGJiMzcwMDAxZjczMTExLmpwZWc.webp",
-      "contentId": "4oAOZa086BWwo9OyQ2XKERydM7eD9grj"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611299618yC02iA:XbPKvmL0Nx4Gp1953dJWw679WVrMaRBD",
-      "transactionDateIso": "2026-11-29T04:15:32.144228Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_1771.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/5mEopj3Uo9cFFyMqQsLRG22Cd08gSRLSxc1mMSAvV9Q/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxOTZlOTEyN2UwMDAxNGMxZmVlLmpwZWc.webp",
-      "contentId": "XbPKvmL0Nx4Gp1953dJWw679WVrMaRBD"
     },
     {
       "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2611295032tn5jS4:3bJnYWrvK6OEJ47m4b7nwlmaVBxXZqjz",
@@ -5811,22 +4867,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/UD9egUC0j5HRjukbAmufmoXN7Lu3gUEvhp1ZtuR0Woo/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYmRlNzY0NjM0Y2MwMDAxZTQwNjJiLmpwZWc.webp",
       "contentId": "aBgl14JvxKOw0X441vamwyPZeYjN7bp0"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:26112982548Zii52:a1vg0n4YxAKkP174MaDrERdBZeMNPQLJ",
-      "transactionDateIso": "2026-11-29T03:38:54.343629Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_4907.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/hcrionv0mQwZ-Tp4eEYUzHFTYx_0wxwor0KaNaa8UP4/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxZGIxZDYxMDIwMDAxMjUwNDhlLmpwZWc.webp",
-      "contentId": "a1vg0n4YxAKkP174MaDrERdBZeMNPQLJ"
     },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:261129123391xCZF:rPbMo71avnYwMQ7828q9weOALWNqRQd3",
@@ -6067,22 +5107,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/qwZ8WJI1zFJx7gyrFYMlInFkasKWKb7s_FzM9Izr3wM/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYmRlNzJkYjk4ZjAwMDAxMDcyOWEzLmpwZWc.webp",
       "contentId": "5xLOdKvo49aEBYx4dMqnk0n6BJVQjqWY"
-    },
-    {
-      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2611292193MTzgT6:7mnMVX8o2Aak4QW4agDeE6p54ZY3zbQJ",
-      "transactionDateIso": "2026-11-29T02:45:46.83357Z",
-      "transactionDateLocal": "2026-11-29",
-      "saleType": "photo",
-      "memberNames": [
-        "JUNI"
-      ],
-      "code3": "MKS",
-      "fototreeName": "Bangor Run Surabaya 2026",
-      "filename": "MKS_7478.JPG",
-      "status": "COMPLETED",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/GKNFZIoKkTV4gUyWd4icUXsYHx2t0Kg9rmjxmKSxmh4/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYzIxZTI0MzJkNzgwMDAxZmM4MmQ5LmpwZWc.webp",
-      "contentId": "7mnMVX8o2Aak4QW4agDeE6p54ZY3zbQJ"
     },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2611294718xlaaNG:Rq71Qovb0eAkN6o9zrxzkjp2WdDBym9O",
