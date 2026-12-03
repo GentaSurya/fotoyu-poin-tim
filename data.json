@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-03T08:35:37.722Z",
+  "updatedAt": "2026-12-03T08:45:37.700Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -218,7 +218,7 @@
       "code3": "ALD",
       "fototreeName": "Paket Rabu Juli",
       "filename": "ALD_7096.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/QjjwuYw1JPmfByDI1UZGZKcWtqykFTH4i17CNPzF7Ko/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZmY2ZTRmOTM4N2QwMDAxOTA1NzJkLmpwZWc.webp",
       "contentId": "a1vg0n4YxAKkP17z32NYERdBZeMNPQLJ"
