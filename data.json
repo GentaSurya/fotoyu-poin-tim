@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-03T12:19:14.303Z",
+  "updatedAt": "2026-12-03T12:25:38.345Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -140,9 +140,9 @@
         4,
         2,
         4,
-        7
+        8
       ],
-      "totalPoints": 47
+      "totalPoints": 48
     },
     {
       "name": "YUBI",
@@ -159,6 +159,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612037909aZUm3t:onVBMrDJ9XQw50pr35WpGpj6d7ZgWP20",
+      "transactionDateIso": "2026-12-03T12:21:17.141Z",
+      "transactionDateLocal": "2026-12-03",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "Paket Kamis Juni",
+      "filename": "WIN_8299.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/oN-V_qW4ndsbl9FmUkTvFGePsT3s77ov3l9Wm0u0u04/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMTM4ZjFmOTM4N2QwMDAxYjI0ZThlLmpwZWc.webp",
+      "contentId": "onVBMrDJ9XQw50pr35WpGpj6d7ZgWP20"
+    },
     {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612031469iI9Jpg:rBWA0axgVzPkYq3rQ9JakqZ9NMOb8Dov",
       "transactionDateIso": "2026-12-03T12:17:00.781Z",
@@ -1420,7 +1436,7 @@
       "code3": "ALD",
       "fototreeName": "Purwokerto Village Run 2026",
       "filename": "ALD_6116.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/h8K7oLndK9JsX4k9uChlzwtKUvRp8HlSaAj4RDdKGXU/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZWJmNWVhYTMwNDIwMDAxMDc0YWFiLmpwZWc.webp",
       "contentId": "5mgZbM0DyoWGQPnY8QZ3En4Bap2N8P3Q"
