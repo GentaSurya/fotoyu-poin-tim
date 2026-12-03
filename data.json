@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-03T01:42:39.901Z",
+  "updatedAt": "2026-12-03T01:52:33.226Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -140,9 +140,9 @@
         4,
         2,
         4,
-        2
+        3
       ],
-      "totalPoints": 42
+      "totalPoints": 43
     },
     {
       "name": "YUBI",
@@ -159,6 +159,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612036774HnBC2s:r6v4DPWYO5gkAnKPN9ogEa7mx9KoZpbe",
+      "transactionDateIso": "2026-12-03T01:51:48.814Z",
+      "transactionDateLocal": "2026-12-03",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "Paket Kamis Juni",
+      "filename": "WIN_4319.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/qq0yFfIVHGKeESajHo0X2ObVlQFVkdMveGqFOZNrc2I/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMGI2MWNmOTJiOTYwMDAxZmM0Y2U0LmpwZWc.webp",
+      "contentId": "r6v4DPWYO5gkAnKPN9ogEa7mx9KoZpbe"
+    },
     {
       "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612034143CuO2hh:5xLOdKvo49aEBYxRKaBgk0n6BJVQjqWY",
       "transactionDateIso": "2026-12-03T01:40:09.436Z",
@@ -362,7 +378,7 @@
       "code3": "VBI",
       "fototreeName": "-",
       "filename": "VBI_7980.mp4",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 2,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/64hAMxa0NaSrOoehjRTSnGz5FDcVyJ5hAwI8xS5XoqY/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvdmlkZW9zL29yaWdpbmFsL3RodW1ibmFpbC82YjEwYTViMzI5ZmQ0OTAwMDE3ZWZjODkuanBn.webp",
       "contentId": "VbJK6MPQD4eG1x7WprzAEdj9mlOR3yoL"
