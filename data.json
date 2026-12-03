@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-03T02:45:38.878Z",
+  "updatedAt": "2026-12-03T02:55:38.744Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -62,9 +62,9 @@
         6,
         1,
         3,
-        5
+        6
       ],
-      "totalPoints": 30
+      "totalPoints": 31
     },
     {
       "name": "DARMA",
@@ -159,6 +159,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:9e950c09-a7b0-4444-ad41-7ea117c53709:2612030223CPepi1:oVK7jM90WPxG6jYl5qgqGXrmJdYvg23y",
+      "transactionDateIso": "2026-12-03T02:48:35.001Z",
+      "transactionDateLocal": "2026-12-03",
+      "saleType": "photo",
+      "memberNames": [
+        "ASEP"
+      ],
+      "code3": "SAA",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "SAA_0441.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/zKEDvvYy_DnTwPTFkrHrKySSRLKXh1ljI-f7jT-uiEU/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMGJkMGZhYTMwNDIwMDAxM2U5Y2QxLmpwZWc.webp",
+      "contentId": "oVK7jM90WPxG6jYl5qgqGXrmJdYvg23y"
+    },
     {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612031335ZTS5li:oVK7jM90WPxG6jYR8nx6GXrmJdYvg23y",
       "transactionDateIso": "2026-12-03T02:02:42.921Z",
