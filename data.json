@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-03T13:42:06.180Z",
+  "updatedAt": "2026-12-03T13:45:32.101Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -1752,7 +1752,7 @@
       "status": "COMPLETED",
       "points": 1,
       "poolPoints": 6,
-      "participantCount": 6,
+      "participantCount": 5,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/nDbivSPdQemV-8pEdcqks1__0Nqkk3O76QK8WDWtDsU/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZTQzMjFmOTM4N2QwMDAxNjg4OGFlLmpwZWc.webp",
       "contentId": "3bJnYWrvK6OEJ4639PJQwlmaVBxXZqjz"
     },
