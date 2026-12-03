@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-03T03:59:07.408Z",
+  "updatedAt": "2026-12-03T04:05:37.622Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -170,7 +170,7 @@
       "code3": "ALD",
       "fototreeName": "Purwokerto Village Run 2026",
       "filename": "ALD_2772.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/C-ygLaAU1MfR8kJ7C23pNzCXvY8hDEt6EoOJkNs0vnU/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYjk1ZTk2NjI4ZjAwMDAxZmRjY2RjLmpwZWc.webp",
       "contentId": "Od4xMa526o0Ggz9D5JvLEDy9mQjWZ8Ye"
@@ -410,7 +410,7 @@
       "code3": "MKS",
       "fototreeName": "Ubud Running Festival 2026",
       "filename": "MKS_2622.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/2DgyqgQkTirF_Y05JOxMevDfWaYaubgviA4wdRM2qUE/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwMTEwNWVhYzExNjcwMDAxMjEwYTU0LmpwZWc.webp",
       "contentId": "oVK7jM90WPxG6jr8dWyWGXrmJdYvg23y"
@@ -1407,7 +1407,7 @@
       "code3": "ALD",
       "fototreeName": "Purwokerto Village Run 2026",
       "filename": "ALD_4537.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/jx9KWfJrxKwjIs9YJnQFJeSwQ0jODiAcWi2aEky8JzA/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZTU1MzViZDJmNDEwMDAxNGVjNzI1LmpwZWc.webp",
       "contentId": "Z0AjWQoxgbOExZDrymNMwmzpV8qeY6lP"
