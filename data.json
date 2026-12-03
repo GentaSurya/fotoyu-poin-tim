@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-03T12:13:34.836Z",
+  "updatedAt": "2026-12-03T12:15:37.869Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -442,7 +442,7 @@
       "code3": "SAA",
       "fototreeName": "Desa Adat Sanur",
       "filename": "SAA_0441.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/zKEDvvYy_DnTwPTFkrHrKySSRLKXh1ljI-f7jT-uiEU/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMGJkMGZhYTMwNDIwMDAxM2U5Y2QxLmpwZWc.webp",
       "contentId": "oVK7jM90WPxG6jYl5qgqGXrmJdYvg23y"
