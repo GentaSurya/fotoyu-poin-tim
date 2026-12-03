@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-03T05:05:38.598Z",
+  "updatedAt": "2026-12-03T05:15:38.657Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -218,7 +218,7 @@
       "code3": "VCB",
       "fototreeName": "-",
       "filename": "VCB_2341.mp4",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 2,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/UKACatMI0Ygw8UoBcv_LsolqTABlP2mzgw2MvHZ3uqM/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvdmlkZW9zL29yaWdpbmFsL3RodW1ibmFpbC82YjEwYTY3ZWY5MmI5NjAwMDFmNzRhZjEuanBn.webp",
       "contentId": "oVK7jM90WPxG6jYR8nx6GXrmJdYvg23y"
@@ -394,7 +394,7 @@
       "code3": "WIN",
       "fototreeName": "Paket Kamis Juni",
       "filename": "WIN_9070.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/OxHlaxdcnsl2Xn_MfBCMAGFI4zu40XX36-PMtFHEprM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMGE4ZTNhYTMwNDIwMDAxMzdlYTBjLmpwZWc.webp",
       "contentId": "XOlBnJYA0dKEnROYoPAaEmaZ34pz1PxM"
