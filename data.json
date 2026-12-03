@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-03T11:15:38.006Z",
+  "updatedAt": "2026-12-03T11:19:01.887Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -127,9 +127,9 @@
         8,
         2,
         2,
-        5
+        6
       ],
-      "totalPoints": 53
+      "totalPoints": 54
     },
     {
       "name": "YONA",
@@ -159,6 +159,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612037347qVCoj4:4yMZBN7lojWke49zDVqZwzrR3mbgAQ5O",
+      "transactionDateIso": "2026-12-03T11:18:05.042Z",
+      "transactionDateLocal": "2026-12-03",
+      "saleType": "photo",
+      "memberNames": [
+        "JUNI"
+      ],
+      "code3": "MKS",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "MKS_9429.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/-r4gmnxwdThV0CeGW7h15p67GErq62RVAsqWPuAVHes/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMTQ3NzU5ZDAxYmYwMDAxZjhhZGNiLmpwZWc.webp",
+      "contentId": "4yMZBN7lojWke49zDVqZwzrR3mbgAQ5O"
+    },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612032330mtvjrP:Xdjv70WpeODE8DbeO72YEPLAyb8xVBQz",
       "transactionDateIso": "2026-12-03T11:14:44.544Z",
@@ -218,7 +234,7 @@
       "code3": "FSL",
       "fototreeName": "Paket Kamis Juli",
       "filename": "FSL_3715.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/tbK1r_DUMWl8_Sc5-h6SQwZW5nthqQ-26MG1YxnKFug/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYTI0MjEzODI5ZGMwMDAxZWYwMzQ5LmpwZWc.webp",
       "contentId": "blZMQPLq4mnkdl1Mmm9DkjrzK5Nx3BA1"
