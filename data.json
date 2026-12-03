@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-03T11:55:37.738Z",
+  "updatedAt": "2026-12-03T12:05:37.842Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -127,9 +127,9 @@
         8,
         2,
         2,
-        7
+        8
       ],
-      "totalPoints": 55
+      "totalPoints": 56
     },
     {
       "name": "YONA",
@@ -159,6 +159,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612039565abkW2I:Zred57vjp8BGXgDozPxWEDNA29LM0xal",
+      "transactionDateIso": "2026-12-03T11:57:58.906Z",
+      "transactionDateLocal": "2026-12-03",
+      "saleType": "photo",
+      "memberNames": [
+        "JUNI"
+      ],
+      "code3": "MKS",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "MKS_6313.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/CyCQF98m-lNBkWeNbXh2b8erRhX9dCuQD6b98Y7C-Ak/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMTM3MjFkM2RiOTIwMDAxYmYzZTdkLmpwZWc.webp",
+      "contentId": "Zred57vjp8BGXgDozPxWEDNA29LM0xal"
+    },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612038780lZ8uOY:5mgZbM0DyoWGQPnpn4l3En4Bap2N8P3Q",
       "transactionDateIso": "2026-12-03T11:41:59.770Z",
@@ -250,7 +266,7 @@
       "code3": "02H",
       "fototreeName": "Paket Rabu Juli",
       "filename": "02H_1677.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/VDyZxyD-t66mTEYK4z_Xcm8spU-BuzBTjx0DFVsVoG0/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMTQxYTQwODBhODAwMDAxNmZiMTIyLmpwZWc.webp",
       "contentId": "aBgl14JvxKOw0X4aZm7PwyPZeYjN7bp0"
@@ -266,7 +282,7 @@
       "code3": "02H",
       "fototreeName": "Paket Rabu Juli",
       "filename": "02H_9520.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/sqPIqxV7QgmKVPBBarHBWEosVv-xH-XsxSO-7_DzGx4/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMTRiNjgyOWZkNDkwMDAxOGQ5NTc2LmpwZWc.webp",
       "contentId": "jbxQ2Pa4pJWEjRe3aKA4Eor3B89ROy1Y"
