@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-03T08:21:51.635Z",
+  "updatedAt": "2026-12-03T08:25:37.747Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -1359,7 +1359,7 @@
       "code3": "FMN",
       "fototreeName": "Paket Minggu Juli",
       "filename": "FMN_0097.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ki-ozsaJb6yCl1QlVDRT-yhVKKjdvQ8A0701xigOZk4/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZWJmNjRkM2RiOTIwMDAxOTJiNzZiLmpwZWc.webp",
       "contentId": "oVK7jM90WPxG6jA0YPpQGXrmJdYvg23y"
