@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-03T09:05:37.751Z",
+  "updatedAt": "2026-12-03T09:15:37.891Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -153,12 +153,28 @@
         7,
         3,
         1,
-        4
+        5
       ],
-      "totalPoints": 37
+      "totalPoints": 38
     }
   ],
   "history": [
+    {
+      "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612036685YtkiCR:lWp53ja72QZkvpJnp14OG9KoM1PXyNAg",
+      "transactionDateIso": "2026-12-03T09:06:41.673Z",
+      "transactionDateLocal": "2026-12-03",
+      "saleType": "photo",
+      "memberNames": [
+        "YUBI"
+      ],
+      "code3": "YBI",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "YBI_7649.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/r4OrCtUm5Gud_JyoBVeD6RsGJifWJ2GOQxZkKAwNxhI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMGJkNmQ5ZDAyZDIwMDAxNjNhOTBmLmpwZWc.webp",
+      "contentId": "lWp53ja72QZkvpJnp14OG9KoM1PXyNAg"
+    },
     {
       "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612038330IzxCVq:B9MLZxR38j7E37bOQM46EmJzn2vy1l6a",
       "transactionDateIso": "2026-12-03T08:19:09.112Z",
