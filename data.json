@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-03T11:47:25.241Z",
+  "updatedAt": "2026-12-03T11:51:01.253Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -234,7 +234,7 @@
       "code3": "ALD",
       "fototreeName": "Purwokerto Village Run 2026",
       "filename": "ALD_6325.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/hWn85-sPHVt7cj4P8HtfjWuVIsVWwT2GLcqdb_gzutQ/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYjkyYjRkMzg2M2QwMDAxZGI5N2E1LmpwZWc.webp",
       "contentId": "Xdjv70WpeODE8DbeO72YEPLAyb8xVBQz"
