@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-03T11:25:38.029Z",
+  "updatedAt": "2026-12-03T11:29:41.626Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -170,7 +170,7 @@
       "code3": "YBI",
       "fototreeName": "Desa Adat Sanur",
       "filename": "YBI_6128.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/coE45z3PaX8yQEVnNaJNJD-9PSAOtTv6MK2Ma3yLvGM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMTQ3N2QyOWZkNDkwMDAxOGMzNWExLmpwZWc.webp",
       "contentId": "r6v4DPWYO5gkAnKzvaRNEa7mx9KoZpbe"
