@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-03T11:35:37.967Z",
+  "updatedAt": "2026-12-03T11:45:37.884Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -49,9 +49,9 @@
         20,
         27,
         15,
-        4
+        5
       ],
-      "totalPoints": 130
+      "totalPoints": 131
     },
     {
       "name": "ASEP",
@@ -159,6 +159,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612038780lZ8uOY:5mgZbM0DyoWGQPnpn4l3En4Bap2N8P3Q",
+      "transactionDateIso": "2026-12-03T11:41:59.770Z",
+      "transactionDateLocal": "2026-12-03",
+      "saleType": "photo",
+      "memberNames": [
+        "ALDAN"
+      ],
+      "code3": "ALD",
+      "fototreeName": "Purwokerto Village Run 2026",
+      "filename": "ALD_6504.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/3w_4FJ7azK2ft5KbEyh3_eY9BX3ReSoslAnioICGT-k/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYjgxMmU3NGU0OTUwMDAxZTI4MjliLmpwZWc.webp",
+      "contentId": "5mgZbM0DyoWGQPnpn4l3En4Bap2N8P3Q"
+    },
     {
       "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612039436E4LJXg:r6v4DPWYO5gkAnKzvaRNEa7mx9KoZpbe",
       "transactionDateIso": "2026-12-03T11:23:04.173Z",
@@ -298,7 +314,7 @@
       "code3": "YBI",
       "fototreeName": "Desa Adat Sanur",
       "filename": "YBI_7649.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/r4OrCtUm5Gud_JyoBVeD6RsGJifWJ2GOQxZkKAwNxhI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMGJkNmQ5ZDAyZDIwMDAxNjNhOTBmLmpwZWc.webp",
       "contentId": "lWp53ja72QZkvpJnp14OG9KoM1PXyNAg"
