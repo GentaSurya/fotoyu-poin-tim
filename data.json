@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-03T02:55:38.744Z",
+  "updatedAt": "2026-12-03T03:05:38.884Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -1495,7 +1495,7 @@
       "code3": "FMN",
       "fototreeName": "Paket Kamis Juli",
       "filename": "FMN_2014.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/THGj2KhngjbW-stiGkRCjBvj4vJQ73bAUEGJj7qdWvA/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZTQ2Y2JkM2RiOTIwMDAxODkxMDIzLmpwZWc.webp",
       "contentId": "qPW7AgNKav4wWbPQAQmgGX2mndozRe93"
@@ -1511,7 +1511,7 @@
       "code3": "MKS",
       "fototreeName": "ChromaTree",
       "filename": "MKS_1265.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/smp_0GJC3cg4ruRDLaKeIhzka0wcQJ0c-fldOPRJ9Es/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmFjYWZjNjJlMjA5MTkwMDAxMDdjMzQ3LmpwZWc.webp",
       "contentId": "XoPyW87aOA1k2jMeNdBDk4MLg36vQBJz"
