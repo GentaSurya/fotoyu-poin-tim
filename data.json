@@ -1,7 +1,7 @@
 {
   "weekStart": "2026-11-27",
   "weekEnd": "2026-12-03",
-  "updatedAt": "2026-12-03T08:15:38.847Z",
+  "updatedAt": "2026-12-03T08:21:51.635Z",
   "days": [
     {
       "dateLocal": "2026-11-27",
@@ -127,9 +127,9 @@
         8,
         2,
         2,
-        3
+        4
       ],
-      "totalPoints": 51
+      "totalPoints": 52
     },
     {
       "name": "YONA",
@@ -159,6 +159,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612038330IzxCVq:B9MLZxR38j7E37bOQM46EmJzn2vy1l6a",
+      "transactionDateIso": "2026-12-03T08:19:09.112Z",
+      "transactionDateLocal": "2026-12-03",
+      "saleType": "photo",
+      "memberNames": [
+        "JUNI"
+      ],
+      "code3": "MKS",
+      "fototreeName": "Paket Jumat Juli",
+      "filename": "MKS_9087.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/xwV7LRo5gfDg_DG2vSPLrXO-ebZvDtqxc9e8wjUnoeM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZDU1N2M5ZDAyZDIwMDAxMDk0OTE0LmpwZWc.webp",
+      "contentId": "B9MLZxR38j7E37bOQM46EmJzn2vy1l6a"
+    },
     {
       "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612033008yckdHU:QyPgMRXZq6NwzO8de96Ak59K7zWYan2V",
       "transactionDateIso": "2026-12-03T07:01:41.916Z",
