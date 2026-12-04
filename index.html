@@ -95,6 +95,49 @@
       cursor: pointer;
     }
     .btn-refresh:active { opacity: 0.75; }
+    .week-switcher {
+      display: none;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      margin-bottom: 12px;
+      background: var(--bg-top);
+      border: 1px solid var(--border-card);
+      border-radius: 10px;
+      padding: 4px;
+    }
+    .week-switcher.show { display: grid; }
+    .wk-tab {
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-muted);
+      border-radius: 7px;
+      padding: 7px 8px;
+      cursor: pointer;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      transition: background 0.15s, color 0.15s;
+    }
+    .wk-tab .wk-t { font-size: 12px; font-weight: 700; }
+    .wk-tab .wk-d {
+      font-size: 10px;
+      color: var(--text-dim);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .wk-tab.active {
+      background: var(--ok-bg);
+      border-color: #2d543e;
+      color: var(--ok-fg);
+    }
+    .wk-tab.active .wk-d { color: var(--price); }
+    .wk-tab.prev.active {
+      background: #1c2838;
+      border-color: #2e4868;
+      color: var(--accent);
+    }
+    .wk-tab.prev.active .wk-d { color: #93c5fd; }
     .card {
       background: var(--bg-card);
       border: 1px solid var(--border-card);
@@ -495,6 +538,17 @@
       </div>
     </div>
 
+    <div id="weekSwitcher" class="week-switcher">
+      <button id="wkBtnCurrent" class="wk-tab active" type="button" onclick="selectWeek('current')">
+        <span class="wk-t">Minggu Ini</span>
+        <span id="wkSubCurrent" class="wk-d">-</span>
+      </button>
+      <button id="wkBtnPrev" class="wk-tab prev" type="button" onclick="selectWeek('previous')">
+        <span class="wk-t">Minggu Lalu</span>
+        <span id="wkSubPrev" class="wk-d">-</span>
+      </button>
+    </div>
+
     <div class="card">
       <div class="table-scroll">
         <table>
@@ -673,12 +727,92 @@
     }
 
     const HIST_PAGE_SIZE = 10;
+    let payloadData = null;
+    let activeWeekMode = 'current';
     let allHistory = [];
     let historyFilter = 'ALL';
     let historyPage = 1;
     let historyOpen = false;
     let lastWheelAt = 0;
     let touchStartX = 0;
+
+    function fmtShortSpan(startYmd, endYmd) {
+      if (!startYmd || !endYmd) return '-';
+      const p1 = startYmd.split('-');
+      const p2 = endYmd.split('-');
+      const s1 = parseInt(p1[2], 10) + ' ' + (MONTHS[parseInt(p1[1], 10) - 1] || '');
+      const s2 = parseInt(p2[2], 10) + ' ' + (MONTHS[parseInt(p2[1], 10) - 1] || '');
+      return s1 + ' – ' + s2;
+    }
+
+    window.selectWeek = function(mode) {
+      if (!payloadData) return;
+      if (mode === 'previous' && !payloadData.previousWeek) return;
+      activeWeekMode = mode;
+      historyPage = 1;
+      renderActiveWeek();
+    };
+
+    function renderActiveWeek() {
+      if (!payloadData) return;
+      const hasPrev = Boolean(payloadData.previousWeek);
+      if (activeWeekMode === 'previous' && !hasPrev) activeWeekMode = 'current';
+      const active = activeWeekMode === 'previous' && hasPrev ? payloadData.previousWeek : payloadData;
+
+      const sw = document.getElementById('weekSwitcher');
+      sw.className = hasPrev ? 'week-switcher show' : 'week-switcher';
+      if (hasPrev) {
+        document.getElementById('wkSubCurrent').textContent = fmtShortSpan(payloadData.weekStart, payloadData.weekEnd);
+        document.getElementById('wkSubPrev').textContent = fmtShortSpan(payloadData.previousWeek.weekStart, payloadData.previousWeek.weekEnd);
+        document.getElementById('wkBtnCurrent').className = 'wk-tab' + (activeWeekMode === 'current' ? ' active' : '');
+        document.getElementById('wkBtnPrev').className = 'wk-tab prev' + (activeWeekMode === 'previous' ? ' active' : '');
+      }
+
+      const prefix = activeWeekMode === 'previous' ? 'Minggu Lalu · ' : 'Minggu Ini · ';
+      document.getElementById('weekLabel').textContent =
+        (hasPrev ? prefix : '') + 'Jum, ' + fmtYmd(active.weekStart) + ' – Kam, ' + fmtYmd(active.weekEnd);
+      document.getElementById('updatedAt').textContent = fmtUpdated(payloadData.updatedAt);
+
+      const days = Array.isArray(active.days) ? active.days : [];
+      const rows = Array.isArray(active.rows) ? active.rows : [];
+
+      const headHtml =
+        '<tr>' +
+        '<th class="col-name">Nama</th>' +
+        days.map(d => '<th>' + esc(d.dayShort) + '<span class="sub">' + esc(d.dayLabel) + '</span></th>').join('') +
+        '<th class="col-total">Total</th>' +
+        '<th class="col-bonus">Bonus</th>' +
+        '</tr>';
+      document.getElementById('thead').innerHTML = headHtml;
+
+      if (rows.length === 0) {
+        document.getElementById('tbody').innerHTML =
+          '<tr><td colspan="' + (days.length + 3) + '" class="state-msg">Belum ada data poin minggu ini.</td></tr>';
+      } else {
+        document.getElementById('tbody').innerHTML = rows.map(r => {
+          const pts = Array.isArray(r.dailyPoints) ? r.dailyPoints : [];
+          const bonus = calcWorkerBonus(r.totalPoints);
+          return '<tr>' +
+            '<td class="col-name">' + esc(r.name) + '</td>' +
+            pts.map(v => '<td class="' + (v > 0 ? '' : 'zero') + '">' + esc(v) + '</td>').join('') +
+            '<td class="col-total">' + esc(r.totalPoints) + '</td>' +
+            '<td class="col-bonus' + (bonus > 0 ? '' : ' zero') + '">' + esc(fmtBonus(bonus)) + '</td>' +
+            '</tr>';
+        }).join('');
+      }
+
+      // Update History member filter dropdown + paginated list for the selected week
+      const sel = document.getElementById('historyFilter');
+      const prevVal = historyFilter;
+      sel.innerHTML = '<option value="ALL">Semua Nama</option>' +
+        rows.map(r => '<option value="' + esc(r.name) + '"' + (prevVal === r.name ? ' selected' : '') + '>' + esc(r.name) + '</option>').join('');
+      if (prevVal !== 'ALL' && !rows.some(r => r.name === prevVal)) {
+        historyFilter = 'ALL';
+        sel.value = 'ALL';
+      }
+      allHistory = Array.isArray(active.history) ? active.history : [];
+      renderHistory();
+    }
 
     window.toggleBonusCard = function() {
       const card = document.getElementById('bonusCard');
@@ -835,45 +969,8 @@
           data = await fetchJsonStatic();
         }
 
-        document.getElementById('weekLabel').textContent =
-          'Jum, ' + fmtYmd(data.weekStart) + ' – Kam, ' + fmtYmd(data.weekEnd);
-        document.getElementById('updatedAt').textContent = fmtUpdated(data.updatedAt);
-
-        const days = Array.isArray(data.days) ? data.days : [];
-        const rows = Array.isArray(data.rows) ? data.rows : [];
-
-        const headHtml =
-          '<tr>' +
-          '<th class="col-name">Nama</th>' +
-          days.map(d => '<th>' + esc(d.dayShort) + '<span class="sub">' + esc(d.dayLabel) + '</span></th>').join('') +
-          '<th class="col-total">Total</th>' +
-          '<th class="col-bonus">Bonus</th>' +
-          '</tr>';
-        document.getElementById('thead').innerHTML = headHtml;
-
-        if (rows.length === 0) {
-          document.getElementById('tbody').innerHTML =
-            '<tr><td colspan="' + (days.length + 3) + '" class="state-msg">Belum ada data poin minggu ini.</td></tr>';
-        } else {
-          document.getElementById('tbody').innerHTML = rows.map(r => {
-            const pts = Array.isArray(r.dailyPoints) ? r.dailyPoints : [];
-            const bonus = calcWorkerBonus(r.totalPoints);
-            return '<tr>' +
-              '<td class="col-name">' + esc(r.name) + '</td>' +
-              pts.map(v => '<td class="' + (v > 0 ? '' : 'zero') + '">' + esc(v) + '</td>').join('') +
-              '<td class="col-total">' + esc(r.totalPoints) + '</td>' +
-              '<td class="col-bonus' + (bonus > 0 ? '' : ' zero') + '">' + esc(fmtBonus(bonus)) + '</td>' +
-              '</tr>';
-          }).join('');
-        }
-
-        // Update History member filter dropdown + paginated list
-        const sel = document.getElementById('historyFilter');
-        const prevVal = historyFilter;
-        sel.innerHTML = '<option value="ALL">Semua Nama</option>' +
-          rows.map(r => '<option value="' + esc(r.name) + '"' + (prevVal === r.name ? ' selected' : '') + '>' + esc(r.name) + '</option>').join('');
-        allHistory = Array.isArray(data.history) ? data.history : [];
-        renderHistory();
+        payloadData = data;
+        renderActiveWeek();
       } catch (err) {
         document.getElementById('tbody').innerHTML =
           '<tr><td colspan="10" class="state-msg">Gagal memuat data (' + esc(err.message) + '). Coba klik Refresh.</td></tr>';
