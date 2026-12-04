@@ -345,7 +345,7 @@
       "code3": "YBI",
       "fototreeName": "Paket Senin Juli",
       "filename": "YBI_7225.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/fazEt4BaNoylZSeS81lV9kfes2RYGvHaQS0048rinU4/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZDQ1ZWEyOWZkNDkwMDAxNDAzYjE5LmpwZWc.webp",
       "contentId": "5mgZbM0DyoWGQPnv3LRVEn4Bap2N8P3Q"
@@ -639,7 +639,7 @@
       "contentId": "4zZoAOgp3YxwRDVBYJBqENyvDWKLVJ1R"
     }
   ],
-  "updatedAt": "2026-12-04T16:01:52.405Z",
+  "updatedAt": "2026-12-04T16:11:48.967Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
