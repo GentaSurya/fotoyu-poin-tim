@@ -68,7 +68,7 @@
     {
       "name": "DARMA",
       "dailyPoints": [
-        4,
+        6,
         0,
         0,
         0,
@@ -76,7 +76,7 @@
         0,
         0
       ],
-      "totalPoints": 4
+      "totalPoints": 6
     },
     {
       "name": "FAISAL",
@@ -158,6 +158,38 @@
     }
   ],
   "history": [
+    {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612044214E5z2B4:RyWeJMQlqOdkDjgAx34XG4m2n5xB806N",
+      "transactionDateIso": "2026-12-04T12:18:56.166Z",
+      "transactionDateLocal": "2026-12-04",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "02H",
+      "fototreeName": "Paket Jumat Juli",
+      "filename": "02H_1646.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/EOxqzMJ1Zz79ZrZl1hCXJ1A-ChiH9DtqIs7qWAzVhDk/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMmE1ZTg5ZDAxYmYwMDAxMjVjNGI1LmpwZWc.webp",
+      "contentId": "RyWeJMQlqOdkDjgAx34XG4m2n5xB806N"
+    },
+    {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612045139j716m9:gM1YO8Lo3nVGb3n9A5N0wx50lbAdXQRv",
+      "transactionDateIso": "2026-12-04T12:18:01.724Z",
+      "transactionDateLocal": "2026-12-04",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "02H",
+      "fototreeName": "Paket Jumat Juli",
+      "filename": "02H_0833.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/omKGQr139EF4fP6tvtGS8xMe8P2v36meATRmCdr7_1g/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMmFlNzhkM2RiOTIwMDAxZTRhYTQ3LmpwZWc.webp",
+      "contentId": "gM1YO8Lo3nVGb3n9A5N0wx50lbAdXQRv"
+    },
     {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612048152Me91fR:B9MLZxR38j7E37bW2y2DEmJzn2vy1l6a",
       "transactionDateIso": "2026-12-04T12:14:55.031Z",
@@ -511,7 +543,7 @@
       "contentId": "4zZoAOgp3YxwRDVBYJBqENyvDWKLVJ1R"
     }
   ],
-  "updatedAt": "2026-12-04T12:17:10.482Z",
+  "updatedAt": "2026-12-04T12:27:10.970Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
