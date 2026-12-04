@@ -169,7 +169,7 @@
       "code3": "ALD",
       "fototreeName": "Purwokerto Village Run 2026",
       "filename": "ALD_6426.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/HB0-nATZS1FxQD6fDXzXGlu9TmQqCY0hjS013SlweTA/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYjlhZWZkM2RhZTcwMDAxMzExNzY1LmpwZWc.webp",
       "contentId": "6yZDMYRevzbE9QLJRQ66E1W4x2gAqXO9"
@@ -313,7 +313,7 @@
       "code3": "ALD",
       "fototreeName": "Purwokerto Village Run 2026",
       "filename": "ALD_2107.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/BrkB1jaG8C_78-ZywuqY2MTT8F5kl5gl9RniRa45zzM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYjhjMTI4Nzk3MjAwMDAxOTkwNGFkLmpwZWc.webp",
       "contentId": "e3Rpm1927rawq4n99bgnGzdWKDAByN8j"
@@ -361,7 +361,7 @@
       "code3": "ACE",
       "fototreeName": "Paket Minggu Juli",
       "filename": "ACE_2832.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/s15VZ6j4VBAcUo0kzWYWLfgnb9OEC7ULC8HJnNx6Ioo/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwMmQxN2E5MGMzNjEwMDAxODViMWYyLmpwZWc.webp",
       "contentId": "4yMZBN7lojWke41aWomnwzrR3mbgAQ5O"
@@ -425,7 +425,7 @@
       "code3": "YBI",
       "fototreeName": "Desa Adat Sanur",
       "filename": "YBI_5958.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/uct1XMZR4f_J-QKx3hvc2TVTEeWYSRKSfboxHAVSO3c/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMTQ3NjA2NjI4ZjAwMDAxNTczMjVkLmpwZWc.webp",
       "contentId": "qPW7AgNKav4wWbneNjV5GX2mndozRe93"
@@ -639,7 +639,7 @@
       "contentId": "4zZoAOgp3YxwRDVBYJBqENyvDWKLVJ1R"
     }
   ],
-  "updatedAt": "2026-12-04T15:47:10.414Z",
+  "updatedAt": "2026-12-04T15:56:16.919Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
