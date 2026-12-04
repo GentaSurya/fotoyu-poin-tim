@@ -68,7 +68,7 @@
     {
       "name": "DARMA",
       "dailyPoints": [
-        6,
+        7,
         0,
         0,
         0,
@@ -76,7 +76,7 @@
         0,
         0
       ],
-      "totalPoints": 6
+      "totalPoints": 7
     },
     {
       "name": "FAISAL",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612040634X5se0a:Z0AjWQoxgbOExZDlPXpKwmzpV8qeY6lP",
+      "transactionDateIso": "2026-12-04T13:02:22.792Z",
+      "transactionDateLocal": "2026-12-04",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "02H",
+      "fototreeName": "Paket Jumat Juli",
+      "filename": "02H_3004.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/rxGSD4TLgEb6T_wsbn8MZeaA_Qprc9lYzsAPcMpihJE/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMmFiMGJmOTJiOTYwMDAxMzg1NzFiLmpwZWc.webp",
+      "contentId": "Z0AjWQoxgbOExZDlPXpKwmzpV8qeY6lP"
+    },
     {
       "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:9e950c09-a7b0-4444-ad41-7ea117c53709:2612043702QkKYdE:XoPyW87aOA1k2jeOLdnzk4MLg36vQBJz",
       "transactionDateIso": "2026-12-04T12:44:52.911Z",
@@ -607,7 +623,7 @@
       "contentId": "4zZoAOgp3YxwRDVBYJBqENyvDWKLVJ1R"
     }
   ],
-  "updatedAt": "2026-12-04T12:57:10.305Z",
+  "updatedAt": "2026-12-04T13:07:10.843Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
@@ -1579,7 +1595,7 @@
         "code3": "MKS",
         "fototreeName": "ChromaTree",
         "filename": "MKS_5781.JPG",
-        "status": "PENDING",
+        "status": "COMPLETED",
         "points": 1,
         "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/dQXE8M7wrDrKpl4YB2DBF9GfMp8P6fEfbT5CReTO2Og/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwNDFkNjhlYjU2YTQwMDAxYzc5ZGQzLmpwZWc.webp",
         "contentId": "qPW7AgNKav4wWbPMz10NGX2mndozRe93"
