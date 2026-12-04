@@ -146,7 +146,7 @@
     {
       "name": "YUBI",
       "dailyPoints": [
-        3,
+        5,
         0,
         0,
         0,
@@ -154,10 +154,42 @@
         0,
         0
       ],
-      "totalPoints": 3
+      "totalPoints": 5
     }
   ],
   "history": [
+    {
+      "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612041899OBt8Qb:xa0V4y19jnKwKr7RxeAnG5dXDbZWo7lY",
+      "transactionDateIso": "2026-12-04T12:35:47.117Z",
+      "transactionDateLocal": "2026-12-04",
+      "saleType": "photo",
+      "memberNames": [
+        "YUBI"
+      ],
+      "code3": "YBI",
+      "fototreeName": "Paket Jumat Juli",
+      "filename": "YBI_6698.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Qf9pIOF_tO71sAxWfxPCaMdAQ72QBziAv6xaKzjA24s/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMmEzY2NmOTJiOTYwMDAxMzVjYWZhLmpwZWc.webp",
+      "contentId": "xa0V4y19jnKwKr7RxeAnG5dXDbZWo7lY"
+    },
+    {
+      "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612041899OBt8Qb:WXxR0bzyMe3GmW9VgWQ8k7YPNVl58mQO",
+      "transactionDateIso": "2026-12-04T12:35:47.117Z",
+      "transactionDateLocal": "2026-12-04",
+      "saleType": "photo",
+      "memberNames": [
+        "YUBI"
+      ],
+      "code3": "YBI",
+      "fototreeName": "Paket Jumat Juli",
+      "filename": "YBI_6741.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/LbtUmDdUhT-g549MlyRwFKXb5yXIm3FO5J-8YZj0lY0/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMmEzZDBiMzNjOTEwMDAxYzJhMWU0LmpwZWc.webp",
+      "contentId": "WXxR0bzyMe3GmW9VgWQ8k7YPNVl58mQO"
+    },
     {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612044214E5z2B4:RyWeJMQlqOdkDjgAx34XG4m2n5xB806N",
       "transactionDateIso": "2026-12-04T12:18:56.166Z",
@@ -543,7 +575,7 @@
       "contentId": "4zZoAOgp3YxwRDVBYJBqENyvDWKLVJ1R"
     }
   ],
-  "updatedAt": "2026-12-04T12:27:10.970Z",
+  "updatedAt": "2026-12-04T12:37:10.817Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
