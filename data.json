@@ -42,7 +42,7 @@
     {
       "name": "ALDAN",
       "dailyPoints": [
-        3,
+        4,
         0,
         0,
         0,
@@ -50,7 +50,7 @@
         0,
         0
       ],
-      "totalPoints": 3
+      "totalPoints": 4
     },
     {
       "name": "ASEP",
@@ -159,6 +159,22 @@
   ],
   "history": [
     {
+      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:26120482448yRKSD:6yZDMYRevzbE9QLJRQ66E1W4x2gAqXO9",
+      "transactionDateIso": "2026-12-04T15:37:10.621Z",
+      "transactionDateLocal": "2026-12-04",
+      "saleType": "photo",
+      "memberNames": [
+        "ALDAN"
+      ],
+      "code3": "ALD",
+      "fototreeName": "Purwokerto Village Run 2026",
+      "filename": "ALD_6426.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/HB0-nATZS1FxQD6fDXzXGlu9TmQqCY0hjS013SlweTA/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYjlhZWZkM2RhZTcwMDAxMzExNzY1LmpwZWc.webp",
+      "contentId": "6yZDMYRevzbE9QLJRQ66E1W4x2gAqXO9"
+    },
+    {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612040634X5se0a:Z0AjWQoxgbOExZDlPXpKwmzpV8qeY6lP",
       "transactionDateIso": "2026-12-04T13:02:22.792Z",
       "transactionDateLocal": "2026-12-04",
@@ -185,7 +201,7 @@
       "code3": "SAA",
       "fototreeName": "Desa Adat Sanur",
       "filename": "SAA_3521.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/OkwxGq4I_r9MOg7bzQSLUaaRcHHrP70-YAyTr3CdDLY/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMTRmZTNhYTMwNDIwMDAxNGQ2YTUxLmpwZWc.webp",
       "contentId": "XoPyW87aOA1k2jeOLdnzk4MLg36vQBJz"
@@ -505,7 +521,7 @@
       "code3": "SAA",
       "fototreeName": "Desa Adat Sanur",
       "filename": "SAA_1373.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/KMJJH-ar9s7VclnMRSZiVQAZKbtbj0_ImqaGyyAX7QU/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMTU0N2Y5ZDAxYmYwMDAxZmUzZWIwLmpwZWc.webp",
       "contentId": "oVK7jM90WPxG6jYeJRArGXrmJdYvg23y"
@@ -623,7 +639,7 @@
       "contentId": "4zZoAOgp3YxwRDVBYJBqENyvDWKLVJ1R"
     }
   ],
-  "updatedAt": "2026-12-04T15:37:10.214Z",
+  "updatedAt": "2026-12-04T15:47:10.414Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
