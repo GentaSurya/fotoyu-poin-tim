@@ -134,14 +134,14 @@
       "name": "YONA",
       "dailyPoints": [
         1,
-        5,
+        6,
         0,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 6
+      "totalPoints": 7
     },
     {
       "name": "YUBI",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612054402HKCF77:6yZDMYRevzbE9QvZmxNBE1W4x2gAqXO9",
+      "transactionDateIso": "2026-12-05T14:25:57.767Z",
+      "transactionDateLocal": "2026-12-05",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "Basra loops",
+      "filename": "WIN_7026.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/sgqjhuNL8OGu7mPSRTCPcWL-L3yFb5gFzSNSdADtlM0/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMzZiYTM4YTUwZDQwMDAxYWE5MzUwLmpwZWc.webp",
+      "contentId": "6yZDMYRevzbE9QvZmxNBE1W4x2gAqXO9"
+    },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612055068JS25lB:e3Rpm1927rawq4nr1aD2GzdWKDAByN8j",
       "transactionDateIso": "2026-12-05T14:07:42.982Z",
@@ -1731,7 +1747,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-05T14:21:08.763Z",
+  "updatedAt": "2026-12-05T14:31:08.782Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
@@ -1935,7 +1951,7 @@
         "code3": "YBI",
         "fototreeName": "Paket Minggu Juli",
         "filename": "YBI_6581.JPG",
-        "status": "PENDING",
+        "status": "COMPLETED",
         "points": 1,
         "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/DzoTkg08-5FTJfhapCUXQMzlpKwd9I_QAgUx4weW59U/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwMmJjZDE5YWI0N2MwMDAxYzE2MGQyLmpwZWc.webp",
         "contentId": "r6v4DPWYO5gkAn5XKXVVEa7mx9KoZpbe"
