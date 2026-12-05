@@ -148,16 +148,32 @@
       "dailyPoints": [
         5,
         13,
-        0,
+        1,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 18
+      "totalPoints": 19
     }
   ],
   "history": [
+    {
+      "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:26120560328Xa8Yp:e3Rpm1927rawq49DY3ybGzdWKDAByN8j",
+      "transactionDateIso": "2026-12-05T17:21:56.104Z",
+      "transactionDateLocal": "2026-12-06",
+      "saleType": "photo",
+      "memberNames": [
+        "YUBI"
+      ],
+      "code3": "YBI",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "YBI_7375.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/gyqqoCrHxxSAtQarTIX9PxZqTYsaJlwzAojov3HNkkY/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxM2RjYTZiNWI4YzkwMDAxOGQ3YWRjLmpwZWc.webp",
+      "contentId": "e3Rpm1927rawq49DY3ybGzdWKDAByN8j"
+    },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612059165WOFln0:a1vg0n4YxAKkP18pnqdPERdBZeMNPQLJ",
       "transactionDateIso": "2026-12-05T14:40:46.386Z",
@@ -201,7 +217,7 @@
       "code3": "WIN",
       "fototreeName": "Basra loops",
       "filename": "WIN_7026.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/sgqjhuNL8OGu7mPSRTCPcWL-L3yFb5gFzSNSdADtlM0/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMzZiYTM4YTUwZDQwMDAxYWE5MzUwLmpwZWc.webp",
       "contentId": "6yZDMYRevzbE9QvZmxNBE1W4x2gAqXO9"
@@ -313,7 +329,7 @@
       "code3": "WIN",
       "fototreeName": "Basra loops",
       "filename": "WIN_3913.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/_c5xwwmiVN40v3gcHkdxy3HAiSWR6vv3Sf4zRH5UmDw/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMzYwMzlmNzE2YzAwMDAxMzgzYzA0LmpwZWc.webp",
       "contentId": "4yMZBN7lojWke4eMRNXLwzrR3mbgAQ5O"
@@ -1779,7 +1795,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-05T15:06:35.320Z",
+  "updatedAt": "2026-12-05T20:00:42.560Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
