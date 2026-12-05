@@ -169,7 +169,7 @@
       "code3": "ALD",
       "fototreeName": "Basra loops",
       "filename": "ALD_7267.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/iCrce6j99A7Gy4c-HP8COIl6370Uu6gDska_EdVhX14/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMzY4MDUzZDFjOTgwMDAxN2UzNDk2LmpwZWc.webp",
       "contentId": "qPW7AgNKav4wWbq9W2B5GX2mndozRe93"
@@ -249,7 +249,7 @@
       "code3": "ALD",
       "fototreeName": "Basra loops",
       "filename": "ALD_5810.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/yaAEAvF_bG2SnZTY9c9E9wRgSETCx7MLt9Oeh_txsl8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMzZlYTIxNDAwYzkwMDAxNWZkYjBmLmpwZWc.webp",
       "contentId": "Xdjv70WpeODE8Dy8o6ABEPLAyb8xVBQz"
@@ -345,7 +345,7 @@
       "code3": "ALD",
       "fototreeName": "Basra loops",
       "filename": "ALD_6912.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/HiVg87XDNt3oQR_pK2RPdQllKTjTNc0nvPEM6pGSrEw/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMzVkNTg3OTUwYTUwMDAxNmQzNTg3LmpwZWc.webp",
       "contentId": "rPbMo71avnYwMQepBzBbweOALWNqRQd3"
@@ -409,7 +409,7 @@
       "code3": "WIN",
       "fototreeName": "Basra loops",
       "filename": "WIN_0905.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ZnrdO_ODztqfU9CdT25vUla2Y9UXLdvEtzDmz1N3BiI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMzY5NmE3OTUwYTUwMDAxNzBkMjRmLmpwZWc.webp",
       "contentId": "r6v4DPWYO5gkAnL2zz6NEa7mx9KoZpbe"
@@ -1267,7 +1267,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-05T08:34:41.728Z",
+  "updatedAt": "2026-12-05T08:40:42.742Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
