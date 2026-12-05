@@ -43,7 +43,20 @@
       "name": "ALDAN",
       "dailyPoints": [
         4,
-        18,
+        19,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totalPoints": 23
+    },
+    {
+      "name": "ASEP",
+      "dailyPoints": [
+        9,
+        13,
         0,
         0,
         0,
@@ -51,19 +64,6 @@
         0
       ],
       "totalPoints": 22
-    },
-    {
-      "name": "ASEP",
-      "dailyPoints": [
-        9,
-        12,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "totalPoints": 21
     },
     {
       "name": "DARMA",
@@ -158,6 +158,38 @@
     }
   ],
   "history": [
+    {
+      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612059165WOFln0:a1vg0n4YxAKkP18pnqdPERdBZeMNPQLJ",
+      "transactionDateIso": "2026-12-05T14:40:46.386Z",
+      "transactionDateLocal": "2026-12-05",
+      "saleType": "photo",
+      "memberNames": [
+        "ALDAN"
+      ],
+      "code3": "ALD",
+      "fototreeName": "Ubud Running Festival 2026",
+      "filename": "ALD_1507.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Qy0U4COfMB-z_3ckjhgtN9aYBi3QuBxnxM-VGA7Zep0/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwMmYyZDYxMTY1NDMwMDAxMzUxOWUzLmpwZWc.webp",
+      "contentId": "a1vg0n4YxAKkP18pnqdPERdBZeMNPQLJ"
+    },
+    {
+      "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:9e950c09-a7b0-4444-ad41-7ea117c53709:2612055672NE0bZu:4oAOZa086BWwo9QOZ2WKERydM7eD9grj",
+      "transactionDateIso": "2026-12-05T14:34:08.140Z",
+      "transactionDateLocal": "2026-12-05",
+      "saleType": "photo",
+      "memberNames": [
+        "ASEP"
+      ],
+      "code3": "SAA",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "SAA_7149.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/FZdnqUeG1xtizlizxUnWBoJie_CYG85WX3T0dWTA2k8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxM2ZiZTZkM2RiOTIwMDAxMDc1ZTk3LmpwZWc.webp",
+      "contentId": "4oAOZa086BWwo9QOZ2WKERydM7eD9grj"
+    },
     {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612054402HKCF77:6yZDMYRevzbE9QvZmxNBE1W4x2gAqXO9",
       "transactionDateIso": "2026-12-05T14:25:57.767Z",
@@ -1747,7 +1779,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-05T14:31:08.782Z",
+  "updatedAt": "2026-12-05T14:41:08.649Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
