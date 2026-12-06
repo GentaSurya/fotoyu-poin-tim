@@ -57,26 +57,26 @@
       "dailyPoints": [
         9,
         13,
-        16,
+        10,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 38
+      "totalPoints": 32
     },
     {
       "name": "DARMA",
       "dailyPoints": [
         7,
         6,
-        40,
+        41,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 53
+      "totalPoints": 54
     },
     {
       "name": "FAISAL",
@@ -96,13 +96,13 @@
       "dailyPoints": [
         2,
         5,
-        9,
+        10,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 16
+      "totalPoints": 17
     },
     {
       "name": "FERMAN",
@@ -148,13 +148,13 @@
       "dailyPoints": [
         5,
         13,
-        14,
+        15,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 32
+      "totalPoints": 33
     }
   ],
   "history": [
@@ -164,15 +164,18 @@
       "transactionDateLocal": "2026-12-06",
       "saleType": "package",
       "memberNames": [
-        "ASEP"
+        "ASEP",
+        "DARMA",
+        "FENDI",
+        "YUBI"
       ],
-      "code3": "SAA",
+      "code3": "000, ACE, O2H, SAA, YBI",
       "fototreeName": "Paket Minggu Juli",
-      "filename": "1 foto klaim",
+      "filename": "89 foto klaim",
       "status": "WAITING_HIRES",
-      "points": 7,
+      "points": 1,
       "poolPoints": 7,
-      "participantCount": 1,
+      "participantCount": 5,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/1VIBuF_rqTxbPFhAfh8Iujr_OJ7VljtyW-KXfb6v6HY/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGQ1YzBhNGIyOWMwMDAxYTg0ZTViLmpwZWc.webp",
       "contentId": "LJjYmA6odDbElbD6V4ZVwpRvxzK8OPgQ"
     },
@@ -2970,7 +2973,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-06T07:08:32.285Z",
+  "updatedAt": "2026-12-06T07:12:27.226Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
