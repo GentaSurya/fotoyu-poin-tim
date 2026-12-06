@@ -148,16 +148,32 @@
       "dailyPoints": [
         5,
         13,
-        15,
+        16,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 33
+      "totalPoints": 34
     }
   ],
   "history": [
+    {
+      "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612066189QBHm7W:XOlBnJYA0dKEnRpP84W9EmaZ34pz1PxM",
+      "transactionDateIso": "2026-12-06T08:20:53.866Z",
+      "transactionDateLocal": "2026-12-06",
+      "saleType": "photo",
+      "memberNames": [
+        "YUBI"
+      ],
+      "code3": "YBI",
+      "fototreeName": "Paket Minggu Juli",
+      "filename": "YBI_9141.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/T1KaQYnxCgqAkNnySpOVfZCeuFZfTeE-cjLcawgdbcg/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGEzMTE4ZTg1NGUwMDAxOTg5MjFhLmpwZWc.webp",
+      "contentId": "XOlBnJYA0dKEnRpP84W9EmaZ34pz1PxM"
+    },
     {
       "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:0b54994b-d4cd-4013-8d5a-d27edad90e39:261206404584KlAx:Z0AjWQoxgbOExZ07NWYVwmzpV8qeY6lP",
       "transactionDateIso": "2026-12-06T08:06:17.532Z",
@@ -3021,7 +3037,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-06T08:18:32.406Z",
+  "updatedAt": "2026-12-06T08:28:32.591Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
