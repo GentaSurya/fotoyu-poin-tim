@@ -96,13 +96,13 @@
       "dailyPoints": [
         2,
         5,
-        6,
+        7,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 13
+      "totalPoints": 14
     },
     {
       "name": "FERMAN",
@@ -148,16 +148,48 @@
       "dailyPoints": [
         5,
         13,
-        12,
+        13,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 30
+      "totalPoints": 31
     }
   ],
   "history": [
+    {
+      "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:261206836572AA52:B9MLZxR38j7E37LJLP7lEmJzn2vy1l6a",
+      "transactionDateIso": "2026-12-06T05:12:35.924Z",
+      "transactionDateLocal": "2026-12-06",
+      "saleType": "photo",
+      "memberNames": [
+        "FENDI"
+      ],
+      "code3": "ACE",
+      "fototreeName": "Paket Minggu Juli",
+      "filename": "ACE_9725.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/5RA6wbCuv80KmkGSajmJMSSMPxgJrUObJcwfy5EjBIE/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGNiMmM0NzdhZjEwMDAxNDIwMGYyLmpwZWc.webp",
+      "contentId": "B9MLZxR38j7E37LJLP7lEmJzn2vy1l6a"
+    },
+    {
+      "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612065235jy0XJ3:Od4xMa526o0Ggzn8xxZoEDy9mQjWZ8Ye",
+      "transactionDateIso": "2026-12-06T05:08:54.909Z",
+      "transactionDateLocal": "2026-12-06",
+      "saleType": "photo",
+      "memberNames": [
+        "YUBI"
+      ],
+      "code3": "YBI",
+      "fototreeName": "Paket Minggu Juli",
+      "filename": "YBI_3253.JPG",
+      "status": "PENDING",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ZZtyt8afOOjuaGnXjBcbOLStN_rrF2zEBgWxpcq_490/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGVkZjk4YTUwZDQwMDAxZDU2MjMxLmpwZWc.webp",
+      "contentId": "Od4xMa526o0Ggzn8xxZoEDy9mQjWZ8Ye"
+    },
     {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:26120602276tbNpi:gM1YO8Lo3nVGb3mVx4bzwx50lbAdXQRv",
       "transactionDateIso": "2026-12-06T05:01:57.671Z",
@@ -2787,7 +2819,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-06T05:08:31.763Z",
+  "updatedAt": "2026-12-06T05:18:33.267Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
