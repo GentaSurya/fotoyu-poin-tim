@@ -57,13 +57,13 @@
       "dailyPoints": [
         9,
         13,
-        9,
+        16,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 31
+      "totalPoints": 38
     },
     {
       "name": "DARMA",
@@ -158,6 +158,24 @@
     }
   ],
   "history": [
+    {
+      "id": "pkg:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612063256cUHazT:pkg",
+      "transactionDateIso": "2026-12-06T06:51:42.661Z",
+      "transactionDateLocal": "2026-12-06",
+      "saleType": "package",
+      "memberNames": [
+        "ASEP"
+      ],
+      "code3": "SAA",
+      "fototreeName": "Paket Minggu Juli",
+      "filename": "1 foto klaim",
+      "status": "WAITING_HIRES",
+      "points": 7,
+      "poolPoints": 7,
+      "participantCount": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/1VIBuF_rqTxbPFhAfh8Iujr_OJ7VljtyW-KXfb6v6HY/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGQ1YzBhNGIyOWMwMDAxYTg0ZTViLmpwZWc.webp",
+      "contentId": "LJjYmA6odDbElbD6V4ZVwpRvxzK8OPgQ"
+    },
     {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612069535sEhppv:xa0V4y19jnKwKrl5lzLnG5dXDbZWo7lY",
       "transactionDateIso": "2026-12-06T06:39:22.491Z",
@@ -2706,7 +2724,7 @@
       "code3": "02H",
       "fototreeName": "Paket Rabu Juli",
       "filename": "02H_6239.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/pcoR-BJ-ikrBzNw1Zn8gvEGlb-dtlIOskgnORU4l7Sw/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMjY3MTVkM2RiOTIwMDAxZGNjODljLmpwZWc.webp",
       "contentId": "Xdjv70WpeODE8DbdOgjXEPLAyb8xVBQz"
@@ -2952,7 +2970,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-06T06:58:34.914Z",
+  "updatedAt": "2026-12-06T07:08:32.285Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
