@@ -70,13 +70,13 @@
       "dailyPoints": [
         7,
         6,
-        39,
+        40,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 52
+      "totalPoints": 53
     },
     {
       "name": "FAISAL",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612069535sEhppv:xa0V4y19jnKwKrl5lzLnG5dXDbZWo7lY",
+      "transactionDateIso": "2026-12-06T06:39:22.491Z",
+      "transactionDateLocal": "2026-12-06",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "O2H",
+      "fototreeName": "Paket Minggu Juli",
+      "filename": "O2H_7271.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/tYA4je6oCe34t74mdNEb2TlpKtrNP3leiHzXT-3sr78/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGM2OTZmOTM4N2QwMDAxMTc1OTIxLmpwZWc.webp",
+      "contentId": "xa0V4y19jnKwKrl5lzLnG5dXDbZWo7lY"
+    },
     {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612062807y8X8iQ:Xdjv70WpeODE8Dy63KqrEPLAyb8xVBQz",
       "transactionDateIso": "2026-12-06T06:20:12.493Z",
@@ -2936,7 +2952,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-06T06:38:31.970Z",
+  "updatedAt": "2026-12-06T06:48:32.140Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
