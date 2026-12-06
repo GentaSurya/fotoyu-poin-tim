@@ -57,13 +57,13 @@
       "dailyPoints": [
         9,
         13,
-        2,
+        3,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 24
+      "totalPoints": 25
     },
     {
       "name": "DARMA",
@@ -96,13 +96,13 @@
       "dailyPoints": [
         2,
         5,
-        3,
+        5,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 10
+      "totalPoints": 12
     },
     {
       "name": "FERMAN",
@@ -158,6 +158,54 @@
     }
   ],
   "history": [
+    {
+      "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612062086Gpcu34:a1vg0n4YxAKkP18mYx6PERdBZeMNPQLJ",
+      "transactionDateIso": "2026-12-06T03:40:27.072Z",
+      "transactionDateLocal": "2026-12-06",
+      "saleType": "photo",
+      "memberNames": [
+        "FENDI"
+      ],
+      "code3": "ACE",
+      "fototreeName": "Paket Rabu Juli",
+      "filename": "ACE_8621.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/fobKlB3iW9uCYJwxv1sAws16tbMCGwdJF5Jbixdq1DQ/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwNmNkOWFkYjQyZTQwMDAxZDRiNTE1LmpwZWc.webp",
+      "contentId": "a1vg0n4YxAKkP18mYx6PERdBZeMNPQLJ"
+    },
+    {
+      "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612067916wDB2ot:7mnMVX8o2Aak4Q4V92noE6p54ZY3zbQJ",
+      "transactionDateIso": "2026-12-06T03:40:02.640Z",
+      "transactionDateLocal": "2026-12-06",
+      "saleType": "photo",
+      "memberNames": [
+        "FENDI"
+      ],
+      "code3": "ACE",
+      "fototreeName": "Paket Minggu Juli",
+      "filename": "ACE_3757.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ggo40H4bI6z0qkSrvdLGV6H2PX0kpiPmuwwJmY6MO2k/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGJlODMzZTczN2QwMDAxMzAwZTY4LmpwZWc.webp",
+      "contentId": "7mnMVX8o2Aak4Q4V92noE6p54ZY3zbQJ"
+    },
+    {
+      "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:0b54994b-d4cd-4013-8d5a-d27edad90e39:26120637197XhSA3:qAlL0yW384VEaLmzLmJgkYZB5dKRz6e1",
+      "transactionDateIso": "2026-12-06T03:38:48.310Z",
+      "transactionDateLocal": "2026-12-06",
+      "saleType": "photo",
+      "memberNames": [
+        "ASEP"
+      ],
+      "code3": "SAA",
+      "fototreeName": "Paket Minggu Juli",
+      "filename": "SAA_8087.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/O3-0uXEPLk2LwZ1sN_hruEIBGHvaBDuf4PVpTXYz9jc/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGI0NGQ2NzIzNjIwMDAxZDZhMzFlLmpwZWc.webp",
+      "contentId": "qAlL0yW384VEaLmzLmJgkYZB5dKRz6e1"
+    },
     {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:261206056951OH7B:a1vg0n4YxAKkP14gbn4qERdBZeMNPQLJ",
       "transactionDateIso": "2026-12-06T03:36:40.790Z",
@@ -2125,7 +2173,7 @@
       "code3": "WIN",
       "fototreeName": "Paket Sabtu Juli",
       "filename": "WIN_7173.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Rx3D6Q7F-2DzWYCS1jvhZ-4OUF0pPVo1okvfhzOGqeA/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYTBkODFhOTBmY2EwMDAxNjE2ZTVhLmpwZWc.webp",
       "contentId": "gM1YO8Lo3nVGb31N7brzwx50lbAdXQRv"
@@ -2291,7 +2339,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-06T03:38:31.201Z",
+  "updatedAt": "2026-12-06T03:44:31.099Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
