@@ -84,12 +84,12 @@
         0,
         6,
         2,
-        2,
+        0,
         0,
         0,
         0
       ],
-      "totalPoints": 10
+      "totalPoints": 8
     },
     {
       "name": "FENDI",
@@ -383,22 +383,6 @@
       "contentId": "3bJnYWrvK6OEJ4lp0aDNwlmaVBxXZqjz"
     },
     {
-      "id": "item:af502dad-c156-4bd0-8213-b202d82151c6:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612072843PGIoTp:nbAW2zjK6gVGyA1Y5O0WG0RL8O1o94p7",
-      "transactionDateIso": "2026-12-07T01:42:08.031Z",
-      "transactionDateLocal": "2026-12-07",
-      "saleType": "photo",
-      "memberNames": [
-        "FAISAL"
-      ],
-      "code3": "FSL",
-      "fototreeName": "BCA CitraLand Marathon 2026",
-      "filename": "FSL_7172.JPG",
-      "status": "PENDING",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/gtptruNLCBc8twtigQd52DuSfBDa0Hn1Q5m4ZnWh4oI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNTg2YTUzZTczN2QwMDAxNDBhMzlhLmpwZWc.webp",
-      "contentId": "nbAW2zjK6gVGyA1Y5O0WG0RL8O1o94p7"
-    },
-    {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612072976JadbM6:XOlBnJYA0dKEnRpD4oYgEmaZ34pz1PxM",
       "transactionDateIso": "2026-12-07T01:30:29.042Z",
       "transactionDateLocal": "2026-12-07",
@@ -429,22 +413,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/QwIumTM2gFQo7bS0Ng76VdGrdesXXaJURSpW-rf6yI0/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGYzNDE5ZDAxYmYwMDAxNjM1YzJkLmpwZWc.webp",
       "contentId": "xa0V4y19jnKwKrlQrzQnG5dXDbZWo7lY"
-    },
-    {
-      "id": "item:af502dad-c156-4bd0-8213-b202d82151c6:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612071521F4wJse:LJjYmA6odDbElbDOVgZ7wpRvxzK8OPgQ",
-      "transactionDateIso": "2026-12-07T00:54:23.340Z",
-      "transactionDateLocal": "2026-12-07",
-      "saleType": "photo",
-      "memberNames": [
-        "FAISAL"
-      ],
-      "code3": "FSL",
-      "fototreeName": "BCA CitraLand Marathon 2026",
-      "filename": "FSL_1669.JPG",
-      "status": "PENDING",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/if9kbyVl-hJTvMMSk6oxrYwSQFCj7lqeHFnZX4yC-5s/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGY0ODVlN2VjMjgwMDAxMzZlYmFhLmpwZWc.webp",
-      "contentId": "LJjYmA6odDbElbDOVgZ7wpRvxzK8OPgQ"
     },
     {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612072022GKuBUO:Od4xMa526o0Ggznq964VEDy9mQjWZ8Ye",
@@ -3997,7 +3965,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-07T04:49:12.757Z",
+  "updatedAt": "2026-12-07T04:49:23.720Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
