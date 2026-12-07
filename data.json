@@ -58,12 +58,12 @@
         9,
         13,
         15,
-        4,
+        5,
         0,
         0,
         0
       ],
-      "totalPoints": 41
+      "totalPoints": 42
     },
     {
       "name": "DARMA",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:9e950c09-a7b0-4444-ad41-7ea117c53709:2612079418vDxESX:RyWeJMQlqOdkDjld5rlaG4m2n5xB806N",
+      "transactionDateIso": "2026-12-07T05:49:42.227Z",
+      "transactionDateLocal": "2026-12-07",
+      "saleType": "photo",
+      "memberNames": [
+        "ASEP"
+      ],
+      "code3": "SAA",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "SAA_3572.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/146FXv8VsyTzEqoYmCJyCX1EAx1lUSTdjEnddWzUrKE/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMzhjYzFmOTJiOTYwMDAxNWM3NTE0LmpwZWc.webp",
+      "contentId": "RyWeJMQlqOdkDjld5rlaG4m2n5xB806N"
+    },
     {
       "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:9e950c09-a7b0-4444-ad41-7ea117c53709:2612076446F6K6Aq:qAlL0yW384VEaLmq5JVDkYZB5dKRz6e1",
       "transactionDateIso": "2026-12-07T05:44:03.426Z",
@@ -1201,7 +1217,7 @@
       "code3": "ACE, O2H, SAA, YBI",
       "fototreeName": "Paket Minggu Juli",
       "filename": "21 foto klaim",
-      "status": "WAITING_HIRES",
+      "status": "COMPLETED",
       "points": 1,
       "poolPoints": 7,
       "participantCount": 4,
@@ -3901,7 +3917,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-07T05:45:28.449Z",
+  "updatedAt": "2026-12-07T05:55:27.564Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
