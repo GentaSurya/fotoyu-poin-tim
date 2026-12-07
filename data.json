@@ -45,12 +45,12 @@
         4,
         19,
         1,
-        1,
+        2,
         0,
         0,
         0
       ],
-      "totalPoints": 25
+      "totalPoints": 26
     },
     {
       "name": "ASEP",
@@ -97,12 +97,12 @@
         2,
         5,
         14,
-        2,
+        3,
         0,
         0,
         0
       ],
-      "totalPoints": 23
+      "totalPoints": 24
     },
     {
       "name": "FERMAN",
@@ -149,15 +149,63 @@
         5,
         13,
         24,
-        14,
+        15,
         0,
         0,
         0
       ],
-      "totalPoints": 56
+      "totalPoints": 57
     }
   ],
   "history": [
+    {
+      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:26120753093oXUc1:Rq71Qovb0eAkN6o9MVAPkjp2WdDBym9O",
+      "transactionDateIso": "2026-12-07T12:58:58.110Z",
+      "transactionDateLocal": "2026-12-07",
+      "saleType": "photo",
+      "memberNames": [
+        "ALDAN"
+      ],
+      "code3": "ALD",
+      "fototreeName": "Purwokerto Village Run 2026",
+      "filename": "ALD_7370.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/gaX9Jq2WLCEdTTsKhbUxb1SN-iOOR-oYAQFVu4hjlnI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYjgxOGQwMjA3NDEwMDAxNjdkNjk0LmpwZWc.webp",
+      "contentId": "Rq71Qovb0eAkN6o9MVAPkjp2WdDBym9O"
+    },
+    {
+      "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612073424qjuOyt:jbxQ2Pa4pJWEjR2n5vzAEor3B89ROy1Y",
+      "transactionDateIso": "2026-12-07T12:56:13.948Z",
+      "transactionDateLocal": "2026-12-07",
+      "saleType": "photo",
+      "memberNames": [
+        "FENDI"
+      ],
+      "code3": "ACE",
+      "fototreeName": "Paket Minggu Juli",
+      "filename": "ACE_6444.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ljoYZvsNDQS0s3NTKpSQm21TrKcL7HXDKpD22Vmf9x0/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGM2MzZiNWI4YzkwMDAxYTdjNWQyLmpwZWc.webp",
+      "contentId": "jbxQ2Pa4pJWEjR2n5vzAEor3B89ROy1Y"
+    },
+    {
+      "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:26120753674esFkz:ngZPDrmL1yVGONY0d6QYEaqXAYQboOJp",
+      "transactionDateIso": "2026-12-07T12:55:41.732Z",
+      "transactionDateLocal": "2026-12-07",
+      "saleType": "photo",
+      "memberNames": [
+        "YUBI"
+      ],
+      "code3": "YBI",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "YBI_5543.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/y6XgBV2U68M2KRJnPR0Z5rAPhyQNh_qhC_jTwHCjwKk/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNjg2NGIxMTAwNDgwMDAxYWE2OWE1LmpwZWc.webp",
+      "contentId": "ngZPDrmL1yVGONY0d6QYEaqXAYQboOJp"
+    },
     {
       "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:0b54994b-d4cd-4013-8d5a-d27edad90e39:26120783203AUx5Q:RyWeJMQlqOdkDjdO2BbmG4m2n5xB806N",
       "transactionDateIso": "2026-12-07T12:53:47.987Z",
@@ -3703,7 +3751,7 @@
       "code3": "02H",
       "fototreeName": "Paket Jumat Juli",
       "filename": "02H_3004.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/rxGSD4TLgEb6T_wsbn8MZeaA_Qprc9lYzsAPcMpihJE/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMmFiMGJmOTJiOTYwMDAxMzg1NzFiLmpwZWc.webp",
       "contentId": "Z0AjWQoxgbOExZDlPXpKwmzpV8qeY6lP"
@@ -4125,7 +4173,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-07T12:54:41.801Z",
+  "updatedAt": "2026-12-07T13:04:41.743Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
