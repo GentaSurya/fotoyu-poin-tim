@@ -45,12 +45,12 @@
         4,
         19,
         1,
-        6,
+        0,
         0,
         0,
         0
       ],
-      "totalPoints": 30
+      "totalPoints": 24
     },
     {
       "name": "ASEP",
@@ -175,38 +175,6 @@
       "contentId": "Rq71Qovb0eAkN6BRmdmAkjp2WdDBym9O"
     },
     {
-      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612073896j81yRH:Z0AjWQoxgbOExZ0eaYnMwmzpV8qeY6lP",
-      "transactionDateIso": "2026-12-07T04:07:37.088Z",
-      "transactionDateLocal": "2026-12-07",
-      "saleType": "photo",
-      "memberNames": [
-        "ALDAN"
-      ],
-      "code3": "ALD",
-      "fototreeName": "BCA CitraLand Marathon 2026",
-      "filename": "ALD_2707.JPG",
-      "status": "WAITING_HIRES",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/0fvX79mL5YRhnELA1sZ5-DGwC4vkIwPxiTOnmqm_RGk/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGVmY2E3ZTgwYzEwMDAxMmM0MDZmLmpwZWc.webp",
-      "contentId": "Z0AjWQoxgbOExZ0eaYnMwmzpV8qeY6lP"
-    },
-    {
-      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612079980YbnV7g:QyPgMRXZq6NwzOdx7Z0Ak59K7zWYan2V",
-      "transactionDateIso": "2026-12-07T03:52:42.617Z",
-      "transactionDateLocal": "2026-12-07",
-      "saleType": "photo",
-      "memberNames": [
-        "ALDAN"
-      ],
-      "code3": "ALD",
-      "fototreeName": "BCA CitraLand Marathon 2026",
-      "filename": "ALD_8827.JPG",
-      "status": "PENDING",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/5xjw6cHKF8Yiil0KXGTy4RlJMaoU7XpeIwNMLg-EwhU/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGRhZTI1MGFlMTUwMDAxMmMzOGI1LmpwZWc.webp",
-      "contentId": "QyPgMRXZq6NwzOdx7Z0Ak59K7zWYan2V"
-    },
-    {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612079933scjsPz:oVK7jM90WPxG6jLW6y2WGXrmJdYvg23y",
       "transactionDateIso": "2026-12-07T03:38:33.349Z",
       "transactionDateLocal": "2026-12-07",
@@ -221,22 +189,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/hQi63RuMASF2n96dkpuG6C7egJSVAuleLT0TjISBfiM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMzYxZDE2NjI4ZjAwMDAxOGI5NWY2LmpwZWc.webp",
       "contentId": "oVK7jM90WPxG6jLW6y2WGXrmJdYvg23y"
-    },
-    {
-      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612074563jVqRD6:Zred57vjp8BGXg0AMyVdEDNA29LM0xal",
-      "transactionDateIso": "2026-12-07T03:25:44.169Z",
-      "transactionDateLocal": "2026-12-07",
-      "saleType": "photo",
-      "memberNames": [
-        "ALDAN"
-      ],
-      "code3": "ALD",
-      "fototreeName": "BCA CitraLand Marathon 2026",
-      "filename": "ALD_0015.JPG",
-      "status": "PENDING",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/2Sbf_acdMK3LPeSjb5k9alZ2eza2dYFExRqY1ikD2QQ/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGY4MGY4YzNiOTMwMDAxYTA1YzA1LmpwZWc.webp",
-      "contentId": "Zred57vjp8BGXg0AMyVdEDNA29LM0xal"
     },
     {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612075161K7JEK1:qAlL0yW384VEaLmqmqzbkYZB5dKRz6e1",
@@ -335,22 +287,6 @@
       "contentId": "mrPbMo71avnYwMll375AGeOALWNqRQd3"
     },
     {
-      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612074340eeLxu7:ngZPDrmL1yVGONYDZ6LDEaqXAYQboOJp",
-      "transactionDateIso": "2026-12-07T01:47:12.246Z",
-      "transactionDateLocal": "2026-12-07",
-      "saleType": "photo",
-      "memberNames": [
-        "ALDAN"
-      ],
-      "code3": "ALD",
-      "fototreeName": "BCA CitraLand Marathon 2026",
-      "filename": "ALD_0342.JPG",
-      "status": "WAITING_HIRES",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/D7IGLGU63WsSmWZ-pCgVlO-W7qHV8Fn3UVklbNgAOA0/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGViZTRlN2VjMjgwMDAxMzY0OWE5LmpwZWc.webp",
-      "contentId": "ngZPDrmL1yVGONYDZ6LDEaqXAYQboOJp"
-    },
-    {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612078692NC0EzH:VbJK6MPQD4eG1x4R8glKEdj9mlOR3yoL",
       "transactionDateIso": "2026-12-07T01:46:42.737Z",
       "transactionDateLocal": "2026-12-07",
@@ -397,22 +333,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/MqPSFErw58JzQmqZQJZm46YOKCqZ2ZPmagjMRMJX19U/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMzhmM2M5ZDAxYmYwMDAxM2Y5ODU5LmpwZWc.webp",
       "contentId": "XOlBnJYA0dKEnRpD4oYgEmaZ34pz1PxM"
-    },
-    {
-      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612074274clnFYF:xa0V4y19jnKwKrlQrzQnG5dXDbZWo7lY",
-      "transactionDateIso": "2026-12-07T01:25:36.808Z",
-      "transactionDateLocal": "2026-12-07",
-      "saleType": "photo",
-      "memberNames": [
-        "ALDAN"
-      ],
-      "code3": "ALD",
-      "fototreeName": "BCA CitraLand Marathon 2026",
-      "filename": "ALD_2195.JPG",
-      "status": "WAITING_HIRES",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/QwIumTM2gFQo7bS0Ng76VdGrdesXXaJURSpW-rf6yI0/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGYzNDE5ZDAxYmYwMDAxNjM1YzJkLmpwZWc.webp",
-      "contentId": "xa0V4y19jnKwKrlQrzQnG5dXDbZWo7lY"
     },
     {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612072022GKuBUO:Od4xMa526o0Ggznq964VEDy9mQjWZ8Ye",
@@ -557,22 +477,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/woDpVmtxVjm-31qS9AnL3IUxhQJGLiP3rMG9-MJzeaI/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNWYyZDJiMzg1M2EwMDAxMDgzOGZhLmpwZWc.webp",
       "contentId": "a1vg0n4YxAKkP14BoQ5vERdBZeMNPQLJ"
-    },
-    {
-      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612065029rz3O2F:QyPgMRXZq6NwzOdngq6Ok59K7zWYan2V",
-      "transactionDateIso": "2026-12-06T23:00:42.141Z",
-      "transactionDateLocal": "2026-12-07",
-      "saleType": "photo",
-      "memberNames": [
-        "ALDAN"
-      ],
-      "code3": "ALD",
-      "fototreeName": "Video BCA Citraland Marathon 2026",
-      "filename": "ALD_8138.JPG",
-      "status": "PENDING",
-      "points": 1,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/psREI43-8IbiIOP0lTI4dAKD3RV-wWRoR8qYc1qbYK8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNTA1MGE0ZjI2ZWMwMDAxMzdmZjhmLmpwZWc.webp",
-      "contentId": "QyPgMRXZq6NwzOdngq6Ok59K7zWYan2V"
     },
     {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:26120623888bWSy9:VbJK6MPQD4eG1x4Reb4WEdj9mlOR3yoL",
@@ -3965,7 +3869,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-07T04:49:23.720Z",
+  "updatedAt": "2026-12-07T04:49:33.297Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
