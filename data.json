@@ -110,12 +110,12 @@
         0,
         2,
         1,
-        2,
+        3,
         0,
         0,
         0
       ],
-      "totalPoints": 5
+      "totalPoints": 6
     },
     {
       "name": "JUNI",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612073831lrMC8j:aBgl14JvxKOw0XDD0XL6wyPZeYjN7bp0",
+      "transactionDateIso": "2026-12-07T14:13:27.784Z",
+      "transactionDateLocal": "2026-12-07",
+      "saleType": "photo",
+      "memberNames": [
+        "FERMAN"
+      ],
+      "code3": "FMN",
+      "fototreeName": "Paket Minggu Juli",
+      "filename": "FMN_1648.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/60dXt-wzdJQHu0uNjjWB3UQiO-M2ZYpQyv5skz0hVWI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwMjZkNjA2ZTBlNTEwMDAxMjY3YzI0LmpwZWc.webp",
+      "contentId": "aBgl14JvxKOw0XDD0XL6wyPZeYjN7bp0"
+    },
     {
       "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612075639gXPRCm:VbJK6MPQD4eG1xJgzyDnEdj9mlOR3yoL",
       "transactionDateIso": "2026-12-07T13:55:10.555Z",
@@ -2723,7 +2739,7 @@
       "code3": "ALD",
       "fototreeName": "Purwokerto Village Run 2026",
       "filename": "ALD_9992.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/JP93R182VT5zn5vW7bMhT-6_U-z7YkB2GCWW0nzGPtI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYjk0N2U5NGYxMWYwMDAxYzE3MThmLmpwZWc.webp",
       "contentId": "e3Rpm1927rawq4nr1aD2GzdWKDAByN8j"
@@ -4285,7 +4301,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-07T14:04:51.524Z",
+  "updatedAt": "2026-12-07T14:14:42.396Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
