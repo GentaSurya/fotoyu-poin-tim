@@ -169,7 +169,7 @@
       "code3": "SAA",
       "fototreeName": "Desa Adat Sanur",
       "filename": "SAA_9265.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/nuOTqdgCtHojeepbpmH4P9NUV3h3ibUgFmA8UD2OLNI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNjlkMWJmZDgwODQwMDAxYzNmMjM4LmpwZWc.webp",
       "contentId": "blZMQPLq4mnkdlgPlg4rkjrzK5Nx3BA1"
@@ -2739,7 +2739,7 @@
       "code3": "FMN",
       "fototreeName": "Purwokerto Village Run 2026",
       "filename": "FMN_1416.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/O-0xcaj7lIUeSNTY7hIkVVAIyJ621BzW7Lp6jObU_dI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYjlhNTc2Mjc3M2QwMDAxNDY4MzQyLmpwZWc.webp",
       "contentId": "B9MLZxR38j7E37bxpAj5EmJzn2vy1l6a"
@@ -4109,7 +4109,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-07T12:04:41.993Z",
+  "updatedAt": "2026-12-07T12:14:41.617Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
