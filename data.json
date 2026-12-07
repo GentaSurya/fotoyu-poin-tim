@@ -149,15 +149,31 @@
         5,
         13,
         24,
-        10,
+        12,
         0,
         0,
         0
       ],
-      "totalPoints": 52
+      "totalPoints": 54
     }
   ],
   "history": [
+    {
+      "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612071973aG5XZd:rBWA0axgVzPkYqmlxZONkqZ9NMOb8Dov",
+      "transactionDateIso": "2026-12-07T10:49:08.594Z",
+      "transactionDateLocal": "2026-12-07",
+      "saleType": "video",
+      "memberNames": [
+        "YUBI"
+      ],
+      "code3": "VBI",
+      "fototreeName": "-",
+      "filename": "VBI_0331.mp4",
+      "status": "WAITING_HIRES",
+      "points": 2,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/F2GYp1HuCAQkUBiVK1p2SmqiZmrFU_luJfXEV1wMTaw/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvdmlkZW9zL29yaWdpbmFsL3RodW1ibmFpbC82YjE2N2U5N2IzODUzYTAwMDEwZTMzZDUuanBn.webp",
+      "contentId": "rBWA0axgVzPkYqmlxZONkqZ9NMOb8Dov"
+    },
     {
       "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:9e950c09-a7b0-4444-ad41-7ea117c53709:2612074307Mxl6UK:RyWeJMQlqOdkDjlgVX2qG4m2n5xB806N",
       "transactionDateIso": "2026-12-07T09:48:05.229Z",
@@ -2771,7 +2787,7 @@
       "code3": "ALD",
       "fototreeName": "Purwokerto Village Run 2026",
       "filename": "ALD_5746.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/KSsubw7RrpXf0xnfxm22xwCyYj_UNvOF9iaTYmFrLpw/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYmEzYWE0NjM0Y2MwMDAxZTBiOTQyLmpwZWc.webp",
       "contentId": "5xLOdKvo49aEBYxBxOeBk0n6BJVQjqWY"
@@ -2787,7 +2803,7 @@
       "code3": "FSL",
       "fototreeName": "Basra loops",
       "filename": "FSL_7378.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Hxbtha5PQ4ZqXB26K0J8cMIMxp9sNmFMr8SyjZ6amGo/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMzY4NmU4YTUwZDQwMDAxYTk5YzMxLmpwZWc.webp",
       "contentId": "gM1YO8Lo3nVGb3mvXM1lwx50lbAdXQRv"
@@ -4045,7 +4061,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-07T10:34:41.524Z",
+  "updatedAt": "2026-12-07T10:54:42.177Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
