@@ -58,12 +58,12 @@
         9,
         13,
         15,
-        2,
+        3,
         0,
         0,
         0
       ],
-      "totalPoints": 39
+      "totalPoints": 40
     },
     {
       "name": "DARMA",
@@ -159,6 +159,22 @@
   ],
   "history": [
     {
+      "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:9e950c09-a7b0-4444-ad41-7ea117c53709:2612070180MQCY4X:Rq71Qovb0eAkN6BRmdmAkjp2WdDBym9O",
+      "transactionDateIso": "2026-12-07T04:22:06.208Z",
+      "transactionDateLocal": "2026-12-07",
+      "saleType": "photo",
+      "memberNames": [
+        "ASEP"
+      ],
+      "code3": "SAA",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "SAA_4318.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/_PmWrGibLLHL1YXzhQy_Ob_W9E7tuLnQbbL-PTv5YWc/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNjA2ZTgzM2ZlOGIwMDAxNDA4OTc3LmpwZWc.webp",
+      "contentId": "Rq71Qovb0eAkN6BRmdmAkjp2WdDBym9O"
+    },
+    {
       "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:26120789624tkyb7:onVBMrDJ9XQw50L8Dq71Gpj6d7ZgWP20",
       "transactionDateIso": "2026-12-07T04:10:32.806Z",
       "transactionDateLocal": "2026-12-07",
@@ -169,7 +185,7 @@
       "code3": "JNI",
       "fototreeName": "BCA CitraLand Marathon 2026",
       "filename": "JNI_1802.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/CJg1fYj7Fba8MlimSv3WcrkeEY-xWVgHWaPW9Ut0uPM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGU0YWUwNmIyYTIwMDAxMDk5NmI5LmpwZWc.webp",
       "contentId": "onVBMrDJ9XQw50L8Dq71Gpj6d7ZgWP20"
@@ -201,7 +217,7 @@
       "code3": "WIN",
       "fototreeName": "Video BCA Citraland Marathon 2026",
       "filename": "WIN_5206.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/spLWzqjR0X82rYwAeOHS6gCMEWA8Ss_FKFxNCeTX2Pk/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNTE1MmM0MTJiMmUwMDAxNDdmY2E1LmpwZWc.webp",
       "contentId": "e3Rpm1927rawq495WV8nGzdWKDAByN8j"
@@ -217,7 +233,7 @@
       "code3": "ALD",
       "fototreeName": "BCA CitraLand Marathon 2026",
       "filename": "ALD_8827.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/5xjw6cHKF8Yiil0KXGTy4RlJMaoU7XpeIwNMLg-EwhU/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGRhZTI1MGFlMTUwMDAxMmMzOGI1LmpwZWc.webp",
       "contentId": "QyPgMRXZq6NwzOdx7Z0Ak59K7zWYan2V"
@@ -233,7 +249,7 @@
       "code3": "WIN",
       "fototreeName": "Basra loops",
       "filename": "WIN_6756.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/hQi63RuMASF2n96dkpuG6C7egJSVAuleLT0TjISBfiM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMzYxZDE2NjI4ZjAwMDAxOGI5NWY2LmpwZWc.webp",
       "contentId": "oVK7jM90WPxG6jLW6y2WGXrmJdYvg23y"
@@ -265,7 +281,7 @@
       "code3": "ALD",
       "fototreeName": "BCA CitraLand Marathon 2026",
       "filename": "ALD_0015.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/2Sbf_acdMK3LPeSjb5k9alZ2eza2dYFExRqY1ikD2QQ/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGY4MGY4YzNiOTMwMDAxYTA1YzA1LmpwZWc.webp",
       "contentId": "Zred57vjp8BGXg0AMyVdEDNA29LM0xal"
@@ -345,7 +361,7 @@
       "code3": "WIN",
       "fototreeName": "BCA CitraLand Marathon 2026",
       "filename": "WIN_0543.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/5yMmcApA7TEms8bSsrBVSyYkfjdZ9zmWsqUQ4DGpENk/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNTFkMTA2YmZjZjgwMDAxMmIyNzM4LmpwZWc.webp",
       "contentId": "lWp53ja72QZkvpryl0RqG9KoM1PXyNAg"
@@ -361,7 +377,7 @@
       "code3": "WIN",
       "fototreeName": "BCA CitraLand Marathon 2026",
       "filename": "WIN_6898.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Crm-JCODdPI3UrN5c77KHZVA84AY51ndcf254TZ1Pgs/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGU4YTQzZTczN2QwMDAxMzg2NzY1LmpwZWc.webp",
       "contentId": "7mnMVX8o2Aak4Q4DN7PKE6p54ZY3zbQJ"
@@ -553,7 +569,7 @@
       "code3": "WIN",
       "fototreeName": "BCA CitraLand Marathon 2026",
       "filename": "WIN_0154.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/a_fbpdJ0YOSOfZQDSHeb675-FKuIGn-qMbJFpxb3RMM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNTFjZWI2YWNhZWYwMDAxMGQ0NDNlLmpwZWc.webp",
       "contentId": "blZMQPLq4mnkdlgL01zJkjrzK5Nx3BA1"
@@ -729,7 +745,7 @@
       "code3": "ALD",
       "fototreeName": "Video BCA Citraland Marathon 2026",
       "filename": "ALD_8138.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/psREI43-8IbiIOP0lTI4dAKD3RV-wWRoR8qYc1qbYK8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNTA1MGE0ZjI2ZWMwMDAxMzdmZjhmLmpwZWc.webp",
       "contentId": "QyPgMRXZq6NwzOdngq6Ok59K7zWYan2V"
@@ -825,7 +841,7 @@
       "code3": "FSL",
       "fototreeName": "Basra loops",
       "filename": "FSL_0274.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/N4htC8I-rYEjZATA7XBr9ztwnW0UOTGxE8NbyA4HYBk/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMzY2ZjI2NTBhMTgwMDAxMzM0YzdlLmpwZWc.webp",
       "contentId": "xa0V4y19jnKwKrlAaRVnG5dXDbZWo7lY"
@@ -841,7 +857,7 @@
       "code3": "FSL",
       "fototreeName": "Basra loops",
       "filename": "FSL_0248.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/EA7-vpIUK_zWGCwF-EBb7epfUF0pxu_k3231Bp1-oec/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMzY2ZWMyNWQ0Y2EwMDAxMTQ1N2QwLmpwZWc.webp",
       "contentId": "qAlL0yW384VEaLmRDNZPkYZB5dKRz6e1"
@@ -857,7 +873,7 @@
       "code3": "JNI",
       "fototreeName": "Basra loops",
       "filename": "JNI_1211.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/IzznfSgXfYsOlfYlPYzfwoJSqf7CdwIpExf58KmT-zQ/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMzU0NGFmOTJiOTYwMDAxNTE1MTIyLmpwZWc.webp",
       "contentId": "blZMQPLq4mnkdlg4KJWrkjrzK5Nx3BA1"
@@ -2883,7 +2899,7 @@
       "code3": "FSL",
       "fototreeName": "Basra loops",
       "filename": "FSL_7378.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Hxbtha5PQ4ZqXB26K0J8cMIMxp9sNmFMr8SyjZ6amGo/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMzY4NmU4YTUwZDQwMDAxYTk5YzMxLmpwZWc.webp",
       "contentId": "gM1YO8Lo3nVGb3mvXM1lwx50lbAdXQRv"
@@ -2979,7 +2995,7 @@
       "code3": "FSL",
       "fototreeName": "Basra loops",
       "filename": "FSL_1540.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/n0HS-BWne4lLUkzKO1xwOtvKF4gAo3SnqzlxK4YyZJo/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMzVlY2YyODc5ZTQwMDAxNWYyOTBkLmpwZWc.webp",
       "contentId": "r6v4DPWYO5gkAnLeQQV3Ea7mx9KoZpbe"
@@ -4141,7 +4157,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-07T04:15:27.485Z",
+  "updatedAt": "2026-12-07T04:25:27.462Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
