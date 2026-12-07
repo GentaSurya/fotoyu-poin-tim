@@ -97,12 +97,12 @@
         2,
         5,
         14,
-        4,
+        5,
         0,
         0,
         0
       ],
-      "totalPoints": 25
+      "totalPoints": 26
     },
     {
       "name": "FERMAN",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612076485TCzfee:blZMQPLq4mnkdlg8QRJnkjrzK5Nx3BA1",
+      "transactionDateIso": "2026-12-07T13:50:50.668Z",
+      "transactionDateLocal": "2026-12-07",
+      "saleType": "photo",
+      "memberNames": [
+        "FENDI"
+      ],
+      "code3": "ACE",
+      "fototreeName": "Paket Senin Juli",
+      "filename": "ACE_3966.JPG",
+      "status": "PENDING",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/rrzq3qleE82XNd6cGdhQtDCrNu2DXEfBdp8IGC1ZmjI/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNmI5Y2JmZDgwODQwMDAxYzhjMGMzLmpwZWc.webp",
+      "contentId": "blZMQPLq4mnkdlg8QRJnkjrzK5Nx3BA1"
+    },
     {
       "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:9e950c09-a7b0-4444-ad41-7ea117c53709:2612077765DNLphi:xa0V4y19jnKwKrlnredVG5dXDbZWo7lY",
       "transactionDateIso": "2026-12-07T13:42:19.216Z",
@@ -2739,7 +2755,7 @@
       "code3": "YBI",
       "fototreeName": "Desa Adat Sanur",
       "filename": "YBI_9545.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/WQVDXYxPoWF02NjUS5FcwD1_zwF-zqmEVZGQeF3d3DA/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMzg3Yjc3OTUwYTUwMDAxNzU0Y2JkLmpwZWc.webp",
       "contentId": "RyWeJMQlqOdkDjldJPW5G4m2n5xB806N"
@@ -4237,7 +4253,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-07T13:44:42.010Z",
+  "updatedAt": "2026-12-07T13:54:47.181Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
