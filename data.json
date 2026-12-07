@@ -45,12 +45,12 @@
         4,
         19,
         1,
-        5,
+        6,
         0,
         0,
         0
       ],
-      "totalPoints": 29
+      "totalPoints": 30
     },
     {
       "name": "ASEP",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612073896j81yRH:Z0AjWQoxgbOExZ0eaYnMwmzpV8qeY6lP",
+      "transactionDateIso": "2026-12-07T04:07:37.088Z",
+      "transactionDateLocal": "2026-12-07",
+      "saleType": "photo",
+      "memberNames": [
+        "ALDAN"
+      ],
+      "code3": "ALD",
+      "fototreeName": "BCA CitraLand Marathon 2026",
+      "filename": "ALD_2707.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/0fvX79mL5YRhnELA1sZ5-DGwC4vkIwPxiTOnmqm_RGk/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGVmY2E3ZTgwYzEwMDAxMmM0MDZmLmpwZWc.webp",
+      "contentId": "Z0AjWQoxgbOExZ0eaYnMwmzpV8qeY6lP"
+    },
     {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612078336ceMTU6:e3Rpm1927rawq495WV8nGzdWKDAByN8j",
       "transactionDateIso": "2026-12-07T03:54:52.015Z",
@@ -4109,7 +4125,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-07T04:05:27.761Z",
+  "updatedAt": "2026-12-07T04:08:31.934Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
