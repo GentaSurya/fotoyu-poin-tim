@@ -123,12 +123,12 @@
         0,
         8,
         1,
-        2,
+        3,
         0,
         0,
         0
       ],
-      "totalPoints": 11
+      "totalPoints": 12
     },
     {
       "name": "YONA",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612073266hxSXuF:oVK7jM90WPxG6jLbr2VNGXrmJdYvg23y",
+      "transactionDateIso": "2026-12-07T02:28:34.902Z",
+      "transactionDateLocal": "2026-12-07",
+      "saleType": "photo",
+      "memberNames": [
+        "JUNI"
+      ],
+      "code3": "JNI",
+      "fototreeName": "BCA CitraLand Marathon 2026",
+      "filename": "JNI_4034.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/MEHlFjm8Cp8beop8FbXDT1L7erICPQ1tOafdDmqmsiU/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGQ2NDgzM2M5MWEwMDAxNjc2YTYwLmpwZWc.webp",
+      "contentId": "oVK7jM90WPxG6jLbr2VNGXrmJdYvg23y"
+    },
     {
       "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612074623GrY4mo:jbxQ2Pa4pJWEjR27enOmEor3B89ROy1Y",
       "transactionDateIso": "2026-12-07T02:16:28.742Z",
@@ -3917,7 +3933,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-07T02:19:22.488Z",
+  "updatedAt": "2026-12-07T02:29:21.550Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
