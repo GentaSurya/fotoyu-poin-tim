@@ -110,12 +110,12 @@
         0,
         2,
         1,
-        1,
+        2,
         0,
         0,
         0
       ],
-      "totalPoints": 4
+      "totalPoints": 5
     },
     {
       "name": "JUNI",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:0b54994b-d4cd-4013-8d5a-d27edad90e39:26120783203AUx5Q:RyWeJMQlqOdkDjdO2BbmG4m2n5xB806N",
+      "transactionDateIso": "2026-12-07T12:53:47.987Z",
+      "transactionDateLocal": "2026-12-07",
+      "saleType": "photo",
+      "memberNames": [
+        "FERMAN"
+      ],
+      "code3": "FMN",
+      "fototreeName": "Paket Sabtu Juli",
+      "filename": "FMN_2559.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/NuGLtALWJL9ybJIJnY7IytnC1sZ6FclPQv_rgKornJ4/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmFmN2RhM2FiYTIzOTAwMDAxNTc0YzVjLmpwZWc.webp",
+      "contentId": "RyWeJMQlqOdkDjdO2BbmG4m2n5xB806N"
+    },
     {
       "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:9e950c09-a7b0-4444-ad41-7ea117c53709:2612074899bxsdsR:blZMQPLq4mnkdlgPlg4rkjrzK5Nx3BA1",
       "transactionDateIso": "2026-12-07T12:02:23.548Z",
@@ -2659,7 +2675,7 @@
       "code3": "02H",
       "fototreeName": "Paket Rabu Juli",
       "filename": "02H_6080.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/W2tU30d96nn8gMtaPRozjPFSSgfFYgIW3wCGMQVllLk/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMTQ5YTg5ZDAyZDIwMDAxNmVlOWQ2LmpwZWc.webp",
       "contentId": "qAlL0yW384VEaLoxrYAbkYZB5dKRz6e1"
@@ -4109,7 +4125,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-07T12:44:41.237Z",
+  "updatedAt": "2026-12-07T12:54:41.801Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
