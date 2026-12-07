@@ -1150,7 +1150,7 @@
       "code3": "O2H",
       "fototreeName": "Paket Minggu Juli",
       "filename": "O2H_7271.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/tYA4je6oCe34t74mdNEb2TlpKtrNP3leiHzXT-3sr78/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGM2OTZmOTM4N2QwMDAxMTc1OTIxLmpwZWc.webp",
       "contentId": "xa0V4y19jnKwKrl5lzLnG5dXDbZWo7lY"
@@ -3933,7 +3933,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-07T06:35:28.219Z",
+  "updatedAt": "2026-12-07T06:45:28.292Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
