@@ -149,15 +149,31 @@
         5,
         13,
         24,
-        8,
+        9,
         0,
         0,
         0
       ],
-      "totalPoints": 50
+      "totalPoints": 51
     }
   ],
   "history": [
+    {
+      "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612073385g7WI3N:B9MLZxR38j7E37LRm8Y5EmJzn2vy1l6a",
+      "transactionDateIso": "2026-12-07T09:17:05.831Z",
+      "transactionDateLocal": "2026-12-07",
+      "saleType": "photo",
+      "memberNames": [
+        "YUBI"
+      ],
+      "code3": "YBI",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "YBI_0308.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/MPoS_hToTjvcm3ssyNsssj_DBqz334SDsH_sBUlMjSc/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxM2UwZmNiNWI4YzkwMDAxOGUwMGM1LmpwZWc.webp",
+      "contentId": "B9MLZxR38j7E37LRm8Y5EmJzn2vy1l6a"
+    },
     {
       "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612071809kVr1sT:gM1YO8Lo3nVGb3meoMDlwx50lbAdXQRv",
       "transactionDateIso": "2026-12-07T07:13:03.939Z",
@@ -1065,7 +1081,7 @@
       "code3": "SAA",
       "fototreeName": "Paket Minggu Juli",
       "filename": "SAA_8552.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/pf2qe2cD5TlL4dXRy6cvs-HpJB3YvIZDYbMejneW8CU/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGQ3M2Y0NTI5NjgwMDAxODFlYTkxLmpwZWc.webp",
       "contentId": "VbJK6MPQD4eG1x4AVpZnEdj9mlOR3yoL"
@@ -3981,7 +3997,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-07T09:14:40.660Z",
+  "updatedAt": "2026-12-07T09:24:41.028Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
