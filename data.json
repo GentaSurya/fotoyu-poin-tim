@@ -1132,7 +1132,7 @@
       "code3": "000, ACE, O2H, SAA, YBI",
       "fototreeName": "Paket Minggu Juli",
       "filename": "129 foto klaim",
-      "status": "WAITING_HIRES",
+      "status": "COMPLETED",
       "points": 1,
       "poolPoints": 7,
       "participantCount": 5,
@@ -3933,7 +3933,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-07T06:45:28.292Z",
+  "updatedAt": "2026-12-07T06:55:27.174Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
