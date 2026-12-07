@@ -97,12 +97,12 @@
         2,
         5,
         14,
-        5,
+        6,
         0,
         0,
         0
       ],
-      "totalPoints": 26
+      "totalPoints": 27
     },
     {
       "name": "FERMAN",
@@ -123,12 +123,12 @@
         0,
         8,
         1,
-        0,
+        1,
         0,
         0,
         0
       ],
-      "totalPoints": 9
+      "totalPoints": 10
     },
     {
       "name": "YONA",
@@ -158,6 +158,38 @@
     }
   ],
   "history": [
+    {
+      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612075639gXPRCm:VbJK6MPQD4eG1xJgzyDnEdj9mlOR3yoL",
+      "transactionDateIso": "2026-12-07T13:55:10.555Z",
+      "transactionDateLocal": "2026-12-07",
+      "saleType": "photo",
+      "memberNames": [
+        "JUNI"
+      ],
+      "code3": "JNI",
+      "fototreeName": "ChromaTree",
+      "filename": "JNI_9835.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/_WwbAAgqVb4xGrke083hId6Y9Dv7KUmwqRdAP4jf_Kk/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwMjMwNWNjMWE0M2IwMDAxOGMwZDg2LmpwZWc.webp",
+      "contentId": "VbJK6MPQD4eG1xJgzyDnEdj9mlOR3yoL"
+    },
+    {
+      "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612071449BtO3IZ:3bJnYWrvK6OEJ4YyALqnwlmaVBxXZqjz",
+      "transactionDateIso": "2026-12-07T13:54:38.839Z",
+      "transactionDateLocal": "2026-12-07",
+      "saleType": "photo",
+      "memberNames": [
+        "FENDI"
+      ],
+      "code3": "FND",
+      "fototreeName": "Paket Jumat Juli",
+      "filename": "FND_4845.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/c7hnG6cWc1VcpiEHasy5_ZfEqBya7pVQLcDN5xb5Mbs/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmFkMTc5YmRhYWY0NjMwMDAxMDU1YzE2LmpwZWc.webp",
+      "contentId": "3bJnYWrvK6OEJ4YyALqnwlmaVBxXZqjz"
+    },
     {
       "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612076485TCzfee:blZMQPLq4mnkdlg8QRJnkjrzK5Nx3BA1",
       "transactionDateIso": "2026-12-07T13:50:50.668Z",
@@ -2707,7 +2739,7 @@
       "code3": "SAA",
       "fototreeName": "Desa Adat Sanur",
       "filename": "SAA_4249.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/cXFSOM7QD0BVvx6_siBpjEFgoz1MEqdGD_dTwYc_cpk/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxM2ZhNGU2NTBhMTgwMDAxM2U2MjhhLmpwZWc.webp",
       "contentId": "blZMQPLq4mnkdlgy6oLDkjrzK5Nx3BA1"
@@ -2723,7 +2755,7 @@
       "code3": "SAA",
       "fototreeName": "Desa Adat Sanur",
       "filename": "SAA_2872.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/clkrh3hf9kILygGLa5-TJp4aJj0GBik9LwiUg38cmOo/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxM2Y5N2NiNWI4YzkwMDAxOTEzZTk0LmpwZWc.webp",
       "contentId": "XOlBnJYA0dKEnRpOevApEmaZ34pz1PxM"
@@ -2739,7 +2771,7 @@
       "code3": "SAA",
       "fototreeName": "Desa Adat Sanur",
       "filename": "SAA_0186.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/nVjjt2Qlfm4LPmZfWrjB9hqqy5tzc3Psd6oJJJ0v2l4/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxM2ZkNzJiNWI4YzkwMDAxOTFiOTQ5LmpwZWc.webp",
       "contentId": "Z0AjWQoxgbOExZ0Djv7YwmzpV8qeY6lP"
@@ -4253,7 +4285,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-07T13:54:47.181Z",
+  "updatedAt": "2026-12-07T14:04:51.524Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
