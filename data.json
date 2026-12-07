@@ -123,12 +123,12 @@
         0,
         8,
         1,
-        1,
+        2,
         0,
         0,
         0
       ],
-      "totalPoints": 10
+      "totalPoints": 11
     },
     {
       "name": "YONA",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612073774x3R5ZE:onVBMrDJ9XQw50jzYAjbGpj6d7ZgWP20",
+      "transactionDateIso": "2026-12-07T15:16:55.852Z",
+      "transactionDateLocal": "2026-12-07",
+      "saleType": "photo",
+      "memberNames": [
+        "JUNI"
+      ],
+      "code3": "JNI",
+      "fototreeName": "ChromaTree",
+      "filename": "JNI_9850.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/yZ2S4cKfJ-mF6bsAjuOG3171Md12YcQWKZ4V-RTOg70/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwMjQ3OWQ5OWI4MTcwMDAxODBmZDZiLmpwZWc.webp",
+      "contentId": "onVBMrDJ9XQw50jzYAjbGpj6d7ZgWP20"
+    },
     {
       "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:9e950c09-a7b0-4444-ad41-7ea117c53709:26120750357OOBl1:N4Oz2gq8LdxEVZ62Pzd6EPYBvXj1K3oV",
       "transactionDateIso": "2026-12-07T14:49:40.744Z",
@@ -1001,7 +1017,7 @@
       "code3": "FSL",
       "fototreeName": "Basra loops",
       "filename": "FSL_0274.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/N4htC8I-rYEjZATA7XBr9ztwnW0UOTGxE8NbyA4HYBk/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMzY2ZjI2NTBhMTgwMDAxMzM0YzdlLmpwZWc.webp",
       "contentId": "xa0V4y19jnKwKrlAaRVnG5dXDbZWo7lY"
@@ -1017,7 +1033,7 @@
       "code3": "FSL",
       "fototreeName": "Basra loops",
       "filename": "FSL_0248.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/EA7-vpIUK_zWGCwF-EBb7epfUF0pxu_k3231Bp1-oec/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMzY2ZWMyNWQ0Y2EwMDAxMTQ1N2QwLmpwZWc.webp",
       "contentId": "qAlL0yW384VEaLmRDNZPkYZB5dKRz6e1"
@@ -1033,7 +1049,7 @@
       "code3": "JNI",
       "fototreeName": "Basra loops",
       "filename": "JNI_1211.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/IzznfSgXfYsOlfYlPYzfwoJSqf7CdwIpExf58KmT-zQ/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMzU0NGFmOTJiOTYwMDAxNTE1MTIyLmpwZWc.webp",
       "contentId": "blZMQPLq4mnkdlg4KJWrkjrzK5Nx3BA1"
@@ -4317,7 +4333,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-07T15:14:42.096Z",
+  "updatedAt": "2026-12-07T15:24:42.089Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
