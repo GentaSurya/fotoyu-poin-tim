@@ -185,7 +185,7 @@
       "code3": "ALD",
       "fototreeName": "Paket Jumat Juli",
       "filename": "ALD_0732.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/lFAcOO3hjv0qsJjCgPAaqB4bSyxCcVY5ZQkPPBxc8b4/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmFlZDFmOWRjNDBjMTAwMDAxMDM0NzYzLmpwZWc.webp",
       "contentId": "6yZDMYRevzbE9QZAqrd6E1W4x2gAqXO9"
@@ -4653,7 +4653,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-08T21:51:01.108Z",
+  "updatedAt": "2026-12-08T21:56:33.137Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
