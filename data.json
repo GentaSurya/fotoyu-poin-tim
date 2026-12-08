@@ -537,7 +537,7 @@
       "code3": "ACE",
       "fototreeName": "Paket Senin Juli",
       "filename": "ACE_3966.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/rrzq3qleE82XNd6cGdhQtDCrNu2DXEfBdp8IGC1ZmjI/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNmI5Y2JmZDgwODQwMDAxYzhjMGMzLmpwZWc.webp",
       "contentId": "blZMQPLq4mnkdlg8QRJnkjrzK5Nx3BA1"
@@ -4621,7 +4621,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-08T13:44:38.616Z",
+  "updatedAt": "2026-12-08T13:54:38.741Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
