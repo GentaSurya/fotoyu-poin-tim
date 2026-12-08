@@ -124,11 +124,11 @@
         8,
         1,
         2,
-        0,
+        1,
         0,
         0
       ],
-      "totalPoints": 11
+      "totalPoints": 12
     },
     {
       "name": "YONA",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612084988a3d6jK:4yMZBN7lojWke494Qq6nwzrR3mbgAQ5O",
+      "transactionDateIso": "2026-12-08T13:30:39.771Z",
+      "transactionDateLocal": "2026-12-08",
+      "saleType": "photo",
+      "memberNames": [
+        "JUNI"
+      ],
+      "code3": "JNI",
+      "fototreeName": "Udayana Fun Run 2026",
+      "filename": "JNI_4125.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ZyfEOg8EsH8cRvMPv6xQ4lR1RmDD9TiTyvjUg9KICv0/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYjY0ODJlOTEyN2UwMDAxMzMyNjNmLmpwZWc.webp",
+      "contentId": "4yMZBN7lojWke494Qq6nwzrR3mbgAQ5O"
+    },
     {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612088798BxEy83:ngZPDrmL1yVGONYA8mayEaqXAYQboOJp",
       "transactionDateIso": "2026-12-08T13:24:15.089Z",
@@ -4605,7 +4621,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-08T13:24:39.023Z",
+  "updatedAt": "2026-12-08T13:34:38.886Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
