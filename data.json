@@ -111,11 +111,11 @@
         2,
         1,
         3,
-        0,
+        1,
         0,
         0
       ],
-      "totalPoints": 6
+      "totalPoints": 7
     },
     {
       "name": "JUNI",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612088954zSdveM:Zred57vjp8BGXgDrxnaYEDNA29LM0xal",
+      "transactionDateIso": "2026-12-08T10:49:15.094Z",
+      "transactionDateLocal": "2026-12-08",
+      "saleType": "photo",
+      "memberNames": [
+        "FERMAN"
+      ],
+      "code3": "FMN",
+      "fototreeName": "Purwokerto Village Run 2026",
+      "filename": "FMN_7669.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/PApxTqGoi_06g_2t0sW8yIQjfyiDeyOqDviu0PYqW6g/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYjhmOTA2Mjc3M2QwMDAxNDQxMmUxLmpwZWc.webp",
+      "contentId": "Zred57vjp8BGXgDrxnaYEDNA29LM0xal"
+    },
     {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612088773EHUJgY:Zred57vjp8BGXg0q7j9dEDNA29LM0xal",
       "transactionDateIso": "2026-12-08T04:42:28.424Z",
@@ -4493,7 +4509,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-08T10:44:38.831Z",
+  "updatedAt": "2026-12-08T10:54:38.636Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
