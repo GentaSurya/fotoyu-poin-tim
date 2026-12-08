@@ -729,7 +729,7 @@
       "code3": "ACE",
       "fototreeName": "Paket Minggu Juli",
       "filename": "ACE_1949.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/m7KxR7PuWPVfiPfMeB1MGIL_Haqr-JkR8X_qh17yAfU/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGI4ZDUyNWQ0Y2EwMDAxMzIzY2VkLmpwZWc.webp",
       "contentId": "oVK7jM90WPxG6jLv08Q4GXrmJdYvg23y"
@@ -4493,7 +4493,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-08T06:24:38.794Z",
+  "updatedAt": "2026-12-08T06:44:38.761Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
