@@ -73,10 +73,10 @@
         51,
         12,
         3,
-        0,
+        1,
         0
       ],
-      "totalPoints": 79
+      "totalPoints": 80
     },
     {
       "name": "FAISAL",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612083308KPObF5:onVBMrDJ9XQw50pK4OlpGpj6d7ZgWP20",
+      "transactionDateIso": "2026-12-08T22:19:35.042Z",
+      "transactionDateLocal": "2026-12-09",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "02H",
+      "fototreeName": "Paket Senin Juli",
+      "filename": "02H_3077.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/xbt-6JxRp-hW3FPP7bCBGdZzuuIQy7wWQTbTh_dplR8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZDI1NTlmOTJiOTYwMDAxOWY0YzllLmpwZWc.webp",
+      "contentId": "onVBMrDJ9XQw50pK4OlpGpj6d7ZgWP20"
+    },
     {
       "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612085522Tkj7HS:4zZoAOgp3YxwRD3bAbvjENyvDWKLVJ1R",
       "transactionDateIso": "2026-12-08T15:12:23.945Z",
@@ -4653,7 +4669,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-08T22:16:29.484Z",
+  "updatedAt": "2026-12-08T22:34:28.575Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
