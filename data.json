@@ -48,9 +48,9 @@
         2,
         1,
         12,
-        0
+        1
       ],
-      "totalPoints": 39
+      "totalPoints": 40
     },
     {
       "name": "ASEP",
@@ -61,9 +61,9 @@
         11,
         9,
         9,
-        0
+        1
       ],
-      "totalPoints": 66
+      "totalPoints": 67
     },
     {
       "name": "DARMA",
@@ -113,9 +113,9 @@
         3,
         1,
         1,
-        0
+        1
       ],
-      "totalPoints": 8
+      "totalPoints": 9
     },
     {
       "name": "JUNI",
@@ -158,6 +158,54 @@
     }
   ],
   "history": [
+    {
+      "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612092157Hjm364:blZMQPLq4mnkdlr4pe8DkjrzK5Nx3BA1",
+      "transactionDateIso": "2026-12-09T23:27:10.073Z",
+      "transactionDateLocal": "2026-12-10",
+      "saleType": "photo",
+      "memberNames": [
+        "ASEP"
+      ],
+      "code3": "SAA",
+      "fototreeName": "Paket Rabu Juli",
+      "filename": "SAA_1788.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/JsVku5seExAPDlGc1JJ4edXRNl8fOuIoYtfn2ef9zvA/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxOWUyNjUzM2M5MWEwMDAxY2E3NWNiLmpwZWc.webp",
+      "contentId": "blZMQPLq4mnkdlr4pe8DkjrzK5Nx3BA1"
+    },
+    {
+      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612097218740KHU:Z0AjWQoxgbOExZDrvL2ywmzpV8qeY6lP",
+      "transactionDateIso": "2026-12-09T23:24:14.996Z",
+      "transactionDateLocal": "2026-12-10",
+      "saleType": "photo",
+      "memberNames": [
+        "ALDAN"
+      ],
+      "code3": "ALD",
+      "fototreeName": "Purwokerto Village Run 2026",
+      "filename": "ALD_8321.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/DlCD1gouJncwr5_wU7Kpxyou6qrFJfchA-L3yVMeubI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYjliYjkxZDYxMDIwMDAxMWUxYzliLmpwZWc.webp",
+      "contentId": "Z0AjWQoxgbOExZDrvL2ywmzpV8qeY6lP"
+    },
+    {
+      "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612097218740KHU:LJjYmA6odDbElb9N0dxxwpRvxzK8OPgQ",
+      "transactionDateIso": "2026-12-09T23:24:14.996Z",
+      "transactionDateLocal": "2026-12-10",
+      "saleType": "photo",
+      "memberNames": [
+        "FERMAN"
+      ],
+      "code3": "FMN",
+      "fototreeName": "Purwokerto Village Run 2026",
+      "filename": "FMN_0699.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/pz8s0kBMerC-oT4iG-Htyp3djmf1rfSctIMr2xHwqwY/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYjlhMTYzOGJiMzcwMDAxZjAyZWNmLmpwZWc.webp",
+      "contentId": "LJjYmA6odDbElb9N0dxxwpRvxzK8OPgQ"
+    },
     {
       "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:9e950c09-a7b0-4444-ad41-7ea117c53709:2612094622mnFGao:gM1YO8Lo3nVGb323ymqywx50lbAdXQRv",
       "transactionDateIso": "2026-12-09T15:08:22.403Z",
@@ -5245,7 +5293,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-09T23:22:20.147Z",
+  "updatedAt": "2026-12-09T23:32:20.468Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
