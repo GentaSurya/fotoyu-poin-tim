@@ -281,7 +281,7 @@
       "code3": "ALD",
       "fototreeName": "Basra loops",
       "filename": "ALD_6749.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/cmkn-luCWkxGV43icOziRwiwT7egdDjnmCvDuw61UlE/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMzY3NWU5ZDAxYmYwMDAxM2EzMTUxLmpwZWc.webp",
       "contentId": "XOlBnJYA0dKEnRpL8Ro9EmaZ34pz1PxM"
@@ -4973,7 +4973,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-09T12:18:09.365Z",
+  "updatedAt": "2026-12-09T12:28:09.211Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
