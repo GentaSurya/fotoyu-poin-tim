@@ -73,10 +73,10 @@
         51,
         12,
         3,
-        2,
+        3,
         0
       ],
-      "totalPoints": 81
+      "totalPoints": 82
     },
     {
       "name": "FAISAL",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612095762sJH23W:Xdjv70WpeODE8DyMpW3nEPLAyb8xVBQz",
+      "transactionDateIso": "2026-12-09T01:22:24.749Z",
+      "transactionDateLocal": "2026-12-09",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "O2H",
+      "fototreeName": "Paket Rabu Juli",
+      "filename": "O2H_8982.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/_2pla9aqorxhz4EefPm2aFelf7albZbGfKVg9lcM6RU/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxOGFiYTE3YjJhMDYwMDAxNjgwNTJiLmpwZWc.webp",
+      "contentId": "Xdjv70WpeODE8DyMpW3nEPLAyb8xVBQz"
+    },
     {
       "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:9e950c09-a7b0-4444-ad41-7ea117c53709:2612095932PpP6Ib:R3pDjnZbyaPwro9mRNaRkW0NJ6Lr9lBo",
       "transactionDateIso": "2026-12-09T01:17:54.402Z",
@@ -4717,7 +4733,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-09T01:20:12.578Z",
+  "updatedAt": "2026-12-09T01:30:12.585Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
