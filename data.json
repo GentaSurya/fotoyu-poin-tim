@@ -60,10 +60,10 @@
         15,
         11,
         9,
-        7,
+        8,
         0
       ],
-      "totalPoints": 64
+      "totalPoints": 65
     },
     {
       "name": "DARMA",
@@ -73,10 +73,10 @@
         51,
         12,
         3,
-        5,
+        6,
         0
       ],
-      "totalPoints": 84
+      "totalPoints": 85
     },
     {
       "name": "FAISAL",
@@ -159,6 +159,38 @@
   ],
   "history": [
     {
+      "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:9e950c09-a7b0-4444-ad41-7ea117c53709:2612094106nQItsH:r6v4DPWYO5gkAnXnMry7Ea7mx9KoZpbe",
+      "transactionDateIso": "2026-12-09T14:51:44.947Z",
+      "transactionDateLocal": "2026-12-09",
+      "saleType": "photo",
+      "memberNames": [
+        "ASEP"
+      ],
+      "code3": "SAA",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "SAA_5620.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/gLU2S-0bij2DzsL4-DrqeR08xZhGtr0_vwystnokxpk/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxOTNkOWMzM2ZlOGIwMDAxODZlZGMyLmpwZWc.webp",
+      "contentId": "r6v4DPWYO5gkAnXnMry7Ea7mx9KoZpbe"
+    },
+    {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612094359YBCrZy:ngZPDrmL1yVGONYJzDWyEaqXAYQboOJp",
+      "transactionDateIso": "2026-12-09T14:50:52.509Z",
+      "transactionDateLocal": "2026-12-09",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "02H",
+      "fototreeName": "Paket Sabtu Juli",
+      "filename": "02H_6067.JPG",
+      "status": "PENDING",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/NBLW9ST9oQCAjXRqj1r9YxzLqCuQpYuIhgyWUZzpd6M/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxOTZiNjBmZDgwODQwMDAxMGExNGFkLmpwZWc.webp",
+      "contentId": "ngZPDrmL1yVGONYJzDWyEaqXAYQboOJp"
+    },
+    {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:26120966867Ho3Ox:gM1YO8Lo3nVGb3n085xXwx50lbAdXQRv",
       "transactionDateIso": "2026-12-09T13:59:49.381Z",
       "transactionDateLocal": "2026-12-09",
@@ -217,7 +249,7 @@
       "code3": "YBI",
       "fototreeName": "Desa Adat Sanur",
       "filename": "YBI_8034.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/6hqmIFq4omUe9lb9oeMSo9Dam9omX03Gb7nOm9asTFo/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxOTI4N2ZmZDgwODQwMDAxZjgyOWI3LmpwZWc.webp",
       "contentId": "gM1YO8Lo3nVGb32K0Y6ywx50lbAdXQRv"
@@ -601,7 +633,7 @@
       "code3": "ALD",
       "fototreeName": "Ubud Running Festival 2026",
       "filename": "ALD_3748.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/0eG5gTjq3TdTWSLJOktZ1CNb76QLhYOhwn7q6XlXzBU/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwMmMxNmIzMTQ3NzIwMDAxMDg1OWY0LmpwZWc.webp",
       "contentId": "Od4xMa526o0Ggz1r350jEDy9mQjWZ8Ye"
@@ -617,7 +649,7 @@
       "code3": "ALD",
       "fototreeName": "Ubud Running Festival 2026",
       "filename": "ALD_3757.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/b4y8tABBwPFMIGu8RkI12ynauvGOPr1X6ikG3cKoNVY/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwMjY4ODQzNTcwNjYwMDAxYzVmOTM1LmpwZWc.webp",
       "contentId": "3bJnYWrvK6OEJ466g5xbwlmaVBxXZqjz"
@@ -697,7 +729,7 @@
       "code3": "02H",
       "fototreeName": "Paket Senin Juli",
       "filename": "02H_3077.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/xbt-6JxRp-hW3FPP7bCBGdZzuuIQy7wWQTbTh_dplR8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZDI1NTlmOTJiOTYwMDAxOWY0YzllLmpwZWc.webp",
       "contentId": "onVBMrDJ9XQw50pK4OlpGpj6d7ZgWP20"
@@ -5197,7 +5229,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-09T14:43:36.470Z",
+  "updatedAt": "2026-12-09T14:53:36.502Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
