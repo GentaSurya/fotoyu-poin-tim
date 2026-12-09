@@ -185,7 +185,7 @@
       "code3": "SAA",
       "fototreeName": "Desa Adat Sanur",
       "filename": "SAA_9052.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/w84j3RPBmkTciIhSj9PKdzGswWKGDpCeM6xuWpbLuIw/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxOTQxYTIzM2M5MWEwMDAxYmVkZTM2LmpwZWc.webp",
       "contentId": "6yZDMYRevzbE9QeQxoBqE1W4x2gAqXO9"
@@ -1897,7 +1897,7 @@
       "code3": "ACE",
       "fototreeName": "Paket Minggu Juli",
       "filename": "ACE_8778.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/fV7ozs-1LrPzI7rwWmKFFzYTwseJL6AMXy5K3GKzHZc/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGMyNGZjNzNlNDYwMDAxNGYxM2YxLmpwZWc.webp",
       "contentId": "B9MLZxR38j7E37LOL9DPEmJzn2vy1l6a"
@@ -5053,7 +5053,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-09T12:42:10.813Z",
+  "updatedAt": "2026-12-09T12:43:22.818Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
