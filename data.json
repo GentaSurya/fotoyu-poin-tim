@@ -60,10 +60,10 @@
         15,
         11,
         9,
-        8,
+        9,
         0
       ],
-      "totalPoints": 65
+      "totalPoints": 66
     },
     {
       "name": "DARMA",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:9e950c09-a7b0-4444-ad41-7ea117c53709:2612094622mnFGao:gM1YO8Lo3nVGb323ymqywx50lbAdXQRv",
+      "transactionDateIso": "2026-12-09T15:08:22.403Z",
+      "transactionDateLocal": "2026-12-09",
+      "saleType": "photo",
+      "memberNames": [
+        "ASEP"
+      ],
+      "code3": "SAA",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "SAA_1181.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/02d7aWJogPXLZOmR0XmhO0wnGMGrup2QxoLN2_jEET8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxOTQyY2RlN2VjMjgwMDAxODhkODYzLmpwZWc.webp",
+      "contentId": "gM1YO8Lo3nVGb323ymqywx50lbAdXQRv"
+    },
     {
       "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:9e950c09-a7b0-4444-ad41-7ea117c53709:2612094106nQItsH:r6v4DPWYO5gkAnXnMry7Ea7mx9KoZpbe",
       "transactionDateIso": "2026-12-09T14:51:44.947Z",
@@ -617,7 +633,7 @@
       "code3": "ALD",
       "fototreeName": "Ubud Running Festival 2026",
       "filename": "ALD_2187.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/XNqP_yJZ1dH75WagNJBGA7tb9gTqtBMrsQruXa85liE/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwMjY1YmUyMmRlNzYwMDAxZjU1NzMxLmpwZWc.webp",
       "contentId": "QB420VWgMpdEL146llv5GAvyoY5K18qO"
@@ -745,7 +761,7 @@
       "code3": "FND",
       "fototreeName": "Paket Senin Juli",
       "filename": "FND_8067.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/1MzlfT0q-Awt_7XugG0zWzNUJIbB9e5V2Z3g3Uj7YgM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmFkNTZiYWJhYWY0NjMwMDAxNTBkMjcyLmpwZWc.webp",
       "contentId": "4zZoAOgp3YxwRD3bAbvjENyvDWKLVJ1R"
@@ -5229,7 +5245,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-09T15:03:36.290Z",
+  "updatedAt": "2026-12-09T15:13:00.198Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
