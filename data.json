@@ -47,10 +47,10 @@
         1,
         2,
         1,
-        5,
+        8,
         0
       ],
-      "totalPoints": 32
+      "totalPoints": 35
     },
     {
       "name": "ASEP",
@@ -60,10 +60,10 @@
         15,
         11,
         9,
-        4,
+        5,
         0
       ],
-      "totalPoints": 61
+      "totalPoints": 62
     },
     {
       "name": "DARMA",
@@ -86,10 +86,10 @@
         2,
         0,
         0,
-        0,
+        1,
         0
       ],
-      "totalPoints": 8
+      "totalPoints": 9
     },
     {
       "name": "FENDI",
@@ -158,6 +158,86 @@
     }
   ],
   "history": [
+    {
+      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612093934PIyPw3:aBgl14JvxKOw0XzK9QbgwyPZeYjN7bp0",
+      "transactionDateIso": "2026-12-09T12:34:06.528Z",
+      "transactionDateLocal": "2026-12-09",
+      "saleType": "photo",
+      "memberNames": [
+        "ALDAN"
+      ],
+      "code3": "ALD",
+      "fototreeName": "Paket Rabu Juli",
+      "filename": "ALD_0843.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/6vFDTjydqkm69kw3ZKUp_TIX6WdNTawQwUQZHReEcU0/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxOTJlNGZlN2VjMjgwMDAxODFhNGFhLmpwZWc.webp",
+      "contentId": "aBgl14JvxKOw0XzK9QbgwyPZeYjN7bp0"
+    },
+    {
+      "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:9e950c09-a7b0-4444-ad41-7ea117c53709:26120904788IKEPM:6yZDMYRevzbE9QeQxoBqE1W4x2gAqXO9",
+      "transactionDateIso": "2026-12-09T12:30:13.898Z",
+      "transactionDateLocal": "2026-12-09",
+      "saleType": "photo",
+      "memberNames": [
+        "ASEP"
+      ],
+      "code3": "SAA",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "SAA_9052.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/w84j3RPBmkTciIhSj9PKdzGswWKGDpCeM6xuWpbLuIw/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxOTQxYTIzM2M5MWEwMDAxYmVkZTM2LmpwZWc.webp",
+      "contentId": "6yZDMYRevzbE9QeQxoBqE1W4x2gAqXO9"
+    },
+    {
+      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612091039JxB5tx:Z0AjWQoxgbOExZvXK9pywmzpV8qeY6lP",
+      "transactionDateIso": "2026-12-09T12:29:53.885Z",
+      "transactionDateLocal": "2026-12-09",
+      "saleType": "photo",
+      "memberNames": [
+        "ALDAN"
+      ],
+      "code3": "ALD",
+      "fototreeName": "Paket Rabu Juli",
+      "filename": "ALD_1380.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ZtD3HGXM0MbREyt_WO1kTl38Ylwl5Pb1qiBHgkPPqdk/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxOTJlYmMzM2ZlOGIwMDAxODEwYTJiLmpwZWc.webp",
+      "contentId": "Z0AjWQoxgbOExZvXK9pywmzpV8qeY6lP"
+    },
+    {
+      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612091039JxB5tx:RyWeJMQlqOdkDjmonN9DG4m2n5xB806N",
+      "transactionDateIso": "2026-12-09T12:29:53.885Z",
+      "transactionDateLocal": "2026-12-09",
+      "saleType": "photo",
+      "memberNames": [
+        "ALDAN"
+      ],
+      "code3": "ALD",
+      "fototreeName": "Paket Rabu Juli",
+      "filename": "ALD_0922.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/jlBPFHVtzSV4Sokv4d4MNiVQIf0BRiI_wnnXAfw-S6A/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxOTJlNjhmZDgwODQwMDAxZjljZmQxLmpwZWc.webp",
+      "contentId": "RyWeJMQlqOdkDjmonN9DG4m2n5xB806N"
+    },
+    {
+      "id": "item:af502dad-c156-4bd0-8213-b202d82151c6:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612091039JxB5tx:QyPgMRXZq6NwzOvKoQrDk59K7zWYan2V",
+      "transactionDateIso": "2026-12-09T12:29:53.885Z",
+      "transactionDateLocal": "2026-12-09",
+      "saleType": "photo",
+      "memberNames": [
+        "FAISAL"
+      ],
+      "code3": "FSL",
+      "fototreeName": "Paket Rabu Juli",
+      "filename": "FSL_5666.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/7bpkmMgKxf7T8Cl4QlgQMzisBRJ7uTrvT2abUSWj23E/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxOTI3NmQzMmE5NjAwMDAxNzYxYjEwLmpwZWc.webp",
+      "contentId": "QyPgMRXZq6NwzOvKoQrDk59K7zWYan2V"
+    },
     {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612090257bdTBe8:lWp53ja72QZkvpvKV08QG9KoM1PXyNAg",
       "transactionDateIso": "2026-12-09T12:06:25.620Z",
@@ -4973,7 +5053,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-09T12:28:09.211Z",
+  "updatedAt": "2026-12-09T12:38:09.465Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
