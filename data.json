@@ -126,9 +126,9 @@
         2,
         1,
         3,
-        0
+        1
       ],
-      "totalPoints": 15
+      "totalPoints": 16
     },
     {
       "name": "YONA",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612101887qNmWYB:4zZoAOgp3YxwRDA30xaWENyvDWKLVJ1R",
+      "transactionDateIso": "2026-12-10T04:01:38.235Z",
+      "transactionDateLocal": "2026-12-10",
+      "saleType": "photo",
+      "memberNames": [
+        "JUNI"
+      ],
+      "code3": "JNI",
+      "fototreeName": "ChromaTree",
+      "filename": "JNI_0326.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/VQ2pBa9g8My_0zUBo5XDHJkOrYZPkN0vjqtKLZZJlMI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxOWU3ZGExMTAwNDgwMDAxZTYxYTllLmpwZWc.webp",
+      "contentId": "4zZoAOgp3YxwRDA30xaWENyvDWKLVJ1R"
+    },
     {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:26121050965btlQN:onVBMrDJ9XQw50endqgzGpj6d7ZgWP20",
       "transactionDateIso": "2026-12-10T02:30:54.019Z",
@@ -5421,7 +5437,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-10T03:53:37.995Z",
+  "updatedAt": "2026-12-10T04:13:38.026Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
