@@ -100,9 +100,9 @@
         6,
         4,
         1,
-        1
+        3
       ],
-      "totalPoints": 33
+      "totalPoints": 35
     },
     {
       "name": "FERMAN",
@@ -139,9 +139,9 @@
         2,
         1,
         1,
-        0
+        1
       ],
-      "totalPoints": 15
+      "totalPoints": 16
     },
     {
       "name": "YUBI",
@@ -158,6 +158,54 @@
     }
   ],
   "history": [
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612100385GN3CVe:rBWA0axgVzPkYq3WX5vmkqZ9NMOb8Dov",
+      "transactionDateIso": "2026-12-10T09:56:06.840Z",
+      "transactionDateLocal": "2026-12-10",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "Paket Senin Juli",
+      "filename": "WIN_3902.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/5ZSmM8DDuHw4feVeFftb4hpc9y5RDwanwouceL6BaHc/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwMzg0Zjc1MTQ3NzEwMDAxYjYyOTQzLmpwZWc.webp",
+      "contentId": "rBWA0axgVzPkYq3WX5vmkqZ9NMOb8Dov"
+    },
+    {
+      "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612102650Gh4wO1:Rq71Qovb0eAkN6V6YPXlkjp2WdDBym9O",
+      "transactionDateIso": "2026-12-10T09:21:30.071Z",
+      "transactionDateLocal": "2026-12-10",
+      "saleType": "photo",
+      "memberNames": [
+        "FENDI"
+      ],
+      "code3": "ACE",
+      "fototreeName": "Paket Rabu Juli",
+      "filename": "ACE_6416.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/xQ4B5ezUc-sFgGSt3AMEAq6PsWT5jFpj81uHSpi_ayw/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxOTM4NTVlN2VjMjgwMDAxODU1ZTZlLmpwZWc.webp",
+      "contentId": "Rq71Qovb0eAkN6V6YPXlkjp2WdDBym9O"
+    },
+    {
+      "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:261210121274K6LL:lWp53ja72QZkvprAo911G9KoM1PXyNAg",
+      "transactionDateIso": "2026-12-10T08:57:45.872Z",
+      "transactionDateLocal": "2026-12-10",
+      "saleType": "photo",
+      "memberNames": [
+        "FENDI"
+      ],
+      "code3": "ACE",
+      "fototreeName": "Paket Rabu Juli",
+      "filename": "ACE_2155.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Q9Jzs4KDdWiXLGTbfiW4kgGajaZuMhGq8UJ2SIK_obI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxODkzMDNiMzg1M2EwMDAxM2MxYTI5LmpwZWc.webp",
+      "contentId": "lWp53ja72QZkvprAo911G9KoM1PXyNAg"
+    },
     {
       "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612108295iTSLdm:XOlBnJYA0dKEnRrR42p5EmaZ34pz1PxM",
       "transactionDateIso": "2026-12-10T06:04:16.795Z",
@@ -761,7 +809,7 @@
       "code3": "SAA",
       "fototreeName": "Desa Adat Sanur",
       "filename": "SAA_4318.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/TjYvT8D14iWcxj1u7nfO0URXWXfJSkMER9988B1LlMI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNjlhNmMwOWE5MGEwMDAxNGU2NTJjLmpwZWc.webp",
       "contentId": "QB420VWgMpdEL1ebjx5RGAvyoY5K18qO"
@@ -777,7 +825,7 @@
       "code3": "SAA",
       "fototreeName": "Desa Adat Sanur",
       "filename": "SAA_7704.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/K0uT8UcgDhpUrj8j6ikVsz3h9_XklQRdFTPmzXfVE8Y/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNjk3NmRiNWYxZjEwMDAxMzc4NmM3LmpwZWc.webp",
       "contentId": "Od4xMa526o0GgznKNeBoEDy9mQjWZ8Ye"
@@ -5485,7 +5533,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-10T08:50:38.688Z",
+  "updatedAt": "2026-12-10T10:09:48.100Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
