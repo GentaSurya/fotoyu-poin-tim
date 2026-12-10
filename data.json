@@ -74,9 +74,9 @@
         12,
         3,
         6,
-        2
+        3
       ],
-      "totalPoints": 87
+      "totalPoints": 88
     },
     {
       "name": "FAISAL",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:26121060867L1Aok:nbAW2zjK6gVGyAvJMQvKG0RL8O1o94p7",
+      "transactionDateIso": "2026-12-10T12:29:52.446Z",
+      "transactionDateLocal": "2026-12-10",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "O2H",
+      "fototreeName": "Paket Kamis Juli",
+      "filename": "O2H_2820.JPG",
+      "status": "PENDING",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/URVgF3UDbvAk9NW3SG0mENEpn6C2lYxUU6q73yI1t1Y/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxYTliNGQwNjlhY2QwMDAxNmM3YmJjLmpwZWc.webp",
+      "contentId": "nbAW2zjK6gVGyAvJMQvKG0RL8O1o94p7"
+    },
     {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612100933xyGT08:J12QZxalLNvE7lng8POZG8mjKqVbnB3P",
       "transactionDateIso": "2026-12-10T11:07:53.015Z",
@@ -761,7 +777,7 @@
       "code3": "ALD",
       "fototreeName": "Paket Rabu Juli",
       "filename": "ALD_1380.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ZtD3HGXM0MbREyt_WO1kTl38Ylwl5Pb1qiBHgkPPqdk/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxOTJlYmMzM2ZlOGIwMDAxODEwYTJiLmpwZWc.webp",
       "contentId": "Z0AjWQoxgbOExZvXK9pywmzpV8qeY6lP"
@@ -777,7 +793,7 @@
       "code3": "ALD",
       "fototreeName": "Paket Rabu Juli",
       "filename": "ALD_0922.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/jlBPFHVtzSV4Sokv4d4MNiVQIf0BRiI_wnnXAfw-S6A/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxOTJlNjhmZDgwODQwMDAxZjljZmQxLmpwZWc.webp",
       "contentId": "RyWeJMQlqOdkDjmonN9DG4m2n5xB806N"
@@ -793,7 +809,7 @@
       "code3": "FSL",
       "fototreeName": "Paket Rabu Juli",
       "filename": "FSL_5666.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/7bpkmMgKxf7T8Cl4QlgQMzisBRJ7uTrvT2abUSWj23E/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxOTI3NmQzMmE5NjAwMDAxNzYxYjEwLmpwZWc.webp",
       "contentId": "QyPgMRXZq6NwzOvKoQrDk59K7zWYan2V"
@@ -5613,7 +5629,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-10T12:22:16.119Z",
+  "updatedAt": "2026-12-10T12:32:16.084Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
