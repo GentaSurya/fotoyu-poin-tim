@@ -61,9 +61,9 @@
         11,
         9,
         9,
-        3
+        4
       ],
-      "totalPoints": 69
+      "totalPoints": 70
     },
     {
       "name": "DARMA",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612103510yNlFPO:Xdjv70WpeODE8Dev0A3JEPLAyb8xVBQz",
+      "transactionDateIso": "2026-12-10T00:30:43.720Z",
+      "transactionDateLocal": "2026-12-10",
+      "saleType": "photo",
+      "memberNames": [
+        "ASEP"
+      ],
+      "code3": "SAA",
+      "fototreeName": "Paket Rabu Juli",
+      "filename": "SAA_5944.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/V2dMe7PhxXua5mR1GSP6ugkpb-6L0eJzL38kZWxaA5k/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxOWVhMjAwOWE5MGEwMDAxOWJiY2I1LmpwZWc.webp",
+      "contentId": "Xdjv70WpeODE8Dev0A3JEPLAyb8xVBQz"
+    },
     {
       "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612105458oc5qDR:a1vg0n4YxAKkP1xAzyY2ERdBZeMNPQLJ",
       "transactionDateIso": "2026-12-10T00:19:30.764Z",
@@ -5341,7 +5357,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-10T00:22:20.380Z",
+  "updatedAt": "2026-12-10T00:32:20.345Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
