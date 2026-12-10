@@ -100,9 +100,9 @@
         6,
         4,
         1,
-        0
+        1
       ],
-      "totalPoints": 32
+      "totalPoints": 33
     },
     {
       "name": "FERMAN",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612108295iTSLdm:XOlBnJYA0dKEnRrR42p5EmaZ34pz1PxM",
+      "transactionDateIso": "2026-12-10T06:04:16.795Z",
+      "transactionDateLocal": "2026-12-10",
+      "saleType": "photo",
+      "memberNames": [
+        "FENDI"
+      ],
+      "code3": "ACE",
+      "fototreeName": "Paket Rabu Juli",
+      "filename": "ACE_9681.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/aEprQYabg-jBSEx1nOEny3WN2XSao0bwQVJWVtpoQBU/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxOTM3NDAwOWE5MGEwMDAxOGE1Nzg4LmpwZWc.webp",
+      "contentId": "XOlBnJYA0dKEnRrR42p5EmaZ34pz1PxM"
+    },
     {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612101645o5ieUz:onVBMrDJ9XQw50envJKvGpj6d7ZgWP20",
       "transactionDateIso": "2026-12-10T05:50:18.991Z",
@@ -5469,7 +5485,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-10T06:00:48.691Z",
+  "updatedAt": "2026-12-10T06:10:37.920Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
