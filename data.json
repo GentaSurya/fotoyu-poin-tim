@@ -361,7 +361,7 @@
       "code3": "SAA",
       "fototreeName": "Paket Rabu Juli",
       "filename": "SAA_1788.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/JsVku5seExAPDlGc1JJ4edXRNl8fOuIoYtfn2ef9zvA/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxOWUyNjUzM2M5MWEwMDAxY2E3NWNiLmpwZWc.webp",
       "contentId": "blZMQPLq4mnkdlr4pe8DkjrzK5Nx3BA1"
@@ -5485,7 +5485,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-10T06:20:38.286Z",
+  "updatedAt": "2026-12-10T06:30:38.280Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
