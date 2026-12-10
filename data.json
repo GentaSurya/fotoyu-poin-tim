@@ -1257,7 +1257,7 @@
       "code3": "FMN",
       "fototreeName": "Purwokerto Village Run 2026",
       "filename": "FMN_7669.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/PApxTqGoi_06g_2t0sW8yIQjfyiDeyOqDviu0PYqW6g/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwYjhmOTA2Mjc3M2QwMDAxNDQxMmUxLmpwZWc.webp",
       "contentId": "Zred57vjp8BGXgDrxnaYEDNA29LM0xal"
@@ -1705,7 +1705,7 @@
       "code3": "VBI",
       "fototreeName": "-",
       "filename": "VBI_0331.mp4",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 2,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/F2GYp1HuCAQkUBiVK1p2SmqiZmrFU_luJfXEV1wMTaw/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvdmlkZW9zL29yaWdpbmFsL3RodW1ibmFpbC82YjE2N2U5N2IzODUzYTAwMDEwZTMzZDUuanBn.webp",
       "contentId": "rBWA0axgVzPkYqmlxZONkqZ9NMOb8Dov"
@@ -5597,7 +5597,7 @@
       "contentId": "QB420VWgMpdEL17X3eydGAvyoY5K18qO"
     }
   ],
-  "updatedAt": "2026-12-10T10:42:15.855Z",
+  "updatedAt": "2026-12-10T10:52:16.036Z",
   "previousWeek": {
     "weekStart": "2026-11-27",
     "weekEnd": "2026-12-03",
