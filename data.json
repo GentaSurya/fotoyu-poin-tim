@@ -191,7 +191,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-11T01:42:35.138Z",
+  "updatedAt": "2026-12-11T01:43:01.715Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
@@ -268,9 +268,9 @@
           12,
           3,
           6,
-          3
+          5
         ],
-        "totalPoints": 88
+        "totalPoints": 90
       },
       {
         "name": "FAISAL",
@@ -607,6 +607,22 @@
         "points": 1,
         "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/-xEntoNj0FrFyuIaPm68v9mHV67C0H82qZRQp6NClrM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxOTJkNDczM2ZlOGIwMDAxODA5MTY0LmpwZWc.webp",
         "contentId": "6yZDMYRevzbE9QeO1KDYE1W4x2gAqXO9"
+      },
+      {
+        "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612109475rK0QtZ:XoPyW87aOA1k2jL54r7Wk4MLg36vQBJz",
+        "transactionDateIso": "2026-12-10T01:48:48.074Z",
+        "transactionDateLocal": "2026-12-10",
+        "saleType": "video",
+        "memberNames": [
+          "DARMA"
+        ],
+        "code3": "V2H",
+        "fototreeName": "-",
+        "filename": "V2H_1357.mp4",
+        "status": "WAITING_HIRES",
+        "points": 2,
+        "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/fX5ypHQVMtVCeMJxUP5dOWxAOsxIA8gIa1LjD9pbCtE/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvdmlkZW9zL29yaWdpbmFsL3RodW1ibmFpbC82YjE0Y2I5NDI5ZmQ0OTAwMDFlOTE2NjkuanBn.webp",
+        "contentId": "XoPyW87aOA1k2jL54r7Wk4MLg36vQBJz"
       },
       {
         "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612109774cRggRU:rPbMo71avnYwMQWOmlQAweOALWNqRQd3",
