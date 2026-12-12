@@ -121,14 +121,14 @@
       "name": "JUNI",
       "dailyPoints": [
         7,
-        6,
+        7,
         0,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 13
+      "totalPoints": 14
     },
     {
       "name": "YONA",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612122902oTbCN5:blZMQPLq4mnkdlrd7eonkjrzK5Nx3BA1",
+      "transactionDateIso": "2026-12-12T10:07:18.276Z",
+      "transactionDateLocal": "2026-12-12",
+      "saleType": "photo",
+      "memberNames": [
+        "JUNI"
+      ],
+      "code3": "JNI",
+      "fototreeName": "MR D.I.Y. Run 2026 Surabaya",
+      "filename": "JNI_9556.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/sEG_ZtOhXAQ6LvXtLBoTci9Bda3qCoZy7SOzxsFkZKU/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxY2I2YTI3MzdiMjkwMDAxMThjOWQwLmpwZWc.webp",
+      "contentId": "blZMQPLq4mnkdlrd7eonkjrzK5Nx3BA1"
+    },
     {
       "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:26121272495PvUZn:5mgZbM0DyoWGQPNJqD40En4Bap2N8P3Q",
       "transactionDateIso": "2026-12-12T10:02:23.914Z",
@@ -847,7 +863,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-12T10:05:13.862Z",
+  "updatedAt": "2026-12-12T10:15:17.624Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
