@@ -83,13 +83,13 @@
       "dailyPoints": [
         1,
         1,
-        3,
+        6,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 5
+      "totalPoints": 8
     },
     {
       "name": "FENDI",
@@ -135,13 +135,13 @@
       "dailyPoints": [
         1,
         7,
-        8,
+        10,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 16
+      "totalPoints": 18
     },
     {
       "name": "YUBI",
@@ -158,6 +158,86 @@
     }
   ],
   "history": [
+    {
+      "id": "item:af502dad-c156-4bd0-8213-b202d82151c6:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:26121357308ijvSV:XbPKvmL0Nx4Gp1v65B9Pw679WVrMaRBD",
+      "transactionDateIso": "2026-12-13T02:42:54.036Z",
+      "transactionDateLocal": "2026-12-13",
+      "saleType": "photo",
+      "memberNames": [
+        "FAISAL"
+      ],
+      "code3": "FSL",
+      "fototreeName": "NTB Run 2026",
+      "filename": "FSL_0142.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/G3pMQJNf7ujZODtMeagFxrNmK2NQVYN8bjLU0IGg9yI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGU1M2U2YzBkYzcwMDAxYzkzYzQzLmpwZWc.webp",
+      "contentId": "XbPKvmL0Nx4Gp1v65B9Pw679WVrMaRBD"
+    },
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:26121357308ijvSV:rBWA0axgVzPkYqYVpZKAkqZ9NMOb8Dov",
+      "transactionDateIso": "2026-12-13T02:42:54.036Z",
+      "transactionDateLocal": "2026-12-13",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "NTB Run 2026",
+      "filename": "WIN_7017.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/joFng4nVMiiT0i84ZSZ9auza0AtxuLAGag5T_OMftYs/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGVjNTY3YWY3ZWIwMDAxYjFhMjY1LmpwZWc.webp",
+      "contentId": "rBWA0axgVzPkYqYVpZKAkqZ9NMOb8Dov"
+    },
+    {
+      "id": "item:af502dad-c156-4bd0-8213-b202d82151c6:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612137517QJk9Ss:a1vg0n4YxAKkP1xmnevvERdBZeMNPQLJ",
+      "transactionDateIso": "2026-12-13T02:42:15.538Z",
+      "transactionDateLocal": "2026-12-13",
+      "saleType": "photo",
+      "memberNames": [
+        "FAISAL"
+      ],
+      "code3": "FSL",
+      "fototreeName": "NTB Run 2026",
+      "filename": "FSL_8364.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/nV269byFDKMkyRDdUq6amRWAE-5oOV_YKfQ-QVmxBl8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGU0OGQxYjhiYzMwMDAxYWM1NzQ5LmpwZWc.webp",
+      "contentId": "a1vg0n4YxAKkP1xmnevvERdBZeMNPQLJ"
+    },
+    {
+      "id": "item:af502dad-c156-4bd0-8213-b202d82151c6:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612132115WZdIjq:qAlL0yW384VEaLg673WbkYZB5dKRz6e1",
+      "transactionDateIso": "2026-12-13T02:38:58.338Z",
+      "transactionDateLocal": "2026-12-13",
+      "saleType": "photo",
+      "memberNames": [
+        "FAISAL"
+      ],
+      "code3": "FSL",
+      "fototreeName": "NTB Run 2026",
+      "filename": "FSL_0011.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/GWAdE1xA24JVTN7-So14Qi8exiL94blX6aChkNoIb5M/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGU1M2FiNDc3YzEwMDAxODVjZjk5LmpwZWc.webp",
+      "contentId": "qAlL0yW384VEaLg673WbkYZB5dKRz6e1"
+    },
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:261213394481NuzW:Z0AjWQoxgbOExZvWA2QZwmzpV8qeY6lP",
+      "transactionDateIso": "2026-12-13T02:38:03.941Z",
+      "transactionDateLocal": "2026-12-13",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "NTB RUN 2026",
+      "filename": "WIN_6259.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/9-U2uRW3WNLayZFQ7Heb1s6Vbx4DnQoBXuwj5gkNzx0/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGViZDA2ZWY4NDYwMDAxNjBlOWIxLmpwZWc.webp",
+      "contentId": "Z0AjWQoxgbOExZvWA2QZwmzpV8qeY6lP"
+    },
     {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612133004z8tsIb:3bJnYWrvK6OEJ4m2eoyJwlmaVBxXZqjz",
       "transactionDateIso": "2026-12-13T02:33:09.376Z",
@@ -1282,7 +1362,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-13T02:36:09.983Z",
+  "updatedAt": "2026-12-13T02:45:29.553Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
