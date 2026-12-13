@@ -44,13 +44,13 @@
       "dailyPoints": [
         4,
         2,
-        26,
+        27,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 32
+      "totalPoints": 33
     },
     {
       "name": "ASEP",
@@ -135,13 +135,13 @@
       "dailyPoints": [
         1,
         7,
-        33,
+        34,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 41
+      "totalPoints": 42
     },
     {
       "name": "YUBI",
@@ -158,6 +158,38 @@
     }
   ],
   "history": [
+    {
+      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:26121390019zhA5z:LJjYmA6odDbElbrJ0PVbwpRvxzK8OPgQ",
+      "transactionDateIso": "2026-12-13T09:46:32.562Z",
+      "transactionDateLocal": "2026-12-13",
+      "saleType": "photo",
+      "memberNames": [
+        "ALDAN"
+      ],
+      "code3": "ALD",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "ALD_9068.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/e8dMYEEWoS_teStfes8c-OJtBLguFfQOwhZsk_SIdXA/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTQzMzNjZDQ3ZjgwMDAxMTEyNGExLmpwZWc.webp",
+      "contentId": "LJjYmA6odDbElbrJ0PVbwpRvxzK8OPgQ"
+    },
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612138703Vhhb0G:Z0AjWQoxgbOExZvWVoeVwmzpV8qeY6lP",
+      "transactionDateIso": "2026-12-13T09:45:48.117Z",
+      "transactionDateLocal": "2026-12-13",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "NTB RUN 2026",
+      "filename": "WIN_2078.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/LC_oplXTHP6aLuD_zqh41ASAfIZVFKUsLg1o_chCiTw/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGVhN2EzYjgzYTEwMDAxYWI0Y2MzLmpwZWc.webp",
+      "contentId": "Z0AjWQoxgbOExZvWVoeVwmzpV8qeY6lP"
+    },
     {
       "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612138579EMeJ7u:Zred57vjp8BGXgr9P7lYEDNA29LM0xal",
       "transactionDateIso": "2026-12-13T09:27:30.440Z",
@@ -2537,7 +2569,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-13T09:40:56.723Z",
+  "updatedAt": "2026-12-13T09:49:51.201Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
