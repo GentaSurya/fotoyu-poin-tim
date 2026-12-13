@@ -109,13 +109,13 @@
       "dailyPoints": [
         1,
         4,
-        26,
+        28,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 31
+      "totalPoints": 33
     },
     {
       "name": "JUNI",
@@ -158,6 +158,38 @@
     }
   ],
   "history": [
+    {
+      "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612135903P3uZD4:jbxQ2Pa4pJWEjRr3N3xDEor3B89ROy1Y",
+      "transactionDateIso": "2026-12-13T10:04:37.809Z",
+      "transactionDateLocal": "2026-12-13",
+      "saleType": "photo",
+      "memberNames": [
+        "FERMAN"
+      ],
+      "code3": "FMN",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "FMN_1979.JPG",
+      "status": "PENDING",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/xdOi8ug0lp8r0DBXk48BJ9mEqJ8g3EFz8xxb1k2zirc/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTZkZjVkMjYyOWYwMDAxYThhMGExLmpwZWc.webp",
+      "contentId": "jbxQ2Pa4pJWEjRr3N3xDEor3B89ROy1Y"
+    },
+    {
+      "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612137768gT8m8I:LJjYmA6odDbElbrJ06A7wpRvxzK8OPgQ",
+      "transactionDateIso": "2026-12-13T10:01:03.318Z",
+      "transactionDateLocal": "2026-12-13",
+      "saleType": "photo",
+      "memberNames": [
+        "FERMAN"
+      ],
+      "code3": "FMN",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "FMN_9339.JPG",
+      "status": "PENDING",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/zuD_JZtIqQ0tg9roIjAKBNvmixHiLUVim80Uu5j4xos/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTZkZjQyMmMxZWMwMDAxM2U5MjU3LmpwZWc.webp",
+      "contentId": "LJjYmA6odDbElbrJ06A7wpRvxzK8OPgQ"
+    },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:26121390019zhA5z:LJjYmA6odDbElbrJ0PVbwpRvxzK8OPgQ",
       "transactionDateIso": "2026-12-13T09:46:32.562Z",
@@ -2569,7 +2601,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-13T09:58:19.162Z",
+  "updatedAt": "2026-12-13T10:05:51.296Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
