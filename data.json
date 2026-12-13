@@ -83,13 +83,13 @@
       "dailyPoints": [
         1,
         1,
-        15,
+        16,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 17
+      "totalPoints": 18
     },
     {
       "name": "FENDI",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:af502dad-c156-4bd0-8213-b202d82151c6:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612133633NRxhOY:aBgl14JvxKOw0XzNMx5nwyPZeYjN7bp0",
+      "transactionDateIso": "2026-12-13T09:22:46.381Z",
+      "transactionDateLocal": "2026-12-13",
+      "saleType": "photo",
+      "memberNames": [
+        "FAISAL"
+      ],
+      "code3": "FSL",
+      "fototreeName": "NTB Run 2026",
+      "filename": "FSL_1840.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Z-KGSswwEz1U4lo7EmnXXaJoivaQT2E8TPwkbM9Mupc/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGU1ZDhjMDA5N2MwMDAxODFkNTY2LmpwZWc.webp",
+      "contentId": "aBgl14JvxKOw0XzNMx5nwyPZeYjN7bp0"
+    },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612137549zWJMqt:nbAW2zjK6gVGyAv9AXPxG0RL8O1o94p7",
       "transactionDateIso": "2026-12-13T09:16:00.704Z",
@@ -237,7 +253,7 @@
       "code3": "ALD",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "ALD_1731.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/PcTal43ZYtMX9cE6eLi_GmNeF9g4vU9azGwNwHZKp9E/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTU3NDAzYjgzYTEwMDAxYmIyNGExLmpwZWc.webp",
       "contentId": "4oAOZa086BWwo9v3M7RpERydM7eD9grj"
@@ -258,8 +274,8 @@
       "points": 1,
       "poolPoints": 5,
       "participantCount": 3,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/PLae2J0_A72ruXqT-yn_uP5QcrKvH7x0uklQCxB5xbI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZDgwMzY5YTBjMzgwMDAxNWY0NjUwLmpwZWc.webp",
-      "contentId": "4oAOZa086BWwo9vBBoZ7ERydM7eD9grj"
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/oxS6zCTp3I0TgQ2It18FKILOA2FExslceKE0v40CLtc/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZDgwMzY5YWZjMWYwMDAxNzIyMmJjLmpwZWc.webp",
+      "contentId": "LJjYmA6odDbElbrRR1OdwpRvxzK8OPgQ"
     },
     {
       "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612139394Gq3WuJ:blZMQPLq4mnkdlrOZZqZkjrzK5Nx3BA1",
@@ -2502,7 +2518,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-13T09:20:58.772Z",
+  "updatedAt": "2026-12-13T09:23:38.716Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
