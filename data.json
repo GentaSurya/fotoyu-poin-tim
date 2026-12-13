@@ -44,13 +44,13 @@
       "dailyPoints": [
         4,
         2,
-        27,
+        26,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 33
+      "totalPoints": 32
     },
     {
       "name": "ASEP",
@@ -70,13 +70,13 @@
       "dailyPoints": [
         0,
         1,
-        13,
+        12,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 14
+      "totalPoints": 13
     },
     {
       "name": "FAISAL",
@@ -109,13 +109,13 @@
       "dailyPoints": [
         1,
         4,
-        27,
+        26,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 32
+      "totalPoints": 31
     },
     {
       "name": "JUNI",
@@ -169,7 +169,7 @@
       "code3": "FMN",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "FMN_0733.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/5K3irelCMDV1-mnGA64PxZR3KGxJfD_fdn0ncvjEn-o/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTIyZWM3OThiY2EwMDAxZDAzMGY3LmpwZWc.webp",
       "contentId": "Zred57vjp8BGXgr9P7lYEDNA29LM0xal"
@@ -205,26 +205,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/DfmwI78-miFJ4EjUVusHb6W8hDBPP1R0r38xawptKwc/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTQyMTQ5OGRlNWIwMDAxMjE4MjUyLmpwZWc.webp",
       "contentId": "nbAW2zjK6gVGyAv9AXPxG0RL8O1o94p7"
-    },
-    {
-      "id": "pkg:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:26121309243TWufP:pkg",
-      "transactionDateIso": "2026-12-13T09:15:55.606Z",
-      "transactionDateLocal": "2026-12-13",
-      "saleType": "package",
-      "memberNames": [
-        "ALDAN",
-        "DARMA",
-        "FERMAN"
-      ],
-      "code3": "ALD, FMN, JNI, O2H",
-      "fototreeName": "Bali Coast Trail 2026",
-      "filename": "151 foto klaim",
-      "status": "WAITING_HIRES",
-      "points": 1,
-      "poolPoints": 5,
-      "participantCount": 4,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/KfbQPKcrEfE-iNgt1BPY1QY-WMlGIxtw-KgBj_Gvyt8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTYwMjQyNTM1M2EwMDAxOTY3NWQyLmpwZWc.webp",
-      "contentId": "Z0AjWQoxgbOExZvB11oMwmzpV8qeY6lP"
     },
     {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612131129sLReSR:N4Oz2gq8LdxEVZJgvA2OEPYBvXj1K3oV",
@@ -2557,7 +2537,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-13T09:31:00.473Z",
+  "updatedAt": "2026-12-13T09:37:08.765Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
