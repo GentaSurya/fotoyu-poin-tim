@@ -44,13 +44,13 @@
       "dailyPoints": [
         4,
         2,
-        35,
+        34,
         2,
         0,
         0,
         0
       ],
-      "totalPoints": 43
+      "totalPoints": 42
     },
     {
       "name": "ASEP",
@@ -70,13 +70,13 @@
       "dailyPoints": [
         0,
         2,
-        26,
+        25,
         4,
         0,
         0,
         0
       ],
-      "totalPoints": 32
+      "totalPoints": 31
     },
     {
       "name": "FAISAL",
@@ -84,12 +84,12 @@
         1,
         1,
         19,
-        3,
+        4,
         0,
         0,
         0
       ],
-      "totalPoints": 24
+      "totalPoints": 25
     },
     {
       "name": "FENDI",
@@ -109,26 +109,26 @@
       "dailyPoints": [
         1,
         4,
-        36,
+        35,
         2,
         0,
         0,
         0
       ],
-      "totalPoints": 43
+      "totalPoints": 42
     },
     {
       "name": "JUNI",
       "dailyPoints": [
         7,
         2,
-        20,
+        19,
         2,
         0,
         0,
         0
       ],
-      "totalPoints": 31
+      "totalPoints": 30
     },
     {
       "name": "YONA",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:af502dad-c156-4bd0-8213-b202d82151c6:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612135685VyOHk1:rPbMo71avnYwMQZdDKMPweOALWNqRQd3",
+      "transactionDateIso": "2026-12-13T23:09:07.975Z",
+      "transactionDateLocal": "2026-12-14",
+      "saleType": "photo",
+      "memberNames": [
+        "FAISAL"
+      ],
+      "code3": "FSL",
+      "fototreeName": "NTB RUN 2026",
+      "filename": "FSL_2613.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/427k1HMxeEpi323TnkNyiNmrUnHYblrOhAKjwODFcD8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGUyYmY3MzdiMjkwMDAxMjRmNGRkLmpwZWc.webp",
+      "contentId": "rPbMo71avnYwMQZdDKMPweOALWNqRQd3"
+    },
     {
       "id": "pkg:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612134991nYbYDJ:pkg",
       "transactionDateIso": "2026-12-13T17:21:51.763Z",
@@ -1728,27 +1744,6 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/P2z4DuOAJatAqVlkuPpfVk1IkigxFQybysAMA3viWv4/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTI4NzhmYjY2MGIwMDAxMjk3MTQ5LmpwZWc.webp",
       "contentId": "Z0AjWQoxgbOExZva9nvYwmzpV8qeY6lP"
-    },
-    {
-      "id": "pkg:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612134275F5smnR:pkg",
-      "transactionDateIso": "2026-12-13T07:43:45.722Z",
-      "transactionDateLocal": "2026-12-13",
-      "saleType": "package",
-      "memberNames": [
-        "ALDAN",
-        "DARMA",
-        "FERMAN",
-        "JUNI"
-      ],
-      "code3": "ALD, FMN, GEN, JNI, O2H",
-      "fototreeName": "Bali Coast Trail 2026",
-      "filename": "84 foto klaim",
-      "status": "WAITING_HIRES",
-      "points": 1,
-      "poolPoints": 5,
-      "participantCount": 5,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/bCOAbEwP6CLqb0CP7TsclcwaN4kijPMqgDfhOvziUPA/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTRlODgyNzgzMWYwMDAxYmQyOTczLmpwZWc.webp",
-      "contentId": "Rq71Qovb0eAkN6VXoKYmkjp2WdDBym9O"
     },
     {
       "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:26121336291N5KoF:Od4xMa526o0GgzrVx4JREDy9mQjWZ8Ye",
@@ -4025,7 +4020,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-13T23:00:46.752Z",
+  "updatedAt": "2026-12-13T23:10:47.148Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
