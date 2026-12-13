@@ -135,13 +135,13 @@
       "dailyPoints": [
         1,
         7,
-        12,
+        14,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 20
+      "totalPoints": 22
     },
     {
       "name": "YUBI",
@@ -158,6 +158,38 @@
     }
   ],
   "history": [
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:26121372141LDSsp:5mgZbM0DyoWGQPNQMDZREn4Bap2N8P3Q",
+      "transactionDateIso": "2026-12-13T02:58:04.251Z",
+      "transactionDateLocal": "2026-12-13",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "NTB RUN 2026",
+      "filename": "WIN_9508.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/wNP5kWDxfMSIqCP382r84zWTwJR6tC7B2JhxWq1vfQQ/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGU5OTVkMjYyOWYwMDAxOThlMTcwLmpwZWc.webp",
+      "contentId": "5mgZbM0DyoWGQPNQMDZREn4Bap2N8P3Q"
+    },
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612136868132gfs:oVK7jM90WPxG6j4ZjV15GXrmJdYvg23y",
+      "transactionDateIso": "2026-12-13T02:55:13.667Z",
+      "transactionDateLocal": "2026-12-13",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "NTB Run 2026",
+      "filename": "WIN_6284.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/3-WtHmqPS_v1TtnX-NDuRSt0bMql4o2x_MlgsUU0wq0/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGU4NTQzZjZmOWYwMDAxNWEwMTVjLmpwZWc.webp",
+      "contentId": "oVK7jM90WPxG6j4ZjV15GXrmJdYvg23y"
+    },
     {
       "id": "item:af502dad-c156-4bd0-8213-b202d82151c6:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612139216YByxk6:QyPgMRXZq6NwzOvxo0eYk59K7zWYan2V",
       "transactionDateIso": "2026-12-13T02:50:59.864Z",
@@ -1410,7 +1442,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-13T02:54:38.842Z",
+  "updatedAt": "2026-12-13T03:02:07.300Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
