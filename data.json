@@ -136,12 +136,12 @@
         1,
         7,
         41,
-        0,
+        1,
         0,
         0,
         0
       ],
-      "totalPoints": 49
+      "totalPoints": 50
     },
     {
       "name": "YUBI",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612131765yKZ1Xz:QyPgMRXZq6NwzOvXjBxMk59K7zWYan2V",
+      "transactionDateIso": "2026-12-13T23:22:05.049Z",
+      "transactionDateLocal": "2026-12-14",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "NTB RUN 2026",
+      "filename": "WIN_3392.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/cg1s3p7cHBcM1u6YzBTxijGaWGisrz3fcnvrAN0skF0/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGViMTMwYzEwZGQwMDAxYmVkMGY0LmpwZWc.webp",
+      "contentId": "QyPgMRXZq6NwzOvXjBxMk59K7zWYan2V"
+    },
     {
       "id": "item:af502dad-c156-4bd0-8213-b202d82151c6:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612135685VyOHk1:rPbMo71avnYwMQZdDKMPweOALWNqRQd3",
       "transactionDateIso": "2026-12-13T23:09:07.975Z",
@@ -1970,7 +1986,7 @@
       ],
       "code3": "ALD, FMN, INF, JNI, O2H",
       "fototreeName": "Bali Coast Trail 2026",
-      "filename": "65 foto klaim",
+      "filename": "66 foto klaim",
       "status": "WAITING_HIRES",
       "points": 1,
       "poolPoints": 5,
@@ -3223,7 +3239,7 @@
       "code3": "ALD, FMN, GEN, JNI, O2H",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "49 foto klaim",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "poolPoints": 5,
       "participantCount": 5,
@@ -4020,7 +4036,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-13T23:20:47.585Z",
+  "updatedAt": "2026-12-13T23:30:47.604Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
