@@ -169,7 +169,7 @@
       "code3": "ALD",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "ALD_9068.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/e8dMYEEWoS_teStfes8c-OJtBLguFfQOwhZsk_SIdXA/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTQzMzNjZDQ3ZjgwMDAxMTEyNGExLmpwZWc.webp",
       "contentId": "LJjYmA6odDbElbrJ0PVbwpRvxzK8OPgQ"
@@ -718,7 +718,7 @@
       "code3": "SAA",
       "fototreeName": "Desa Adat Sanur",
       "filename": "SAA_8365.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/nvNR9-gx3B2FrAyDjTJ5oSZ_FYnQt36BSQD7VXJnCmI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTAxYzgzYjgzYTEwMDAxYjNjNjBjLmpwZWc.webp",
       "contentId": "xa0V4y19jnKwKrdO79bvG5dXDbZWo7lY"
@@ -734,7 +734,7 @@
       "code3": "SAA",
       "fototreeName": "Desa Adat Sanur",
       "filename": "SAA_1382.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/6pUrjsKIxjjsiGQLOWVbrzqHb4qBjW9ORsMlKXq_EPg/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTAzNjhlYTlmMWUwMDAxZDk1NTA1LmpwZWc.webp",
       "contentId": "ngZPDrmL1yVGONKeWrMlEaqXAYQboOJp"
@@ -834,7 +834,7 @@
       "code3": "SAA",
       "fototreeName": "Desa Adat Sanur",
       "filename": "SAA_1416.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/JX84-Q5UmxmiXGAZqeyByG_djIA-FoWr9JpxmJnmZ9c/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGY2Y2Q2ZWY4NDYwMDAxNjUzYzZkLmpwZWc.webp",
       "contentId": "onVBMrDJ9XQw50eP92MpGpj6d7ZgWP20"
@@ -916,7 +916,7 @@
       "code3": "SAA",
       "fototreeName": "Desa Adat Sanur",
       "filename": "SAA_5904.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Senf3kxc01uXrBEju6ukMbb5TnrFXEDBYLfSDN6tNn4/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTA1ZTMzZjZmOWYwMDAxNjNjNTRlLmpwZWc.webp",
       "contentId": "B9MLZxR38j7E37qVr8YxEmJzn2vy1l6a"
@@ -2569,7 +2569,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-13T09:49:51.201Z",
+  "updatedAt": "2026-12-13T09:50:56.045Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
