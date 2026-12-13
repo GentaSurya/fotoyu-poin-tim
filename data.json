@@ -287,7 +287,7 @@
       "code3": "YBI",
       "fototreeName": "Desa Adat Sanur",
       "filename": "YBI_5980.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/RBRTJTpoyJNVXE07LMq282VaDODvvBd1P5Vl9tPnKyg/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGRkZmI5OGRlNWIwMDAxMGVlNjgxLmpwZWc.webp",
       "contentId": "blZMQPLq4mnkdlrOZZqZkjrzK5Nx3BA1"
@@ -2537,7 +2537,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-13T09:37:08.765Z",
+  "updatedAt": "2026-12-13T09:40:56.723Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
