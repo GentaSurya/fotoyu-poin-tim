@@ -44,13 +44,13 @@
       "dailyPoints": [
         4,
         2,
-        17,
+        16,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 23
+      "totalPoints": 22
     },
     {
       "name": "ASEP",
@@ -70,13 +70,13 @@
       "dailyPoints": [
         0,
         1,
-        10,
+        9,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 11
+      "totalPoints": 10
     },
     {
       "name": "FAISAL",
@@ -109,13 +109,13 @@
       "dailyPoints": [
         1,
         4,
-        23,
+        22,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 28
+      "totalPoints": 27
     },
     {
       "name": "JUNI",
@@ -158,26 +158,6 @@
     }
   ],
   "history": [
-    {
-      "id": "pkg:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:26121328788NoBv3:pkg",
-      "transactionDateIso": "2026-12-13T08:24:32.989Z",
-      "transactionDateLocal": "2026-12-13",
-      "saleType": "package",
-      "memberNames": [
-        "ALDAN",
-        "DARMA",
-        "FERMAN"
-      ],
-      "code3": "ALD, FMN, JNI, O2H",
-      "fototreeName": "Bali Coast Trail 2026",
-      "filename": "100 foto klaim",
-      "status": "WAITING_HIRES",
-      "points": 1,
-      "poolPoints": 5,
-      "participantCount": 4,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/2ZWoBBVEsJ5rlloS4u2l_v8zfbnd8-S98x8cBcfO-A4/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTQxM2RiNDc3YzEwMDAxOTVlODI5LmpwZWc.webp",
-      "contentId": "B9MLZxR38j7E37qaAgY0EmJzn2vy1l6a"
-    },
     {
       "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:26121359774Z7aep:3bJnYWrvK6OEJ4mbRNxdwlmaVBxXZqjz",
       "transactionDateIso": "2026-12-13T08:21:57.776Z",
@@ -334,7 +314,7 @@
       ],
       "code3": "ALD, FMN, GEN, JNI, O2H",
       "fototreeName": "Bali Coast Trail 2026",
-      "filename": "80 foto klaim",
+      "filename": "83 foto klaim",
       "status": "WAITING_HIRES",
       "points": 1,
       "poolPoints": 5,
@@ -1482,7 +1462,7 @@
       "code3": "YBI",
       "fototreeName": "Desa Adat Sanur",
       "filename": "YBI_2272.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ciw_Rx8duLTNqZDGWvi5LrbCDrd36yzBQeKKB0kCZdQ/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGQ5MGU2ZWY4NDYwMDAxNWJlNzVhLmpwZWc.webp",
       "contentId": "6yZDMYRevzbE9Qeyv3nYE1W4x2gAqXO9"
@@ -2383,7 +2363,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-13T08:34:06.535Z",
+  "updatedAt": "2026-12-13T08:41:04.763Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
