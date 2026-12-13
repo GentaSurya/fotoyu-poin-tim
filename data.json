@@ -148,16 +148,32 @@
       "dailyPoints": [
         7,
         3,
-        19,
+        20,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 29
+      "totalPoints": 30
     }
   ],
   "history": [
+    {
+      "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612139394Gq3WuJ:blZMQPLq4mnkdlrOZZqZkjrzK5Nx3BA1",
+      "transactionDateIso": "2026-12-13T08:59:41.886Z",
+      "transactionDateLocal": "2026-12-13",
+      "saleType": "photo",
+      "memberNames": [
+        "YUBI"
+      ],
+      "code3": "YBI",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "YBI_5980.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/RBRTJTpoyJNVXE07LMq282VaDODvvBd1P5Vl9tPnKyg/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGRkZmI5OGRlNWIwMDAxMGVlNjgxLmpwZWc.webp",
+      "contentId": "blZMQPLq4mnkdlrOZZqZkjrzK5Nx3BA1"
+    },
     {
       "id": "pkg:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612134378jyh4PP:pkg",
       "transactionDateIso": "2026-12-13T08:26:00.950Z",
@@ -2383,7 +2399,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-13T08:51:02.628Z",
+  "updatedAt": "2026-12-13T09:00:59.625Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
@@ -2667,7 +2683,7 @@
         "code3": "ACE",
         "fototreeName": "Paket Rabu Juli",
         "filename": "ACE_2155.JPG",
-        "status": "PENDING",
+        "status": "COMPLETED",
         "points": 1,
         "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Q9Jzs4KDdWiXLGTbfiW4kgGajaZuMhGq8UJ2SIK_obI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxODkzMDNiMzg1M2EwMDAxM2MxYTI5LmpwZWc.webp",
         "contentId": "lWp53ja72QZkvprAo911G9KoM1PXyNAg"
