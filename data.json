@@ -44,13 +44,13 @@
       "dailyPoints": [
         4,
         2,
-        34,
+        35,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 40
+      "totalPoints": 41
     },
     {
       "name": "ASEP",
@@ -109,13 +109,13 @@
       "dailyPoints": [
         1,
         4,
-        34,
+        35,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 39
+      "totalPoints": 40
     },
     {
       "name": "JUNI",
@@ -148,16 +148,51 @@
       "dailyPoints": [
         7,
         3,
-        25,
+        27,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 35
+      "totalPoints": 37
     }
   ],
   "history": [
+    {
+      "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612139265BFphmv:xa0V4y19jnKwKrdaLvBQG5dXDbZWo7lY",
+      "transactionDateIso": "2026-12-13T13:44:43.086Z",
+      "transactionDateLocal": "2026-12-13",
+      "saleType": "video",
+      "memberNames": [
+        "YUBI"
+      ],
+      "code3": "VBI",
+      "fototreeName": "-",
+      "filename": "VBI_1129.mp4",
+      "status": "WAITING_HIRES",
+      "points": 2,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/fSTV7LjvoTph-y5V2DOyFRdQkIT6y9TMe6FfzMhd14s/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvdmlkZW9zL29yaWdpbmFsL3RodW1ibmFpbC82YjFkZTE0MTE5ZTJmYjAwMDFjNWMwMTcuanBn.webp",
+      "contentId": "xa0V4y19jnKwKrdaLvBQG5dXDbZWo7lY"
+    },
+    {
+      "id": "pkg:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612135347ypwteY:pkg",
+      "transactionDateIso": "2026-12-13T13:39:37.010Z",
+      "transactionDateLocal": "2026-12-13",
+      "saleType": "package",
+      "memberNames": [
+        "ALDAN",
+        "FERMAN"
+      ],
+      "code3": "ALD, FMN, INF, JNI",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "76 foto klaim",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "poolPoints": 5,
+      "participantCount": 4,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/xmDbJkDW3gmhptCHhcMKhXzkZe7V-nZVbT0tNh7yKMw/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZWEwZDM2YzBkYzcwMDAxZGJjMWVkLmpwZWc.webp",
+      "contentId": "ngZPDrmL1yVGONKn3P1aEaqXAYQboOJp"
+    },
     {
       "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612131790zKspFC:onVBMrDJ9XQw50j1ODpzGpj6d7ZgWP20",
       "transactionDateIso": "2026-12-13T13:31:40.724Z",
@@ -1595,7 +1630,7 @@
       ],
       "code3": "ALD, JNI",
       "fototreeName": "Bali Coast Trail 2026",
-      "filename": "11 foto klaim",
+      "filename": "42 foto klaim",
       "status": "WAITING_HIRES",
       "points": 2,
       "poolPoints": 5,
@@ -2697,7 +2732,7 @@
       "code3": "ACE",
       "fototreeName": "Paket Minggu Juli",
       "filename": "ACE_5377.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/j6iIHjDQGQjDFH0F300c1YlYBeEDemYwxnesAxq-y3c/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGMwYjc2NGUxNjUwMDAxYWNjZDQ4LmpwZWc.webp",
       "contentId": "QB420VWgMpdEL1evZnjQGAvyoY5K18qO"
@@ -3315,7 +3350,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-13T13:38:14.009Z",
+  "updatedAt": "2026-12-13T13:46:09.208Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
