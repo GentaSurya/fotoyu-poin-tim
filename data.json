@@ -136,12 +136,12 @@
         1,
         7,
         41,
-        11,
+        13,
         0,
         0,
         0
       ],
-      "totalPoints": 60
+      "totalPoints": 62
     },
     {
       "name": "YUBI",
@@ -158,6 +158,38 @@
     }
   ],
   "history": [
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612143454VAuOt1:onVBMrDJ9XQw50e8r946Gpj6d7ZgWP20",
+      "transactionDateIso": "2026-12-14T13:01:23.632Z",
+      "transactionDateLocal": "2026-12-14",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "NTB RUN 2026",
+      "filename": "WIN_4893.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/cTm9_poia2wLOS40LkO47oqKT4pQEyUN3-X8HOFDPF4/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGViODcxOWUyZmIwMDAxYzhiOGIxLmpwZWc.webp",
+      "contentId": "onVBMrDJ9XQw50e8r946Gpj6d7ZgWP20"
+    },
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612143454VAuOt1:a1vg0n4YxAKkP1xQDrpdERdBZeMNPQLJ",
+      "transactionDateIso": "2026-12-14T13:01:23.632Z",
+      "transactionDateLocal": "2026-12-14",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "NTB RUN 2026",
+      "filename": "WIN_4900.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/vsSSFouBcpcm-l9hcHO0bId4wr_dnqh8-4dQ5i3eAfc/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGViOGFhZTNmN2QwMDAxZGIyYzg2LmpwZWc.webp",
+      "contentId": "a1vg0n4YxAKkP1xQDrpdERdBZeMNPQLJ"
+    },
     {
       "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612144502ZBrROO:PJrOWmn72KqkZ42oAQbnGavbegDy6Ml8",
       "transactionDateIso": "2026-12-14T12:30:36.929Z",
@@ -5302,7 +5334,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-14T13:00:27.935Z",
+  "updatedAt": "2026-12-14T13:10:27.760Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
