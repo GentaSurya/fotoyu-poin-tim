@@ -44,13 +44,13 @@
       "dailyPoints": [
         4,
         2,
-        34,
+        33,
         8,
         0,
         0,
         0
       ],
-      "totalPoints": 48
+      "totalPoints": 47
     },
     {
       "name": "ASEP",
@@ -70,13 +70,13 @@
       "dailyPoints": [
         0,
         2,
-        25,
+        26,
         9,
         0,
         0,
         0
       ],
-      "totalPoints": 36
+      "totalPoints": 37
     },
     {
       "name": "FAISAL",
@@ -109,26 +109,26 @@
       "dailyPoints": [
         1,
         4,
-        35,
+        36,
         7,
         0,
         0,
         0
       ],
-      "totalPoints": 47
+      "totalPoints": 48
     },
     {
       "name": "JUNI",
       "dailyPoints": [
         7,
         2,
-        19,
+        18,
         5,
         0,
         0,
         0
       ],
-      "totalPoints": 33
+      "totalPoints": 32
     },
     {
       "name": "YONA",
@@ -233,7 +233,7 @@
       "code3": "ALD",
       "fototreeName": "Paket Senin Juli",
       "filename": "ALD_5560.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/EhFNd0R0RQU_byRoLeSZ3pO122Ob-MkRqlBlTD_e2KQ/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZjMzZjEzMjgyMDUwMDAxOWI3MDI1LmpwZWc.webp",
       "contentId": "Zred57vjp8BGXgr3djpDEDNA29LM0xal"
@@ -2447,15 +2447,17 @@
       "saleType": "package",
       "memberNames": [
         "ALDAN",
+        "DARMA",
+        "FERMAN",
         "JUNI"
       ],
-      "code3": "ALD, JNI",
+      "code3": "ALD, FMN, JNI, O2H",
       "fototreeName": "Bali Coast Trail 2026",
-      "filename": "42 foto klaim",
+      "filename": "48 foto klaim",
       "status": "WAITING_HIRES",
-      "points": 2,
+      "points": 1,
       "poolPoints": 5,
-      "participantCount": 2,
+      "participantCount": 4,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/hsybrm_O3OENl7dVUOoEdFplg0QUlhPw3bD-z_k6aDY/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTNkNDJmMDg1MGYwMDAxZjMzNzc5LmpwZWc.webp",
       "contentId": "N4Oz2gq8LdxEVZJLdYxgEPYBvXj1K3oV"
     },
@@ -3383,7 +3385,7 @@
       "code3": "FSL",
       "fototreeName": "NTB Run 2026",
       "filename": "FSL_7947.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/EP2Lztl2E8BUNGZoyMMq6PtkDj9r3gqAjGl1QpzLTSw/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGU0NjhmYjY2MGIwMDAxMWI0Y2RmLmpwZWc.webp",
       "contentId": "onVBMrDJ9XQw50eJQ5YdGpj6d7ZgWP20"
@@ -3400,7 +3402,7 @@
       "code3": "FMN, YBI",
       "fototreeName": "Paket Sabtu Juli",
       "filename": "95 foto klaim",
-      "status": "WAITING_HIRES",
+      "status": "COMPLETED",
       "points": 3,
       "poolPoints": 6,
       "participantCount": 2,
@@ -4334,7 +4336,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-14T00:40:49.334Z",
+  "updatedAt": "2026-12-14T00:50:48.340Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
