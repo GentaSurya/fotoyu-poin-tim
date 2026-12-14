@@ -84,12 +84,12 @@
         1,
         1,
         19,
-        5,
+        6,
         0,
         0,
         0
       ],
-      "totalPoints": 26
+      "totalPoints": 27
     },
     {
       "name": "FENDI",
@@ -136,12 +136,12 @@
         1,
         7,
         41,
-        8,
+        10,
         0,
         0,
         0
       ],
-      "totalPoints": 57
+      "totalPoints": 59
     },
     {
       "name": "YUBI",
@@ -5143,7 +5143,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-14T10:49:28.995Z",
+  "updatedAt": "2026-12-14T10:49:36.830Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
