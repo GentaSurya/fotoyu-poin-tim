@@ -45,12 +45,12 @@
         4,
         2,
         34,
-        5,
+        6,
         0,
         0,
         0
       ],
-      "totalPoints": 45
+      "totalPoints": 46
     },
     {
       "name": "ASEP",
@@ -71,12 +71,12 @@
         0,
         2,
         25,
-        8,
+        9,
         0,
         0,
         0
       ],
-      "totalPoints": 35
+      "totalPoints": 36
     },
     {
       "name": "FAISAL",
@@ -110,12 +110,12 @@
         1,
         4,
         35,
-        5,
+        6,
         0,
         0,
         0
       ],
-      "totalPoints": 45
+      "totalPoints": 46
     },
     {
       "name": "JUNI",
@@ -123,12 +123,12 @@
         7,
         2,
         19,
-        4,
+        5,
         0,
         0,
         0
       ],
-      "totalPoints": 32
+      "totalPoints": 33
     },
     {
       "name": "YONA",
@@ -524,6 +524,27 @@
       "participantCount": 5,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ATlLhIQsxa-5chd128IE1jc8MN2pTMfqvlc8QPqSj9M/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTYwMjIwYzc2NjgwMDAxOTRhYzIzLmpwZWc.webp",
       "contentId": "XbPKvmL0Nx4Gp1v0ByqNw679WVrMaRBD"
+    },
+    {
+      "id": "pkg:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612138184zbF4eL:pkg",
+      "transactionDateIso": "2026-12-13T16:29:14.503Z",
+      "transactionDateLocal": "2026-12-14",
+      "saleType": "package",
+      "memberNames": [
+        "ALDAN",
+        "DARMA",
+        "FERMAN",
+        "JUNI"
+      ],
+      "code3": "ALD, FMN, JNI, O2H",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "100 foto klaim",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "poolPoints": 5,
+      "participantCount": 4,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/dSFZ4_zKykY7z8hnXYHw5_tUEcUs0iCFz9jhIzkSWiY/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTYwOGQ3OThiY2EwMDAxZDJhODVmLmpwZWc.webp",
+      "contentId": "a1vg0n4YxAKkP1xD0LzPERdBZeMNPQLJ"
     },
     {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612134058SmW0Bd:xa0V4y19jnKwKrdJvRNdG5dXDbZWo7lY",
@@ -4249,7 +4270,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-14T00:20:48.962Z",
+  "updatedAt": "2026-12-14T00:30:49.315Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
