@@ -45,12 +45,12 @@
         4,
         2,
         33,
-        15,
+        16,
         0,
         0,
         0
       ],
-      "totalPoints": 54
+      "totalPoints": 55
     },
     {
       "name": "ASEP",
@@ -58,12 +58,12 @@
         2,
         8,
         23,
-        6,
+        7,
         0,
         0,
         0
       ],
-      "totalPoints": 39
+      "totalPoints": 40
     },
     {
       "name": "DARMA",
@@ -159,6 +159,22 @@
   ],
   "history": [
     {
+      "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:9e950c09-a7b0-4444-ad41-7ea117c53709:2612143173f20iKF:ngZPDrmL1yVGONKY1lqYEaqXAYQboOJp",
+      "transactionDateIso": "2026-12-14T06:04:58.643Z",
+      "transactionDateLocal": "2026-12-14",
+      "saleType": "photo",
+      "memberNames": [
+        "ASEP"
+      ],
+      "code3": "SAA",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "SAA_9202.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/DsEX_u_Yqn6w4f-s5EcqG9hEIvz9_d8fDKJLrq2Qado/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxYmQ3ZDkyNzgzMWYwMDAxODgyYzg5LmpwZWc.webp",
+      "contentId": "ngZPDrmL1yVGONKY1lqYEaqXAYQboOJp"
+    },
+    {
       "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612149252DsJCDd:XbPKvmL0Nx4Gp1vqK5oPw679WVrMaRBD",
       "transactionDateIso": "2026-12-14T05:51:06.357Z",
       "transactionDateLocal": "2026-12-14",
@@ -169,7 +185,7 @@
       "code3": "YBI",
       "fototreeName": "Paket Senin Juli",
       "filename": "YBI_9226.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/VCDXSr2uOH_Lj6nLsv1kDHkhVplrq_QGiinTyy0uOAI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZjMyZThjMGIwMWUwMDAxZmY5NjQ1LmpwZWc.webp",
       "contentId": "XbPKvmL0Nx4Gp1vqK5oPw679WVrMaRBD"
@@ -180,17 +196,18 @@
       "transactionDateLocal": "2026-12-14",
       "saleType": "package",
       "memberNames": [
+        "ALDAN",
         "DARMA",
         "FERMAN",
         "JUNI"
       ],
-      "code3": "FMN, INF, JNI, O2H",
+      "code3": "ALD, FMN, INF, JNI, O2H",
       "fototreeName": "Bali Coast Trail 2026",
-      "filename": "11 foto klaim",
+      "filename": "13 foto klaim",
       "status": "WAITING_HIRES",
       "points": 1,
       "poolPoints": 5,
-      "participantCount": 4,
+      "participantCount": 5,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/yeMdh2n3HkgBnk_ol24npgXo5IyNXxrSGcGty7HuesI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTYwNDljMDA5N2MwMDAxOTI5OTc5LmpwZWc.webp",
       "contentId": "a1vg0n4YxAKkP1xD0m2YERdBZeMNPQLJ"
     },
@@ -698,7 +715,7 @@
       "code3": "SAA",
       "fototreeName": "Desa Adat Sanur",
       "filename": "SAA_5815.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/2zpA92xjmoDtlHbvSCrAyAFD9lmJSd_HrHDhh9C6gME/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMTUxNGIwODBhODAwMDAxNzYxMzE5LmpwZWc.webp",
       "contentId": "WXxR0bzyMe3GmW9bAYmpk7YPNVl58mQO"
@@ -2717,7 +2734,7 @@
       "code3": "ALD, FMN, GEN, INF, O2H",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "33 foto klaim",
-      "status": "WAITING_HIRES",
+      "status": "COMPLETED",
       "points": 1,
       "poolPoints": 5,
       "participantCount": 5,
@@ -4716,7 +4733,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-14T05:55:43.130Z",
+  "updatedAt": "2026-12-14T06:13:38.636Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
