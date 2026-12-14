@@ -45,12 +45,12 @@
         4,
         2,
         34,
-        3,
+        4,
         0,
         0,
         0
       ],
-      "totalPoints": 43
+      "totalPoints": 44
     },
     {
       "name": "ASEP",
@@ -71,12 +71,12 @@
         0,
         2,
         25,
-        7,
+        8,
         0,
         0,
         0
       ],
-      "totalPoints": 34
+      "totalPoints": 35
     },
     {
       "name": "FAISAL",
@@ -110,12 +110,12 @@
         1,
         4,
         35,
-        4,
+        5,
         0,
         0,
         0
       ],
-      "totalPoints": 44
+      "totalPoints": 45
     },
     {
       "name": "JUNI",
@@ -123,12 +123,12 @@
         7,
         2,
         19,
-        3,
+        4,
         0,
         0,
         0
       ],
-      "totalPoints": 31
+      "totalPoints": 32
     },
     {
       "name": "YONA",
@@ -136,12 +136,12 @@
         1,
         7,
         41,
-        1,
+        3,
         0,
         0,
         0
       ],
-      "totalPoints": 50
+      "totalPoints": 52
     },
     {
       "name": "YUBI",
@@ -158,6 +158,59 @@
     }
   ],
   "history": [
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:26121484076LLpnG:gM1YO8Lo3nVGb32bPK7dwx50lbAdXQRv",
+      "transactionDateIso": "2026-12-14T00:06:37.379Z",
+      "transactionDateLocal": "2026-12-14",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "NTB RUN 2026",
+      "filename": "WIN_6782.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/9SynmE_majAEl5FqfFJ_q5F_XcpMaa42Yc9FVQbBqwI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGVjNTFhZTNmN2QwMDAxZGI2Yjk0LmpwZWc.webp",
+      "contentId": "gM1YO8Lo3nVGb32bPK7dwx50lbAdXQRv"
+    },
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:261214880982AHMm:e3Rpm1927rawq4vzb3xgGzdWKDAByN8j",
+      "transactionDateIso": "2026-12-14T00:01:33.930Z",
+      "transactionDateLocal": "2026-12-14",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "NTB RUN 2026",
+      "filename": "WIN_3581.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/qdX7Au3uKUVW3me4qDr7wxdZU4lXbOZLg2ykhwZORAQ/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGVhZmMxMTc3NmYwMDAxMGJhMGY0LmpwZWc.webp",
+      "contentId": "e3Rpm1927rawq4vzb3xgGzdWKDAByN8j"
+    },
+    {
+      "id": "pkg:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612136201Rx1uNQ:pkg",
+      "transactionDateIso": "2026-12-13T23:58:06.202Z",
+      "transactionDateLocal": "2026-12-14",
+      "saleType": "package",
+      "memberNames": [
+        "ALDAN",
+        "DARMA",
+        "FERMAN",
+        "JUNI"
+      ],
+      "code3": "ALD, FMN, JNI, O2H",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "82 foto klaim",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "poolPoints": 5,
+      "participantCount": 4,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/OMU-lxm7Wh81gyF0n0JUB6eOkWGi8v1OxIgx9KgVJP8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTVkODVjMDA5N2MwMDAxOTI4YWQyLmpwZWc.webp",
+      "contentId": "5xLOdKvo49aEBYQNyX6Zk0n6BJVQjqWY"
+    },
     {
       "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:9e950c09-a7b0-4444-ad41-7ea117c53709:2612137101cxqamj:WXxR0bzyMe3GmW9bAYmpk7YPNVl58mQO",
       "transactionDateIso": "2026-12-13T23:52:00.983Z",
@@ -3774,7 +3827,7 @@
       "code3": "WIN",
       "fototreeName": "UDAYANA JOGGING TRACK",
       "filename": "WIN_8815.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/tSHOpSfj8XIQDrAnfzML5pCUgOzutidl6O4rftzceWA/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxY2NmYzc5YTBjMzgwMDAxNTg2ZDdmLmpwZWc.webp",
       "contentId": "a1vg0n4YxAKkP1xKOMLvERdBZeMNPQLJ"
@@ -3790,7 +3843,7 @@
       "code3": "WIN",
       "fototreeName": "UDAYANA JOGGING TRACK",
       "filename": "WIN_9715.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/3m_vjDZwxkOi9QaW4nmdxMxVoNVzWmW5dTEcklGNzME/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxY2NmYzBhM2VhYmUwMDAxOWZiNzdjLmpwZWc.webp",
       "contentId": "ngZPDrmL1yVGONKVMLbxEaqXAYQboOJp"
@@ -4164,7 +4217,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-14T00:00:47.992Z",
+  "updatedAt": "2026-12-14T00:10:49.057Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
