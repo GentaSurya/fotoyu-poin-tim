@@ -46,11 +46,11 @@
         2,
         34,
         24,
-        2,
+        3,
         0,
         0
       ],
-      "totalPoints": 66
+      "totalPoints": 67
     },
     {
       "name": "ASEP",
@@ -111,11 +111,11 @@
         4,
         37,
         25,
-        0,
+        1,
         0,
         0
       ],
-      "totalPoints": 73
+      "totalPoints": 74
     },
     {
       "name": "JUNI",
@@ -158,6 +158,38 @@
     }
   ],
   "history": [
+    {
+      "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:9e950c09-a7b0-4444-ad41-7ea117c53709:26121431126MJxF9:a1vg0n4YxAKkP1xZ9gAPERdBZeMNPQLJ",
+      "transactionDateIso": "2026-12-14T23:55:05.437Z",
+      "transactionDateLocal": "2026-12-15",
+      "saleType": "photo",
+      "memberNames": [
+        "FERMAN"
+      ],
+      "code3": "FMN",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "FMN_5662.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/8TdHplpxCWM9CA94ho7l-xnEsKd-nKSMXeslpOk5Hrc/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyMDdkMmNhNjU1ZmEwMDAxYTIxNjc5LmpwZWc.webp",
+      "contentId": "a1vg0n4YxAKkP1xZ9gAPERdBZeMNPQLJ"
+    },
+    {
+      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612144597XCqHbp:e3Rpm1927rawq4vYZ2qnGzdWKDAByN8j",
+      "transactionDateIso": "2026-12-14T23:53:02.681Z",
+      "transactionDateLocal": "2026-12-15",
+      "saleType": "photo",
+      "memberNames": [
+        "ALDAN"
+      ],
+      "code3": "ALD",
+      "fototreeName": "Paket Selasa Juli",
+      "filename": "ALD_7750.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/tMIN0NTXK-4Sac44VQ5T2ASPZHHtQpNUzboo4e_hrIA/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyMDdmY2RkMjM4YzgwMDAxMzUxMGRiLmpwZWc.webp",
+      "contentId": "e3Rpm1927rawq4vYZ2qnGzdWKDAByN8j"
+    },
     {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612142610nkqOSC:3bJnYWrvK6OEJ4m04P0QwlmaVBxXZqjz",
       "transactionDateIso": "2026-12-14T23:34:08.111Z",
@@ -1556,7 +1588,7 @@
       "code3": "SAA",
       "fototreeName": "Desa Adat Sanur",
       "filename": "SAA_5815.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/2zpA92xjmoDtlHbvSCrAyAFD9lmJSd_HrHDhh9C6gME/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxMTUxNGIwODBhODAwMDAxNzYxMzE5LmpwZWc.webp",
       "contentId": "WXxR0bzyMe3GmW9bAYmpk7YPNVl58mQO"
@@ -1636,7 +1668,7 @@
       "code3": "VSA",
       "fototreeName": "-",
       "filename": "VSA_5764.mp4",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 2,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/HtsblKR09JP_L9axybhmh8y3J9Lp_yfbtQIB-3D3uA4/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvdmlkZW9zL29yaWdpbmFsL3RodW1ibmFpbC82YjEzZmU0YTk5N2U1YjAwMDE0MGZmOTAuanBn.webp",
       "contentId": "WXxR0bzyMe3GmWn9LP48k7YPNVl58mQO"
@@ -4742,7 +4774,7 @@
       "code3": "FMN",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "FMN_4341.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/rtZ62t8Vj1ac6fh9DzRTLyzUsV5roh8xaFAq8hfNSdI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZDdlNjQzZjZmOWYwMDAxNTRiMGY0LmpwZWc.webp",
       "contentId": "R3pDjnZbyaPwrovpp4bRkW0NJ6Lr9lBo"
@@ -5594,7 +5626,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-14T23:45:20.637Z",
+  "updatedAt": "2026-12-14T23:55:20.490Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
