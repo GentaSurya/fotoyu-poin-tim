@@ -45,12 +45,12 @@
         4,
         2,
         33,
-        14,
+        15,
         0,
         0,
         0
       ],
-      "totalPoints": 53
+      "totalPoints": 54
     },
     {
       "name": "ASEP",
@@ -71,12 +71,12 @@
         0,
         2,
         26,
-        14,
+        15,
         0,
         0,
         0
       ],
-      "totalPoints": 42
+      "totalPoints": 43
     },
     {
       "name": "FAISAL",
@@ -123,12 +123,12 @@
         7,
         2,
         18,
-        6,
+        7,
         0,
         0,
         0
       ],
-      "totalPoints": 33
+      "totalPoints": 34
     },
     {
       "name": "YONA",
@@ -253,6 +253,26 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/kf8g2LAmqveTE0U-z_oo5mSc89aNwj8Eh6r3CiFK9J8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGU5NTNjZDQ3ZjgwMDAxMDI1Y2E3LmpwZWc.webp",
       "contentId": "4oAOZa086BWwo9vgvXWnERydM7eD9grj"
+    },
+    {
+      "id": "pkg:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612141127OJ1cTb:pkg",
+      "transactionDateIso": "2026-12-14T03:02:15.880Z",
+      "transactionDateLocal": "2026-12-14",
+      "saleType": "package",
+      "memberNames": [
+        "ALDAN",
+        "DARMA",
+        "JUNI"
+      ],
+      "code3": "ALD, GEN, INF, JNI, O2H",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "206 foto klaim",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "poolPoints": 5,
+      "participantCount": 5,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/kJlFfvj5fd-3DGWocSAd8fPWSuT3UIk51XxNxhygfXw/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZjczNzNlYTlmMWUwMDAxZTZjYWJiLmpwZWc.webp",
+      "contentId": "R3pDjnZbyaPwrovyLjjNkW0NJ6Lr9lBo"
     },
     {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612146223L9faTN:qPW7AgNKav4wWb2emAl0GX2mndozRe93",
@@ -4660,7 +4680,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-14T04:35:43.304Z",
+  "updatedAt": "2026-12-14T04:45:45.002Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
