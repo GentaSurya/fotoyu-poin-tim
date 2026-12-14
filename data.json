@@ -137,11 +137,11 @@
         7,
         41,
         14,
-        1,
+        2,
         0,
         0
       ],
-      "totalPoints": 64
+      "totalPoints": 65
     },
     {
       "name": "YUBI",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612142610nkqOSC:3bJnYWrvK6OEJ4m04P0QwlmaVBxXZqjz",
+      "transactionDateIso": "2026-12-14T23:34:08.111Z",
+      "transactionDateLocal": "2026-12-15",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "NTB RUN 2026",
+      "filename": "WIN_6656.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ZOnFBe051oZSHamPQHm9mbdBooCgEEdJSaWkEuEb_oM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGVjNDdjZDQ3ZjgwMDAxMDM5OGQ3LmpwZWc.webp",
+      "contentId": "3bJnYWrvK6OEJ4m04P0QwlmaVBxXZqjz"
+    },
     {
       "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:0b54994b-d4cd-4013-8d5a-d27edad90e39:26121482666aqLvT:nbAW2zjK6gVGyAvB1rOZG0RL8O1o94p7",
       "transactionDateIso": "2026-12-14T22:45:20.581Z",
@@ -987,7 +1003,7 @@
       ],
       "code3": "ALD, FMN, INF, JNI, O2H",
       "fototreeName": "Bali Coast Trail 2026",
-      "filename": "16 foto klaim",
+      "filename": "18 foto klaim",
       "status": "WAITING_HIRES",
       "points": 1,
       "poolPoints": 5,
@@ -4762,7 +4778,7 @@
       "code3": "ALD",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "ALD_6705.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/9CBb5cs921fVzie7y4WRAgD_Gs3S6axhDOGFvXrnzO8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGJiYjAzZjZmOWYwMDAxNTUzODFlLmpwZWc.webp",
       "contentId": "N4Oz2gq8LdxEVZJRnjm1EPYBvXj1K3oV"
@@ -4781,7 +4797,7 @@
       "code3": "ALD, FMN, GEN, JNI, O2H",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "49 foto klaim",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "poolPoints": 5,
       "participantCount": 5,
@@ -5578,7 +5594,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-14T23:29:11.144Z",
+  "updatedAt": "2026-12-14T23:35:20.602Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
