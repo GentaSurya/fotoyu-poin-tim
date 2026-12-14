@@ -1652,7 +1652,7 @@
       "code3": "V2H",
       "fototreeName": "-",
       "filename": "V2H_6284.mp4",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 2,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/7ZrlICLzPqjo9rbaspLqxWhke9HYTf3r2Jb_wjnc4HA/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvdmlkZW9zL29yaWdpbmFsL3RodW1ibmFpbC82YjFlMWNmNzE2YTFkNTAwMDFmYzZkNGYuanBn.webp",
       "contentId": "QB420VWgMpdEL18bK991GAvyoY5K18qO"
@@ -5594,7 +5594,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-14T23:35:20.602Z",
+  "updatedAt": "2026-12-14T23:45:20.637Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
