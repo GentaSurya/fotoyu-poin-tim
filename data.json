@@ -107,7 +107,7 @@
     {
       "name": "FERMAN",
       "dailyPoints": [
-        1,
+        7,
         4,
         37,
         25,
@@ -115,7 +115,7 @@
         0,
         0
       ],
-      "totalPoints": 67
+      "totalPoints": 73
     },
     {
       "name": "JUNI",
@@ -5578,7 +5578,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-14T23:25:20.713Z",
+  "updatedAt": "2026-12-14T23:29:11.144Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
