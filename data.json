@@ -45,12 +45,12 @@
         4,
         2,
         34,
-        22,
+        23,
         0,
         0,
         0
       ],
-      "totalPoints": 62
+      "totalPoints": 63
     },
     {
       "name": "ASEP",
@@ -71,12 +71,12 @@
         0,
         2,
         26,
-        26,
+        27,
         0,
         0,
         0
       ],
-      "totalPoints": 54
+      "totalPoints": 55
     },
     {
       "name": "FAISAL",
@@ -110,12 +110,12 @@
         1,
         4,
         37,
-        21,
+        22,
         0,
         0,
         0
       ],
-      "totalPoints": 63
+      "totalPoints": 64
     },
     {
       "name": "JUNI",
@@ -158,6 +158,26 @@
     }
   ],
   "history": [
+    {
+      "id": "pkg:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612146129Np1vuu:pkg",
+      "transactionDateIso": "2026-12-14T13:06:25.445Z",
+      "transactionDateLocal": "2026-12-14",
+      "saleType": "package",
+      "memberNames": [
+        "ALDAN",
+        "DARMA",
+        "FERMAN"
+      ],
+      "code3": "ALD, FMN, O2H",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "6 foto klaim",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "poolPoints": 5,
+      "participantCount": 3,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/drmdf9QA94avDXCHzA-u9Sgn89yAQQzyI7TZENfplZQ/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTE4MzEyMTlkYjcwMDAxYjMxMGIxLmpwZWc.webp",
+      "contentId": "4oAOZa086BWwo9vbKRoZERydM7eD9grj"
+    },
     {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612143454VAuOt1:onVBMrDJ9XQw50e8r946Gpj6d7ZgWP20",
       "transactionDateIso": "2026-12-14T13:01:23.632Z",
@@ -1944,7 +1964,7 @@
       "code3": "FMN, JNI",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "8 foto klaim",
-      "status": "WAITING_HIRES",
+      "status": "COMPLETED",
       "points": 2,
       "poolPoints": 5,
       "participantCount": 2,
@@ -5334,7 +5354,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-14T13:10:27.760Z",
+  "updatedAt": "2026-12-14T13:16:12.533Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
