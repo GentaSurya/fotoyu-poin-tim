@@ -185,7 +185,7 @@
       "code3": "O2H",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "O2H_7103.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/3mRqfU7j92ESc_uxr7t2t61MmrRenWzoEuaducKVJpA/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTU2MzQyNzgzMWYwMDAxYmQ0ODg0LmpwZWc.webp",
       "contentId": "B9MLZxR38j7E37qao1l1EmJzn2vy1l6a"
@@ -2140,7 +2140,7 @@
       "code3": "ALD, FMN, GEN, INF, JNI",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "15 foto klaim",
-      "status": "WAITING_HIRES",
+      "status": "COMPLETED",
       "points": 1,
       "poolPoints": 5,
       "participantCount": 5,
@@ -5286,7 +5286,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-14T12:20:28.369Z",
+  "updatedAt": "2026-12-14T12:30:28.138Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
