@@ -45,12 +45,12 @@
         4,
         2,
         34,
-        23,
-        0,
+        24,
+        2,
         0,
         0
       ],
-      "totalPoints": 63
+      "totalPoints": 66
     },
     {
       "name": "ASEP",
@@ -58,12 +58,12 @@
         2,
         8,
         23,
-        9,
+        10,
         0,
         0,
         0
       ],
-      "totalPoints": 42
+      "totalPoints": 43
     },
     {
       "name": "DARMA",
@@ -71,12 +71,12 @@
         0,
         2,
         26,
-        27,
+        29,
         0,
         0,
         0
       ],
-      "totalPoints": 55
+      "totalPoints": 57
     },
     {
       "name": "FAISAL",
@@ -110,12 +110,12 @@
         1,
         4,
         37,
-        22,
+        25,
         0,
         0,
         0
       ],
-      "totalPoints": 64
+      "totalPoints": 67
     },
     {
       "name": "JUNI",
@@ -123,12 +123,12 @@
         7,
         2,
         19,
-        20,
+        22,
         0,
         0,
         0
       ],
-      "totalPoints": 48
+      "totalPoints": 50
     },
     {
       "name": "YONA",
@@ -136,12 +136,12 @@
         1,
         7,
         41,
-        13,
-        0,
+        14,
+        1,
         0,
         0
       ],
-      "totalPoints": 62
+      "totalPoints": 64
     },
     {
       "name": "YUBI",
@@ -159,6 +159,198 @@
   ],
   "history": [
     {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612144938rqrW6l:ngZPDrmL1yVGONKDaWrpEaqXAYQboOJp",
+      "transactionDateIso": "2026-12-14T16:41:28.116Z",
+      "transactionDateLocal": "2026-12-15",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "NTB Run 2026",
+      "filename": "WIN_3763.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Y_JdeT2s7E9xxawsKBoxABHdyX9E277UIlplKFWT0qY/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGVlZGIzYjgzYTEwMDAxYWQwMzJhLmpwZWc.webp",
+      "contentId": "ngZPDrmL1yVGONKDaWrpEaqXAYQboOJp"
+    },
+    {
+      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612148515kkjayT:WXxR0bzyMe3GmWrbMBP6k7YPNVl58mQO",
+      "transactionDateIso": "2026-12-14T16:23:27.401Z",
+      "transactionDateLocal": "2026-12-15",
+      "saleType": "photo",
+      "memberNames": [
+        "ALDAN"
+      ],
+      "code3": "ALD",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "ALD_7800.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/qjH4fw1LXGofQ3s4ajBLgFifV5lS7xSS8lJuPUU8Bcg/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTU3NWQ2NTkxNjcwMDAxNTJlOWZiLmpwZWc.webp",
+      "contentId": "WXxR0bzyMe3GmWrbMBP6k7YPNVl58mQO"
+    },
+    {
+      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612148515kkjayT:oVK7jM90WPxG6j4eonV4GXrmJdYvg23y",
+      "transactionDateIso": "2026-12-14T16:23:27.401Z",
+      "transactionDateLocal": "2026-12-15",
+      "saleType": "photo",
+      "memberNames": [
+        "ALDAN"
+      ],
+      "code3": "ALD",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "ALD_7826.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/skSpVNhPPKYfoo_hHUMq3jI5mLsRSIXyPMJ1OakBv_k/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTU2NWM0NmNhMDUwMDAxMGU5ZjNhLmpwZWc.webp",
+      "contentId": "oVK7jM90WPxG6j4eonV4GXrmJdYvg23y"
+    },
+    {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612149967k8QfGH:RyWeJMQlqOdkDjmVvBpmG4m2n5xB806N",
+      "transactionDateIso": "2026-12-14T15:30:46.489Z",
+      "transactionDateLocal": "2026-12-14",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "O2H",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "O2H_1506.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/6V2n7d1MiNKNVbxr7rXpTKUEjJpf15noZKWMb-o4E84/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZDU0N2Y5YTBjMzgwMDAxNWU0MThmLmpwZWc.webp",
+      "contentId": "RyWeJMQlqOdkDjmVvBpmG4m2n5xB806N"
+    },
+    {
+      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612143950fYvF3J:RyWeJMQlqOdkDjmP6gjnG4m2n5xB806N",
+      "transactionDateIso": "2026-12-14T15:24:54.107Z",
+      "transactionDateLocal": "2026-12-14",
+      "saleType": "photo",
+      "memberNames": [
+        "ALDAN"
+      ],
+      "code3": "ALD",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "ALD_3127.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ma6qoC73NbhD57-ftoF5Ilyc-Tt92PrydQvX7jPLJHg/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTU2ZDEwYzc2NjgwMDAxOTQ3Y2I1LmpwZWc.webp",
+      "contentId": "RyWeJMQlqOdkDjmP6gjnG4m2n5xB806N"
+    },
+    {
+      "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612143950fYvF3J:XbPKvmL0Nx4Gp1vjzPmRw679WVrMaRBD",
+      "transactionDateIso": "2026-12-14T15:24:54.107Z",
+      "transactionDateLocal": "2026-12-14",
+      "saleType": "video",
+      "memberNames": [
+        "FERMAN"
+      ],
+      "code3": "VFN",
+      "fototreeName": "-",
+      "filename": "VFN_1164.mp4",
+      "status": "WAITING_HIRES",
+      "points": 2,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/4tBrFV1TifSFnY61V6JGiROwQ81NDr54ZW90QmIL7U8/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvdmlkZW9zL29yaWdpbmFsL3RodW1ibmFpbC82YjFlMTgwMTIyYzFlYzAwMDEzYWI5YmMuanBn.webp",
+      "contentId": "XbPKvmL0Nx4Gp1vjzPmRw679WVrMaRBD"
+    },
+    {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612140070rIrPBl:Zred57vjp8BGXgrarYZzEDNA29LM0xal",
+      "transactionDateIso": "2026-12-14T14:51:13.404Z",
+      "transactionDateLocal": "2026-12-14",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "O2H",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "O2H_3625.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/T7ZglI5QWe8_KD4HKn8xq_MXXl2kt4G5--smdI6Q0lc/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTUwN2NhMmZjODMwMDAxZjQzOTk3LmpwZWc.webp",
+      "contentId": "Zred57vjp8BGXgrarYZzEDNA29LM0xal"
+    },
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612142497PAqwLL:WXxR0bzyMe3GmWrBoWAbk7YPNVl58mQO",
+      "transactionDateIso": "2026-12-14T14:05:42.184Z",
+      "transactionDateLocal": "2026-12-14",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "NTB RUN 2026",
+      "filename": "WIN_7767.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/qvkOaVFXrnxSOoi07AB0NGs7Fp43aOmJlx5SKJB1DCo/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGVjYjJiNDc3YzEwMDAxODgwNWU2LmpwZWc.webp",
+      "contentId": "WXxR0bzyMe3GmWrBoWAbk7YPNVl58mQO"
+    },
+    {
+      "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612149213rTw3ZM:B9MLZxR38j7E37qap9XyEmJzn2vy1l6a",
+      "transactionDateIso": "2026-12-14T13:59:31.060Z",
+      "transactionDateLocal": "2026-12-14",
+      "saleType": "photo",
+      "memberNames": [
+        "FERMAN"
+      ],
+      "code3": "FMN",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "FMN_9736.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/_WDTDxKGIoH393DmxXz-H6kiycoyv6Vc_Y7kkVuAAdE/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTQ2NTI0NmNhMDUwMDAxMGU0NTUwLmpwZWc.webp",
+      "contentId": "B9MLZxR38j7E37qap9XyEmJzn2vy1l6a"
+    },
+    {
+      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612143836jljzXJ:rPbMo71avnYwMQZvXDRNweOALWNqRQd3",
+      "transactionDateIso": "2026-12-14T13:30:39.736Z",
+      "transactionDateLocal": "2026-12-14",
+      "saleType": "photo",
+      "memberNames": [
+        "JUNI"
+      ],
+      "code3": "JNI",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "JNI_5403.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Wb0neOdKc5_GYz9FvX7ejIMeSVIfGZQLZn9MOSuywqM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZDIyYmU2NTkxNjcwMDAxMzg3N2VkLmpwZWc.webp",
+      "contentId": "rPbMo71avnYwMQZvXDRNweOALWNqRQd3"
+    },
+    {
+      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612141273ERlXUb:xa0V4y19jnKwKrd05YeYG5dXDbZWo7lY",
+      "transactionDateIso": "2026-12-14T13:26:02.509Z",
+      "transactionDateLocal": "2026-12-14",
+      "saleType": "photo",
+      "memberNames": [
+        "JUNI"
+      ],
+      "code3": "JNI",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "JNI_6937.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/41Fj0qIlfW-hF4USn-qqCWVu74FouuwSu7fOteEF0QQ/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTVmODgzZjZmOWYwMDAxNmEyMzgxLmpwZWc.webp",
+      "contentId": "xa0V4y19jnKwKrd05YeYG5dXDbZWo7lY"
+    },
+    {
+      "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612142045Hg1YMu:QB420VWgMpdEL18ZqRadGAvyoY5K18qO",
+      "transactionDateIso": "2026-12-14T13:23:39.189Z",
+      "transactionDateLocal": "2026-12-14",
+      "saleType": "photo",
+      "memberNames": [
+        "ASEP"
+      ],
+      "code3": "SAA",
+      "fototreeName": "Paket Senin Juli",
+      "filename": "SAA_2121.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/MoM_WIMb5uHsjbjbpGta0WEZs4r-mLSkT1i01lDUSC0/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZjNlZTQzMjgyMDUwMDAxOWNmODY0LmpwZWc.webp",
+      "contentId": "QB420VWgMpdEL18ZqRadGAvyoY5K18qO"
+    },
+    {
       "id": "pkg:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612146129Np1vuu:pkg",
       "transactionDateIso": "2026-12-14T13:06:25.445Z",
       "transactionDateLocal": "2026-12-14",
@@ -170,7 +362,7 @@
       ],
       "code3": "ALD, FMN, O2H",
       "fototreeName": "Bali Coast Trail 2026",
-      "filename": "7 foto klaim",
+      "filename": "9 foto klaim",
       "status": "WAITING_HIRES",
       "points": 1,
       "poolPoints": 5,
@@ -434,7 +626,7 @@
       ],
       "code3": "FMN, JNI, O2H",
       "fototreeName": "Bali Coast Trail 2026",
-      "filename": "12 foto klaim",
+      "filename": "36 foto klaim",
       "status": "WAITING_HIRES",
       "points": 1,
       "poolPoints": 5,
@@ -613,7 +805,7 @@
       "code3": "YBI",
       "fototreeName": "Desa Adat Sanur",
       "filename": "YBI_5852.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/9yyp3F8Zx5y9jtyDvWU46TmVWVfEdKCZbQuv1n0pQU8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTY5NmNjZDQ3ZjgwMDAxMTFmZjg4LmpwZWc.webp",
       "contentId": "4zZoAOgp3YxwRDA2BQgWENyvDWKLVJ1R"
@@ -693,7 +885,7 @@
       "code3": "SAA",
       "fototreeName": "Desa Adat Sanur",
       "filename": "SAA_2940.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/gUnxTMf5-WPRFrHB7KTWVxZmp63hSHKIAI7Upqn5fkw/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTA0OThjNDQ3NjIwMDAxZDlkZjFlLmpwZWc.webp",
       "contentId": "Z0AjWQoxgbOExZvPjOX8wmzpV8qeY6lP"
@@ -1479,7 +1671,7 @@
       "code3": "ALD, FMN, JNI, O2H",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "166 foto klaim",
-      "status": "WAITING_HIRES",
+      "status": "COMPLETED",
       "points": 1,
       "poolPoints": 5,
       "participantCount": 4,
@@ -1545,7 +1737,7 @@
       "code3": "O2H",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "O2H_5373.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/08ETf80sPnyohnm9NU6qHkIyAPTnBNmXY93rck1BFwc/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZDYwNzc5MDc3NzkwMDAxMmQxM2NmLmpwZWc.webp",
       "contentId": "blZMQPLq4mnkdlrmoAe0kjrzK5Nx3BA1"
@@ -1580,7 +1772,7 @@
       "code3": "ALD, FMN, GEN, JNI, O2H",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "70 foto klaim",
-      "status": "WAITING_HIRES",
+      "status": "COMPLETED",
       "points": 1,
       "poolPoints": 5,
       "participantCount": 5,
@@ -1601,7 +1793,7 @@
       "code3": "ALD, FMN, JNI, O2H",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "222 foto klaim",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "poolPoints": 5,
       "participantCount": 4,
@@ -1619,7 +1811,7 @@
       "code3": "V2H",
       "fototreeName": "-",
       "filename": "V2H_6787.mp4",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 2,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/5eVjHLSiNQjWEh2n__LTJbzWeDaQIiUB9auqqb4_LEQ/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvdmlkZW9zL29yaWdpbmFsL3RodW1ibmFpbC82YjFlMWVkMzI1MzUzYTAwMDE5M2E4ODguanBn.webp",
       "contentId": "xa0V4y19jnKwKrdJvRNdG5dXDbZWo7lY"
@@ -1636,7 +1828,7 @@
       ],
       "code3": "ALD, FMN, JNI",
       "fototreeName": "Bali Coast Trail 2026",
-      "filename": "112 foto klaim",
+      "filename": "113 foto klaim",
       "status": "WAITING_HIRES",
       "points": 1,
       "poolPoints": 5,
@@ -1655,7 +1847,7 @@
       "code3": "ALD",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "ALD_0140.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/t09lZdaBMhy7TtuZd4V65jYg5yu_yTEBQQytlaghucA/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTU3ZDhjMGIwMWUwMDAxZmJlNjY1LmpwZWc.webp",
       "contentId": "blZMQPLq4mnkdlrVvaqvkjrzK5Nx3BA1"
@@ -1671,7 +1863,7 @@
       "code3": "YBI",
       "fototreeName": "Desa Adat Sanur",
       "filename": "YBI_3066.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/5d2xSaIYRBxH2CxN2Vg84R5iYRe5wNNZCbm8gPP1NIM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxYmQyZjBlYTlmMWUwMDAxYTk0NTZmLmpwZWc.webp",
       "contentId": "qAlL0yW384VEaLgmllKYkYZB5dKRz6e1"
@@ -1687,7 +1879,7 @@
       "code3": "YBI",
       "fototreeName": "Desa Adat Sanur",
       "filename": "YBI_3098.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/gH94p3vB_wQMTic-KhEO89huA27i65EScJ8FYTYpEp4/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxYmQyZmEyNzgzMWYwMDAxODZlODM0LmpwZWc.webp",
       "contentId": "jbxQ2Pa4pJWEjRr2W5qWEor3B89ROy1Y"
@@ -1703,7 +1895,7 @@
       "code3": "YBI",
       "fototreeName": "Desa Adat Sanur",
       "filename": "YBI_3953.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/oQo1PKdUPjYtdQ3cMC0LmXewUL10UyoJsRGs9U5ZhnI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxYmQ1ZDFjY2I2MmYwMDAxMjgyZDRkLmpwZWc.webp",
       "contentId": "J12QZxalLNvE7leLQg9VG8mjKqVbnB3P"
@@ -1751,7 +1943,7 @@
       "code3": "YBI",
       "fototreeName": "Desa Adat Sanur",
       "filename": "YBI_2360.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/AS0oERgal1rylXlN8VRE_7jJAnOMCLVaxPBW47cdm8w/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGQ5MTViNDc3YzEwMDAxODMxMDdjLmpwZWc.webp",
       "contentId": "XOlBnJYA0dKEnRrep9JaEmaZ34pz1PxM"
@@ -1767,7 +1959,7 @@
       "code3": "JNI",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "JNI_0330.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/B2CjzpDTWtSnm8qJSp7C1SxkpACZP-jb4vVuXGJUxUs/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZDFiNjgzZjZmOWYwMDAxNGVmYjEyLmpwZWc.webp",
       "contentId": "gM1YO8Lo3nVGb32zmezdwx50lbAdXQRv"
@@ -1799,7 +1991,7 @@
       "code3": "VBI",
       "fototreeName": "-",
       "filename": "VBI_1129.mp4",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 2,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/fSTV7LjvoTph-y5V2DOyFRdQkIT6y9TMe6FfzMhd14s/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvdmlkZW9zL29yaWdpbmFsL3RodW1ibmFpbC82YjFkZTE0MTE5ZTJmYjAwMDFjNWMwMTcuanBn.webp",
       "contentId": "xa0V4y19jnKwKrdaLvBQG5dXDbZWo7lY"
@@ -1817,7 +2009,7 @@
       "code3": "ALD, FMN, INF, JNI",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "76 foto klaim",
-      "status": "WAITING_HIRES",
+      "status": "COMPLETED",
       "points": 1,
       "poolPoints": 5,
       "participantCount": 4,
@@ -1851,7 +2043,7 @@
       "code3": "ALD",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "ALD_4644.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/xFZAl_9uArV5V0jql3oNwFcu9Bfa4I0ijIUnX4fmJJ0/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTlkYzUyNTM1M2EwMDAxOTg3ZGEyLmpwZWc.webp",
       "contentId": "WXxR0bzyMe3GmWry1RaNk7YPNVl58mQO"
@@ -1867,7 +2059,7 @@
       "code3": "FMN",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "FMN_8303.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/26NUNoM4sPsf1FIMR-KdHS_Ie6ajRfEkPDshQ8Bb_Jo/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTlkYzg5YTBjMzgwMDAxNzYzMjI3LmpwZWc.webp",
       "contentId": "7mnMVX8o2Aak4QeLaZMVE6p54ZY3zbQJ"
@@ -4607,7 +4799,7 @@
       "code3": "SAA",
       "fototreeName": "Paket Sabtu Juli",
       "filename": "SAA_6288.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/yMOnEOR8WBLDwqax1yaoQ5Kusfhsur1pAZVE-zBHVvk/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGQ0MzZmMDg1MGYwMDAxZGYyZWFhLmpwZWc.webp",
       "contentId": "7mnMVX8o2Aak4QeV5oXKE6p54ZY3zbQJ"
@@ -4623,7 +4815,7 @@
       "code3": "SAA",
       "fototreeName": "Paket Sabtu Juli",
       "filename": "SAA_9140.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/WJmQj889w69CoSaVIkm3smJH8tRcq6VeoKL3C5JpG8Y/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGQ0MzM5YTBjMzgwMDAxNjA1MmFlLmpwZWc.webp",
       "contentId": "onVBMrDJ9XQw50eKRM4MGpj6d7ZgWP20"
@@ -4639,7 +4831,7 @@
       "code3": "SAA",
       "fototreeName": "Paket Sabtu Juli",
       "filename": "SAA_9150.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/79yRWp979Xhp7fROb4o_0SFM6fKd2QqKO7Uvi8OYqX4/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGQ0MzAxMTc3NmYwMDAxMDYzZmE1LmpwZWc.webp",
       "contentId": "Z0AjWQoxgbOExZv4ez2ZwmzpV8qeY6lP"
@@ -4655,7 +4847,7 @@
       "code3": "O2H",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "O2H_6798.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/XRZ44XnopE_DiEuhrbKTCRhBycvYKa-jWothyHJVyeE/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZDQ3Y2M4NTVhMzMwMDAxZWM4ZjZiLmpwZWc.webp",
       "contentId": "rBWA0axgVzPkYqY1eP9ykqZ9NMOb8Dov"
@@ -5354,7 +5546,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-14T13:20:27.735Z",
+  "updatedAt": "2026-12-14T21:56:52.848Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
