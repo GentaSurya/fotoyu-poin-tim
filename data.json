@@ -111,11 +111,11 @@
         4,
         37,
         25,
-        5,
+        6,
         0,
         0
       ],
-      "totalPoints": 78
+      "totalPoints": 79
     },
     {
       "name": "JUNI",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612150450oIilAh:qPW7AgNKav4wWb2OrYAvGX2mndozRe93",
+      "transactionDateIso": "2026-12-15T05:04:05.084Z",
+      "transactionDateLocal": "2026-12-15",
+      "saleType": "photo",
+      "memberNames": [
+        "FERMAN"
+      ],
+      "code3": "FMN",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "FMN_4052.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/-jyv264ZvLGRm6brmwQlwSanLhbM3AfvA5jROSYcNrw/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTU3ZmEyMTlkYjcwMDAxYjY2MmQzLmpwZWc.webp",
+      "contentId": "qPW7AgNKav4wWb2OrYAvGX2mndozRe93"
+    },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:26121594694tVxs8:Zred57vjp8BGXgr8RbenEDNA29LM0xal",
       "transactionDateIso": "2026-12-15T04:46:54.034Z",
@@ -5853,7 +5869,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-15T04:53:51.169Z",
+  "updatedAt": "2026-12-15T05:04:21.584Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
