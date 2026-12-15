@@ -3920,7 +3920,7 @@
       "code3": "WIN",
       "fototreeName": "NTB Run 2026",
       "filename": "WIN_5985.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/myNTI16-IQXk5XhMLPLVuJLiYezykksRtbTKyRBFOz0/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGU4NDFjZmFjMmQwMDAxNmM4NzZiLmpwZWc.webp",
       "contentId": "Rq71Qovb0eAkN6VQedyPkjp2WdDBym9O"
@@ -3936,7 +3936,7 @@
       "code3": "FSL",
       "fototreeName": "NTB RUN 2026",
       "filename": "FSL_1601.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/vEWBy6Ri6NG_-Ubx3hFgACl6HkHdArdTYybO-uO9n5s/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGU2MDljNDQ3NjIwMDAxY2ZmYWZhLmpwZWc.webp",
       "contentId": "gM1YO8Lo3nVGb326V7nNwx50lbAdXQRv"
@@ -3952,7 +3952,7 @@
       "code3": "FSL",
       "fototreeName": "NTB RUN 2026",
       "filename": "FSL_1604.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/65fiAYwuOtC_tQ9dEc4-8kQWZdP6794kuLOwUes6Wuk/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGU2MDljNDQ3NjIwMDAxY2ZmYWZkLmpwZWc.webp",
       "contentId": "aBgl14JvxKOw0XzNOP4mwyPZeYjN7bp0"
@@ -5869,7 +5869,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-15T05:33:50.141Z",
+  "updatedAt": "2026-12-15T05:43:50.314Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
