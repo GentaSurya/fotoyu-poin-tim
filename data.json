@@ -72,11 +72,11 @@
         2,
         26,
         29,
-        2,
+        3,
         0,
         0
       ],
-      "totalPoints": 59
+      "totalPoints": 60
     },
     {
       "name": "FAISAL",
@@ -111,11 +111,11 @@
         4,
         37,
         25,
-        11,
+        12,
         0,
         0
       ],
-      "totalPoints": 84
+      "totalPoints": 85
     },
     {
       "name": "JUNI",
@@ -124,11 +124,11 @@
         2,
         19,
         22,
-        5,
+        6,
         0,
         0
       ],
-      "totalPoints": 55
+      "totalPoints": 56
     },
     {
       "name": "YONA",
@@ -158,6 +158,26 @@
     }
   ],
   "history": [
+    {
+      "id": "pkg:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612153309OwymgP:pkg",
+      "transactionDateIso": "2026-12-15T10:47:51.386Z",
+      "transactionDateLocal": "2026-12-15",
+      "saleType": "package",
+      "memberNames": [
+        "DARMA",
+        "FERMAN",
+        "JUNI"
+      ],
+      "code3": "FMN, JNI, O2H",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "9 foto klaim",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "poolPoints": 5,
+      "participantCount": 3,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/fZh_DihOi3q3r61tk5PBf3-0wK_iJPbxK3pZewZBVNg/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTU1ODNiNDc3YzEwMDAxOTY2M2YyLmpwZWc.webp",
+      "contentId": "gM1YO8Lo3nVGb328xep2wx50lbAdXQRv"
+    },
     {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612157894x1mtZp:7mnMVX8o2Aak4QZvrgRjE6p54ZY3zbQJ",
       "transactionDateIso": "2026-12-15T10:12:57.512Z",
@@ -6034,7 +6054,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-15T10:43:49.317Z",
+  "updatedAt": "2026-12-15T10:53:49.276Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
