@@ -1160,7 +1160,7 @@
       "code3": "JNI",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "JNI_0294.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/uNUONlcD3KzcEmiRMAPunU_hTF_atsqoss5cHWCRihE/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZjhmMDA2ZWI0ZjkwMDAxZDI0Mjk1LmpwZWc.webp",
       "contentId": "4zZoAOgp3YxwRDA2y5YVENyvDWKLVJ1R"
@@ -1176,7 +1176,7 @@
       "code3": "FMN",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "FMN_8548.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/2U9kmPBNDYIZn-oqIWCa-4Eq4nXnpPFl3ag5hrIaVkM/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZjhlZjBkMjM4YzgwMDAxMjg0OGVmLmpwZWc.webp",
       "contentId": "VbJK6MPQD4eG1x5MvYQnEdj9mlOR3yoL"
@@ -3767,7 +3767,7 @@
       "code3": "SAA",
       "fototreeName": "Desa Adat Sanur",
       "filename": "SAA_4343.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/g4K3oIBMv6zgnezc9yT0qP5ojd0VEXGS68N2xOrIBqQ/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTA1MzdjNDQ3NjIwMDAxZGEwZjc3LmpwZWc.webp",
       "contentId": "R3pDjnZbyaPwrovZ0ZPYkW0NJ6Lr9lBo"
@@ -3799,7 +3799,7 @@
       "code3": "WIN",
       "fototreeName": "NTB RUN 2026",
       "filename": "WIN_9137.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/HUXwdCfdRCfywb7niAWrbB29R3xrfR_I5HWluv7dlnI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGVkNTA5OGRlNWIwMDAxMTM5ZDY2LmpwZWc.webp",
       "contentId": "aBgl14JvxKOw0XzWZqMmwyPZeYjN7bp0"
@@ -5869,7 +5869,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-15T06:33:50.448Z",
+  "updatedAt": "2026-12-15T06:43:50.369Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
