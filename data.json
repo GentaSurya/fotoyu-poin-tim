@@ -111,11 +111,11 @@
         4,
         37,
         25,
-        16,
+        19,
         0,
         0
       ],
-      "totalPoints": 89
+      "totalPoints": 92
     },
     {
       "name": "JUNI",
@@ -6155,7 +6155,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-15T13:41:27.257Z",
+  "updatedAt": "2026-12-15T13:41:57.263Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
