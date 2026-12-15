@@ -111,11 +111,11 @@
         4,
         37,
         25,
-        6,
+        7,
         0,
         0
       ],
-      "totalPoints": 79
+      "totalPoints": 80
     },
     {
       "name": "JUNI",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612152238AXL643:4yMZBN7lojWke4rKra5nwzrR3mbgAQ5O",
+      "transactionDateIso": "2026-12-15T06:51:00.870Z",
+      "transactionDateLocal": "2026-12-15",
+      "saleType": "photo",
+      "memberNames": [
+        "FERMAN"
+      ],
+      "code3": "FMN",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "FMN_4037.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/jfmz_YLoe4ggg42vQjM3vpD1LMnpsc1f1jaMV4qZ0oQ/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTRmYTIyNTM1M2EwMDAxOTYxZDE0LmpwZWc.webp",
+      "contentId": "4yMZBN7lojWke4rKra5nwzrR3mbgAQ5O"
+    },
     {
       "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612150450oIilAh:qPW7AgNKav4wWb2OrYAvGX2mndozRe93",
       "transactionDateIso": "2026-12-15T05:04:05.084Z",
@@ -3735,7 +3751,7 @@
       "code3": "WIN",
       "fototreeName": "NTB Run 2026",
       "filename": "WIN_2305.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/K66wNBrg9DXWDzgKEVoBRZAPtlLv7gm-VkkrlLt5dUo/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGVlNTU5MjQyYjAwMDAxZGRlOTY0LmpwZWc.webp",
       "contentId": "6yZDMYRevzbE9Qel0rDqE1W4x2gAqXO9"
@@ -5869,7 +5885,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-15T06:43:50.369Z",
+  "updatedAt": "2026-12-15T06:53:50.537Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
