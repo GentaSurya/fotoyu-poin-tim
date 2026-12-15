@@ -1279,7 +1279,7 @@
       "code3": "ALD, FMN, INF, JNI, O2H",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "18 foto klaim",
-      "status": "WAITING_HIRES",
+      "status": "COMPLETED",
       "points": 1,
       "poolPoints": 5,
       "participantCount": 5,
@@ -5869,7 +5869,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-15T05:17:13.675Z",
+  "updatedAt": "2026-12-15T05:23:50.270Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
