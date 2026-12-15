@@ -972,7 +972,7 @@
       "code3": "ALD, FMN, O2H",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "9 foto klaim",
-      "status": "WAITING_HIRES",
+      "status": "COMPLETED",
       "points": 1,
       "poolPoints": 5,
       "participantCount": 3,
@@ -2748,7 +2748,7 @@
       "code3": "SAA",
       "fototreeName": "Desa Adat Sanur",
       "filename": "SAA_1753.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ojsWTJ8S_BQMqc7Bh84MvEtnerWN9FoFPGmBfNtW1G8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTdlZGZlYTlmMWUwMDAxZTE4MjM3LmpwZWc.webp",
       "contentId": "Rq71Qovb0eAkN6VlNYjAkjp2WdDBym9O"
@@ -2783,7 +2783,7 @@
       "code3": "WIN",
       "fototreeName": "NTB RUN 2026",
       "filename": "WIN_4807.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/3f3sp39ful-PB1EiL_d0DIoCHZIl3pnuXs0O_MgcKXU/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTljNThiNDc3YzEwMDAxOTg5M2I1LmpwZWc.webp",
       "contentId": "J12QZxalLNvE7leV4oPVG8mjKqVbnB3P"
@@ -6155,7 +6155,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-15T13:06:18.736Z",
+  "updatedAt": "2026-12-15T13:16:18.923Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
