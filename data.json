@@ -201,7 +201,7 @@
       "code3": "WIN",
       "fototreeName": "Paket Senin Juli",
       "filename": "WIN_5767.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/JFOAx_ykXQRv4CNFXxomkOPUfc12-MyFslXIQQd4p7I/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyMDdjNWNkMjM4YzgwMDAxMzNjZWZkLmpwZWc.webp",
       "contentId": "Z0AjWQoxgbOExZv8qB5bwmzpV8qeY6lP"
@@ -1402,7 +1402,7 @@
       "code3": "ALD",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "ALD_9505.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/E2m33LCwfF1WBuqCxbrit5esOgWT44CKVzr5UMtPcbY/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGI4MDg2NTkxNjcwMDAxM2RhZTIyLmpwZWc.webp",
       "contentId": "Z0AjWQoxgbOExZv1VKpKwmzpV8qeY6lP"
@@ -4510,7 +4510,7 @@
       "code3": "ALD",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "ALD_4268.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/qpU3xWI3bp8szyzWDFop8eR4bHVu-OE0Qk8l33WzxMQ/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZDdiMmZlYTlmMWUwMDAxY2FmOTMyLmpwZWc.webp",
       "contentId": "3bJnYWrvK6OEJ4mzLVgJwlmaVBxXZqjz"
@@ -4547,7 +4547,7 @@
       "code3": "WIN",
       "fototreeName": "NTB Run 2026",
       "filename": "WIN_0523.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/jdAGCkI8Qinu_Qws5UhBwYfDEhWQoFE-QVoEcU3CLp8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGU5ZTU5OGE0ZjUwMDAxMmQxZTQyLmpwZWc.webp",
       "contentId": "QyPgMRXZq6NwzOvXWaeOk59K7zWYan2V"
@@ -4579,7 +4579,7 @@
       "code3": "YBI",
       "fototreeName": "Desa Adat Sanur",
       "filename": "YBI_2221.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/XTK4Z9_btcol2cpFTIAPWjQTI5Lz0JarXr8d4xZEZRw/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGRjYzAxYjhiYzMwMDAxYWE1NzczLmpwZWc.webp",
       "contentId": "7mnMVX8o2Aak4QebK4g7E6p54ZY3zbQJ"
@@ -5690,7 +5690,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-15T01:35:21.124Z",
+  "updatedAt": "2026-12-15T01:45:20.717Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
