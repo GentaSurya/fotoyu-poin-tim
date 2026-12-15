@@ -85,11 +85,11 @@
         1,
         19,
         6,
-        0,
+        1,
         0,
         0
       ],
-      "totalPoints": 27
+      "totalPoints": 28
     },
     {
       "name": "FENDI",
@@ -111,11 +111,11 @@
         4,
         37,
         25,
-        10,
+        11,
         0,
         0
       ],
-      "totalPoints": 83
+      "totalPoints": 84
     },
     {
       "name": "JUNI",
@@ -158,6 +158,38 @@
     }
   ],
   "history": [
+    {
+      "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612151555UGE6Be:QyPgMRXZq6NwzOvNVv3xk59K7zWYan2V",
+      "transactionDateIso": "2026-12-15T08:09:55.173Z",
+      "transactionDateLocal": "2026-12-15",
+      "saleType": "photo",
+      "memberNames": [
+        "FERMAN"
+      ],
+      "code3": "FMN",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "FMN_7702.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/TUlpAc8i0cvzaJn0WHBaG6le2gJ_1R940xJh8whvq30/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZDQ4NDkzZjZmOWYwMDAxNTMyNmY0LmpwZWc.webp",
+      "contentId": "QyPgMRXZq6NwzOvNVv3xk59K7zWYan2V"
+    },
+    {
+      "id": "item:af502dad-c156-4bd0-8213-b202d82151c6:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612156592yqmOYq:Rq71Qovb0eAkN6VKqpNlkjp2WdDBym9O",
+      "transactionDateIso": "2026-12-15T08:05:26.062Z",
+      "transactionDateLocal": "2026-12-15",
+      "saleType": "photo",
+      "memberNames": [
+        "FAISAL"
+      ],
+      "code3": "FSL",
+      "fototreeName": "Paket Senin Juli",
+      "filename": "FSL_6444.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Tte_x3Fh1L7yoocQH3a-tHY4Jso0PnQNmeSB_vB3Hik/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZjNlZTFjMGIwMWUwMDAxMDBlMDhjLmpwZWc.webp",
+      "contentId": "Rq71Qovb0eAkN6VKqpNlkjp2WdDBym9O"
+    },
     {
       "id": "pkg:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612158778yU1UHw:pkg",
       "transactionDateIso": "2026-12-15T07:58:35.584Z",
@@ -1195,7 +1227,7 @@
       "code3": "FMN",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "FMN_6624.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Nq6wcsELk3Kmm3-XpUr2cRmALHuOVmc_zqee2UyGYyo/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZmM3NDQ0MmIzZGIwMDAxNWQwNTBmLmpwZWc.webp",
       "contentId": "RyWeJMQlqOdkDjmN0Dj7G4m2n5xB806N"
@@ -3542,7 +3574,7 @@
       "code3": "FMN",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "FMN_2150.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/6mYcINQR8PWKlIcRFQGayCtKqOBos-LfC5NaW7-8TPU/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZDA0ODIxYzEwNzIwMDAxMDJlYWRlLmpwZWc.webp",
       "contentId": "rPbMo71avnYwMQZ0nBZNweOALWNqRQd3"
@@ -3558,7 +3590,7 @@
       "code3": "WIN",
       "fototreeName": "NTB RUN 2026",
       "filename": "WIN_0337.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/qt_KaJ8i8ICxLvArVbW6y2rNlxVUwQXlrSWyYOKt5mA/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGVkYWQzYjgzYTEwMDAxYWM4ZGRmLmpwZWc.webp",
       "contentId": "gM1YO8Lo3nVGb32b5l4Xwx50lbAdXQRv"
@@ -5920,7 +5952,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-15T08:03:50.748Z",
+  "updatedAt": "2026-12-15T08:13:51.007Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
