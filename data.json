@@ -4707,7 +4707,7 @@
       "code3": "VBI",
       "fototreeName": "-",
       "filename": "VBI_2004.mp4",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 2,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/kZ7vYZ_rwZwOoZH2TPY2x4fG-5ts7HlWbGd_JSbfDr8/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvdmlkZW9zL29yaWdpbmFsL3RodW1ibmFpbC82YjFkZTExZWMwYjAxZTAwMDFlYTQxYjMuanBn.webp",
       "contentId": "nbAW2zjK6gVGyAvprNbYG0RL8O1o94p7"
@@ -5690,7 +5690,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-15T00:45:21.121Z",
+  "updatedAt": "2026-12-15T00:55:20.755Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
