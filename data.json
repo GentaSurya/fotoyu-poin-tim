@@ -169,7 +169,7 @@
       "code3": "02H",
       "fototreeName": "Paket Selasa Juli",
       "filename": "02H_1037.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/TlnbRI4g4RqVlXoWb0CHeckVxr2mZf_RJauHse9-oyQ/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwZWE1MzAwODBhODAwMDAxMjcxYjg3LmpwZWc.webp",
       "contentId": "WXxR0bzyMe3GmW96nDqpk7YPNVl58mQO"
@@ -185,7 +185,7 @@
       "code3": "FMN",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "FMN_8476.JPG",
-      "status": "WAITING_HIRES",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/mjmBRedUB5X8hQTIbcK_aciVrvKmx97I1oQ4vhdnRxM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZDQ5YmVjY2I2MmYwMDAxNDcxMzU5LmpwZWc.webp",
       "contentId": "onVBMrDJ9XQw50e4MDKdGpj6d7ZgWP20"
@@ -201,7 +201,7 @@
       "code3": "O2H",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "O2H_6290.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/51NgvGXJRt551WsnvO7omWQ_NSmZCI2ZpK_Sl9Ic4YA/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTU4NDUyNTM1M2EwMDAxOTY0Mzk1LmpwZWc.webp",
       "contentId": "4zZoAOgp3YxwRDA2RAajENyvDWKLVJ1R"
@@ -217,7 +217,7 @@
       "code3": "YBI",
       "fototreeName": "Desa Adat Sanur",
       "filename": "YBI_6074.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/rKC2ehy5LcfxT2C2U0euVrK1fcfPPjqi2Bvo6HVho04/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxODkxOGJlN2VjMjgwMDAxNzJhMmNkLmpwZWc.webp",
       "contentId": "r6v4DPWYO5gkAnLqOj2NEa7mx9KoZpbe"
@@ -6251,7 +6251,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-15T22:15:08.461Z",
+  "updatedAt": "2026-12-15T22:19:05.101Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
