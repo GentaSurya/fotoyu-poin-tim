@@ -137,11 +137,11 @@
         7,
         41,
         14,
-        3,
+        4,
         0,
         0
       ],
-      "totalPoints": 66
+      "totalPoints": 67
     },
     {
       "name": "YUBI",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612150954Wp3UJd:6yZDMYRevzbE9Qexxv8PE1W4x2gAqXO9",
+      "transactionDateIso": "2026-12-15T03:46:38.838Z",
+      "transactionDateLocal": "2026-12-15",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "NTB RUN 2026",
+      "filename": "WIN_2344.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/94pbL2rzSTE_sBNUV8ecgzAYFaq2J8EBa3AICksLoLA/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGVhOTMwYzc2NjgwMDAxODU2ZWEzLmpwZWc.webp",
+      "contentId": "6yZDMYRevzbE9Qexxv8PE1W4x2gAqXO9"
+    },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612158416SM4pAa:Xdjv70WpeODE8DedMRqNEPLAyb8xVBQz",
       "transactionDateIso": "2026-12-15T03:35:45.433Z",
@@ -4101,7 +4117,7 @@
       "code3": "WIN",
       "fototreeName": "NTB RUN 2026",
       "filename": "WIN_4601.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ANNlHDBIqm0u-jhIpvhFoydDYnC6EJKdIgADEc2UW1I/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGViNTBjMDA5N2MwMDAxODNkOTUzLmpwZWc.webp",
       "contentId": "blZMQPLq4mnkdlrQqbVvkjrzK5Nx3BA1"
@@ -5786,7 +5802,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-15T03:44:08.089Z",
+  "updatedAt": "2026-12-15T03:54:06.706Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
