@@ -124,11 +124,11 @@
         2,
         19,
         22,
-        6,
+        7,
         0,
         0
       ],
-      "totalPoints": 56
+      "totalPoints": 57
     },
     {
       "name": "YONA",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612159941Fp3wWg:N4Oz2gq8LdxEVZJ9ovZ4EPYBvXj1K3oV",
+      "transactionDateIso": "2026-12-15T11:13:19.395Z",
+      "transactionDateLocal": "2026-12-15",
+      "saleType": "photo",
+      "memberNames": [
+        "JUNI"
+      ],
+      "code3": "JNI",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "JNI_2205.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/vwIP4b_cRj7CaiEi4SE848f_ub5PCRDXqfyIjdtWs60/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxOTI2ZTkwOWE5MGEwMDAxODQ4ZTI0LmpwZWc.webp",
+      "contentId": "N4Oz2gq8LdxEVZJ9ovZ4EPYBvXj1K3oV"
+    },
     {
       "id": "pkg:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612153309OwymgP:pkg",
       "transactionDateIso": "2026-12-15T10:47:51.386Z",
@@ -3107,7 +3123,7 @@
       "code3": "YBI",
       "fototreeName": "Desa Adat Sanur",
       "filename": "YBI_9659.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/qs3Tmalojdp5M6pmKjqQ58Ne1k7a-iNckx-vT4_Ocec/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTdjZjQ3MzdiMjkwMDAxMzcwZDBkLmpwZWc.webp",
       "contentId": "blZMQPLq4mnkdlrVD2V9kjrzK5Nx3BA1"
@@ -3139,7 +3155,7 @@
       "code3": "WIN",
       "fototreeName": "NTB RUN 2026",
       "filename": "WIN_6807.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/uT4ixDu2u2RgWk38VSdTPMeM_NB6kiL0Nd-WqZNg7d4/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTdkMmQwYzc2NjgwMDAxOTViYjc4LmpwZWc.webp",
       "contentId": "blZMQPLq4mnkdlr3ld7JkjrzK5Nx3BA1"
@@ -6055,7 +6071,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-15T11:03:50.696Z",
+  "updatedAt": "2026-12-15T11:13:49.335Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
