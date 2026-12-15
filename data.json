@@ -46,11 +46,11 @@
         2,
         34,
         24,
-        10,
+        11,
         0,
         0
       ],
-      "totalPoints": 74
+      "totalPoints": 75
     },
     {
       "name": "ASEP",
@@ -164,17 +164,18 @@
       "transactionDateLocal": "2026-12-15",
       "saleType": "package",
       "memberNames": [
+        "ALDAN",
         "DARMA",
         "FERMAN",
         "JUNI"
       ],
-      "code3": "FMN, JNI, O2H",
+      "code3": "ALD, FMN, JNI, O2H",
       "fototreeName": "Bali Coast Trail 2026",
-      "filename": "9 foto klaim",
+      "filename": "19 foto klaim",
       "status": "WAITING_HIRES",
       "points": 1,
       "poolPoints": 5,
-      "participantCount": 3,
+      "participantCount": 4,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/fZh_DihOi3q3r61tk5PBf3-0wK_iJPbxK3pZewZBVNg/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTU1ODNiNDc3YzEwMDAxOTY2M2YyLmpwZWc.webp",
       "contentId": "gM1YO8Lo3nVGb328xep2wx50lbAdXQRv"
     },
@@ -6054,7 +6055,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-15T10:53:49.276Z",
+  "updatedAt": "2026-12-15T11:03:50.696Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
