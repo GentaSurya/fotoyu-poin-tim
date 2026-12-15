@@ -46,11 +46,11 @@
         2,
         34,
         24,
-        4,
+        5,
         0,
         0
       ],
-      "totalPoints": 68
+      "totalPoints": 69
     },
     {
       "name": "ASEP",
@@ -124,11 +124,11 @@
         2,
         19,
         22,
-        3,
+        4,
         0,
         0
       ],
-      "totalPoints": 53
+      "totalPoints": 54
     },
     {
       "name": "YONA",
@@ -158,6 +158,25 @@
     }
   ],
   "history": [
+    {
+      "id": "pkg:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612154196t8ks2z:pkg",
+      "transactionDateIso": "2026-12-15T03:48:24.480Z",
+      "transactionDateLocal": "2026-12-15",
+      "saleType": "package",
+      "memberNames": [
+        "ALDAN",
+        "JUNI"
+      ],
+      "code3": "ALD, GEN, INF, JNI",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "9 foto klaim",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "poolPoints": 5,
+      "participantCount": 4,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/GKbEnrkXxzicRyRk-_AjFr8AKRsIoXjuLgaSLGC7OUE/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTRkNGEwYzc2NjgwMDAxOTQ0ZWJkLmpwZWc.webp",
+      "contentId": "gM1YO8Lo3nVGb328nOy0wx50lbAdXQRv"
+    },
     {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612150954Wp3UJd:6yZDMYRevzbE9Qexxv8PE1W4x2gAqXO9",
       "transactionDateIso": "2026-12-15T03:46:38.838Z",
@@ -5802,7 +5821,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-15T03:54:06.706Z",
+  "updatedAt": "2026-12-15T04:04:06.660Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
