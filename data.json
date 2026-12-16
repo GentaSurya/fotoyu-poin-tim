@@ -73,10 +73,10 @@
         26,
         29,
         5,
-        5,
+        7,
         0
       ],
-      "totalPoints": 67
+      "totalPoints": 69
     },
     {
       "name": "FAISAL",
@@ -158,6 +158,38 @@
     }
   ],
   "history": [
+    {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612163371QYTfh0:Rq71Qovb0eAkN6ZYq87Qkjp2WdDBym9O",
+      "transactionDateIso": "2026-12-16T12:16:41.262Z",
+      "transactionDateLocal": "2026-12-16",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "O2H",
+      "fototreeName": "Paket Selasa Juli",
+      "filename": "O2H_5160.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/AZ-ZCWoxOwbuMZ6tgOpumPlkM78K01KPxdEKkyJ1NjE/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyMWQxOWJjNDk4ZDkwMDAxZTNmNjUxLmpwZWc.webp",
+      "contentId": "Rq71Qovb0eAkN6ZYq87Qkjp2WdDBym9O"
+    },
+    {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612164996wq7z9g:r6v4DPWYO5gkAnXx1NgZEa7mx9KoZpbe",
+      "transactionDateIso": "2026-12-16T12:13:30.419Z",
+      "transactionDateLocal": "2026-12-16",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "O2H",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "O2H_1566.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/1U0BCCUu2JmHsvR7Q5Y_6rf446BM5grkJITnZhNfJdU/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTU0MmI5MjQyYjAwMDAxZWJlNzUxLmpwZWc.webp",
+      "contentId": "r6v4DPWYO5gkAnXx1NgZEa7mx9KoZpbe"
+    },
     {
       "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:26121619446AdzpN:R3pDjnZbyaPwrovrgp6JkW0NJ6Lr9lBo",
       "transactionDateIso": "2026-12-16T12:03:23.068Z",
@@ -3463,7 +3495,7 @@
       "code3": "FSL",
       "fototreeName": "NTB RUN 2026",
       "filename": "FSL_4039.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/3J9D798v4nsQ-fg2sCfSH--GcYyOpN9_RbzDlMXiWPY/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZThlN2VkMjYyOWYwMDAxYTlmMGUwLmpwZWc.webp",
       "contentId": "5mgZbM0DyoWGQPNKaDOjEn4Bap2N8P3Q"
@@ -6559,7 +6591,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-16T12:10:25.337Z",
+  "updatedAt": "2026-12-16T12:20:25.897Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
