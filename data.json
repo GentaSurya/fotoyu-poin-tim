@@ -73,10 +73,10 @@
         26,
         29,
         5,
-        2,
+        3,
         0
       ],
-      "totalPoints": 64
+      "totalPoints": 65
     },
     {
       "name": "FAISAL",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612161408UwHAjg:jbxQ2Pa4pJWEjRBo4O4LEor3B89ROy1Y",
+      "transactionDateIso": "2026-12-16T01:03:38.002Z",
+      "transactionDateLocal": "2026-12-16",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "MAA",
+      "fototreeName": "Paket Sabtu Juli",
+      "filename": "MAA_6481.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/vkqbo_oW4LJulftEJCnIna6zArg8xIr56LI1eBdHv7M/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmFjMThlZjFiNzA3ZTMwMDAxNGU1ZTQ3LmpwZWc.webp",
+      "contentId": "jbxQ2Pa4pJWEjRBo4O4LEor3B89ROy1Y"
+    },
     {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612168113l8l7MM:5mgZbM0DyoWGQPxeNa3xEn4Bap2N8P3Q",
       "transactionDateIso": "2026-12-16T00:42:49.992Z",
@@ -744,7 +760,7 @@
       "code3": "FMN, JNI, O2H",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "142 foto klaim",
-      "status": "WAITING_HIRES",
+      "status": "COMPLETED",
       "points": 1,
       "poolPoints": 5,
       "participantCount": 3,
@@ -6283,7 +6299,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-16T00:58:33.527Z",
+  "updatedAt": "2026-12-16T01:08:33.089Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
