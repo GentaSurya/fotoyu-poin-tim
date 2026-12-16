@@ -233,7 +233,7 @@
       "code3": "FMN",
       "fototreeName": "Paket Rabu Juli",
       "filename": "FMN_4823.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/93WrsAjs_OpzefI20uslU0FR6QtQWjMLJKMuXIEC5co/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyMWVlMGZjNDk4ZDkwMDAxZWU5OWZhLmpwZWc.webp",
       "contentId": "a1vg0n4YxAKkP1Ko7aAvERdBZeMNPQLJ"
@@ -1786,7 +1786,7 @@
       "code3": "WIN",
       "fototreeName": "NTB RUN 2026",
       "filename": "WIN_0453.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/fxI8-I7c7Iu59FuaMpe8lgI1MS4dqhEyPQq6dCEpKQs/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGVkYmEyNTM1M2EwMDAxODkxZTJlLmpwZWc.webp",
       "contentId": "oVK7jM90WPxG6j4gMZjrGXrmJdYvg23y"
@@ -4377,7 +4377,7 @@
       "code3": "FMN",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "FMN_2304.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/pZ31afJR3go-lMv9yBnajHu0twL1s34jc4NlYU9bs1k/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxY2ZjNmUwNmNhNzcwMDAxYzFiYzRlLmpwZWc.webp",
       "contentId": "LJjYmA6odDbElbrPyr46wpRvxzK8OPgQ"
@@ -6463,7 +6463,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-16T06:29:29.322Z",
+  "updatedAt": "2026-12-16T06:39:29.439Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
