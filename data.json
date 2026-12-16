@@ -47,10 +47,10 @@
         34,
         24,
         12,
-        2,
+        3,
         0
       ],
-      "totalPoints": 78
+      "totalPoints": 79
     },
     {
       "name": "ASEP",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612163269KvHGjT:a1vg0n4YxAKkP1KAW1ZPERdBZeMNPQLJ",
+      "transactionDateIso": "2026-12-16T12:20:27.146Z",
+      "transactionDateLocal": "2026-12-16",
+      "saleType": "photo",
+      "memberNames": [
+        "ALDAN"
+      ],
+      "code3": "ALD",
+      "fototreeName": "Paket Rabu Juli",
+      "filename": "ALD_0615.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/hF4jnHSL_R9xFvWzbNEwigYxRSDVicJdJ4dLgbtki2o/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyMWQzYzhmM2EyZTMwMDAxODI4NjU4LmpwZWc.webp",
+      "contentId": "a1vg0n4YxAKkP1KAW1ZPERdBZeMNPQLJ"
+    },
     {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612163371QYTfh0:Rq71Qovb0eAkN6ZYq87Qkjp2WdDBym9O",
       "transactionDateIso": "2026-12-16T12:16:41.262Z",
@@ -3411,7 +3427,7 @@
       "code3": "ALD",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "ALD_2612.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/owKL_aiFsAn_FrUXmDZC3KbvfEwpNynPr9WWOi0eF2A/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTk1NTI5YTBjMzgwMDAxNzYwOTk0LmpwZWc.webp",
       "contentId": "5mgZbM0DyoWGQPNRYDZLEn4Bap2N8P3Q"
@@ -6591,7 +6607,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-16T12:20:25.897Z",
+  "updatedAt": "2026-12-16T12:30:25.605Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
