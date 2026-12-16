@@ -47,10 +47,10 @@
         34,
         24,
         12,
-        3,
+        2,
         0
       ],
-      "totalPoints": 79
+      "totalPoints": 78
     },
     {
       "name": "ASEP",
@@ -73,10 +73,10 @@
         26,
         29,
         5,
-        6,
+        5,
         0
       ],
-      "totalPoints": 68
+      "totalPoints": 67
     },
     {
       "name": "FAISAL",
@@ -112,10 +112,10 @@
         37,
         25,
         22,
-        6,
+        5,
         0
       ],
-      "totalPoints": 101
+      "totalPoints": 100
     },
     {
       "name": "JUNI",
@@ -125,10 +125,10 @@
         19,
         22,
         8,
-        3,
+        2,
         0
       ],
-      "totalPoints": 61
+      "totalPoints": 60
     },
     {
       "name": "YONA",
@@ -151,33 +151,28 @@
         31,
         5,
         2,
-        0,
+        1,
         0
       ],
-      "totalPoints": 48
+      "totalPoints": 49
     }
   ],
   "history": [
     {
-      "id": "pkg:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612166199XiiFwL:pkg",
-      "transactionDateIso": "2026-12-16T06:35:14.545Z",
+      "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:26121672315S7XCO:N4Oz2gq8LdxEVZ5oJ6P2EPYBvXj1K3oV",
+      "transactionDateIso": "2026-12-16T07:30:50.583Z",
       "transactionDateLocal": "2026-12-16",
-      "saleType": "package",
+      "saleType": "photo",
       "memberNames": [
-        "ALDAN",
-        "DARMA",
-        "FERMAN",
-        "JUNI"
+        "YUBI"
       ],
-      "code3": "ALD, FMN, JNI, O2H",
-      "fototreeName": "Bali Coast Trail 2026",
-      "filename": "7 foto klaim",
+      "code3": "YBI",
+      "fototreeName": "Paket Rabu Juli",
+      "filename": "YBI_3812.JPG",
       "status": "WAITING_HIRES",
       "points": 1,
-      "poolPoints": 5,
-      "participantCount": 4,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/EzU5MB24ZAzrVqVv__8TtJhqKEymuVI2w5D8_eI0Z3I/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGI3OTMzZjZmOWYwMDAxNTUzMDM5LmpwZWc.webp",
-      "contentId": "jbxQ2Pa4pJWEjRrn6y94Eor3B89ROy1Y"
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Xm-VvNV4uDcOXszIAsJ3Xc_RBDaEIWwRoYH4kP1OtEI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyMWVmMmFmM2EyZTMwMDAxOGM4YTIyLmpwZWc.webp",
+      "contentId": "N4Oz2gq8LdxEVZ5oJ6P2EPYBvXj1K3oV"
     },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612167821xNWfxd:LJjYmA6odDbElbrR6X5xwpRvxzK8OPgQ",
@@ -6484,7 +6479,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-16T07:29:28.685Z",
+  "updatedAt": "2026-12-16T07:39:28.956Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
