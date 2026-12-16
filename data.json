@@ -86,10 +86,10 @@
         19,
         6,
         1,
-        0,
+        1,
         0
       ],
-      "totalPoints": 28
+      "totalPoints": 29
     },
     {
       "name": "FENDI",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:af502dad-c156-4bd0-8213-b202d82151c6:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:26121610314XycC0:jbxQ2Pa4pJWEjRr7ozDoEor3B89ROy1Y",
+      "transactionDateIso": "2026-12-16T01:45:51.925Z",
+      "transactionDateLocal": "2026-12-16",
+      "saleType": "photo",
+      "memberNames": [
+        "FAISAL"
+      ],
+      "code3": "FSL",
+      "fototreeName": "NTB Run 2026",
+      "filename": "FSL_4840.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/O7-mrpw3BfwJLMlQ59vuZhFfgWz7rVsg17yqlLyrXZg/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGUzNjNlYTlmMWUwMDAxY2VmMTExLmpwZWc.webp",
+      "contentId": "jbxQ2Pa4pJWEjRr7ozDoEor3B89ROy1Y"
+    },
     {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612161408UwHAjg:jbxQ2Pa4pJWEjRBo4O4LEor3B89ROy1Y",
       "transactionDateIso": "2026-12-16T01:03:38.002Z",
@@ -1927,7 +1943,7 @@
       "code3": "FSL",
       "fototreeName": "NTB RUN 2026",
       "filename": "FSL_9314.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ilmDF3E8MO6hUK9vcEHcwnF6YC4igjetpnbZnBNZr6I/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGU0ZTYyNTM1M2EwMDAxODU5Nzc1LmpwZWc.webp",
       "contentId": "a1vg0n4YxAKkP1xm7Xz6ERdBZeMNPQLJ"
@@ -6299,7 +6315,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-16T01:44:08.835Z",
+  "updatedAt": "2026-12-16T02:06:09.880Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
