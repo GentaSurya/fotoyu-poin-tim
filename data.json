@@ -113,9 +113,9 @@
         25,
         22,
         6,
-        3
+        4
       ],
-      "totalPoints": 104
+      "totalPoints": 105
     },
     {
       "name": "JUNI",
@@ -139,9 +139,9 @@
         14,
         6,
         2,
-        0
+        1
       ],
-      "totalPoints": 71
+      "totalPoints": 72
     },
     {
       "name": "YUBI",
@@ -158,6 +158,38 @@
     }
   ],
   "history": [
+    {
+      "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612170787v9gNXE:VbJK6MPQD4eG1xQZK0YxEdj9mlOR3yoL",
+      "transactionDateIso": "2026-12-17T05:45:22.702Z",
+      "transactionDateLocal": "2026-12-17",
+      "saleType": "photo",
+      "memberNames": [
+        "FERMAN"
+      ],
+      "code3": "FMN",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "FMN_1747.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/CZSeiVYDadFjw0Sg81gTrT7_MzvQROQ48JOCRtXiHpw/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyMzIzZjNhNjU1ZmEwMDAxZTExMGFmLmpwZWc.webp",
+      "contentId": "VbJK6MPQD4eG1xQZK0YxEdj9mlOR3yoL"
+    },
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612178394dcMIHn:e3Rpm1927rawq4veMgZPGzdWKDAByN8j",
+      "transactionDateIso": "2026-12-17T05:44:58.061Z",
+      "transactionDateLocal": "2026-12-17",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "NTB RUN 2026",
+      "filename": "WIN_9966.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/lZ2-0xWF86u1Dbt3YDvlYl1CIb6R-XcYfmwpawx_eeI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGVkOGE2ZWY4NDYwMDAxNjE5OTYwLmpwZWc.webp",
+      "contentId": "e3Rpm1927rawq4veMgZPGzdWKDAByN8j"
+    },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612173539wwfkuE:nbAW2zjK6gVGyAvLvp5ZG0RL8O1o94p7",
       "transactionDateIso": "2026-12-17T05:22:30.420Z",
@@ -6804,7 +6836,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-17T05:43:44.004Z",
+  "updatedAt": "2026-12-17T05:46:13.210Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
