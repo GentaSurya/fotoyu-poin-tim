@@ -74,9 +74,9 @@
         29,
         5,
         8,
-        8
+        9
       ],
-      "totalPoints": 78
+      "totalPoints": 79
     },
     {
       "name": "FAISAL",
@@ -152,12 +152,60 @@
         5,
         2,
         2,
-        0
+        2
       ],
-      "totalPoints": 50
+      "totalPoints": 52
     }
   ],
   "history": [
+    {
+      "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612178804Yr1w3X:VbJK6MPQD4eG1xQn1PdWEdj9mlOR3yoL",
+      "transactionDateIso": "2026-12-17T12:55:17.005Z",
+      "transactionDateLocal": "2026-12-17",
+      "saleType": "photo",
+      "memberNames": [
+        "YUBI"
+      ],
+      "code3": "YBI",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "YBI_2292.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/GC7OyoH3N4takOiHkSG8yzpaBxp8AQbN-YPLhjppXLI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyM2FlOGU3ZTk5ZGEwMDAxZDg0MGIwLmpwZWc.webp",
+      "contentId": "VbJK6MPQD4eG1xQn1PdWEdj9mlOR3yoL"
+    },
+    {
+      "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612178804Yr1w3X:onVBMrDJ9XQw50Vj1Zz6Gpj6d7ZgWP20",
+      "transactionDateIso": "2026-12-17T12:55:17.005Z",
+      "transactionDateLocal": "2026-12-17",
+      "saleType": "photo",
+      "memberNames": [
+        "YUBI"
+      ],
+      "code3": "YBI",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "YBI_2332.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ouEZGDClUzMAx3_kXZZpYLzYSkZSik9QhR4tg8APdRU/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyM2FlOTE4M2I3NTcwMDAxZDRjZTBmLmpwZWc.webp",
+      "contentId": "onVBMrDJ9XQw50Vj1Zz6Gpj6d7ZgWP20"
+    },
+    {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612170410M55CQs:aBgl14JvxKOw0XQ4Da4mwyPZeYjN7bp0",
+      "transactionDateIso": "2026-12-17T12:54:31.806Z",
+      "transactionDateLocal": "2026-12-17",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "O2H",
+      "fototreeName": "Paket Kamis Juli",
+      "filename": "O2H_0584.JPG",
+      "status": "PENDING",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/KUKPi_k1Nwtg9gIRcOIxeLjqeaK3QCc_Rm_CA2pXCPk/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyM2RiYWRkMjM4YzgwMDAxOGM0MTAzLmpwZWc.webp",
+      "contentId": "aBgl14JvxKOw0XQ4Da4mwyPZeYjN7bp0"
+    },
     {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:26121797554RAyWp:3bJnYWrvK6OEJ4O65QYBwlmaVBxXZqjz",
       "transactionDateIso": "2026-12-17T12:41:57.231Z",
@@ -7092,7 +7140,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-17T12:49:33.655Z",
+  "updatedAt": "2026-12-17T12:58:03.288Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
