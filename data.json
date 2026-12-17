@@ -233,7 +233,7 @@
       "code3": "ALD",
       "fototreeName": "Paket Kamis Juli",
       "filename": "ALD_4414.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/9ugjtJ57V9oFgedt132i_F2uasOgye61v5gM4YM6Mtg/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyMzMzZmVjNDk4ZDkwMDAxMDViMjBhLmpwZWc.webp",
       "contentId": "B9MLZxR38j7E378jX65yEmJzn2vy1l6a"
@@ -6852,7 +6852,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-17T08:40:37.117Z",
+  "updatedAt": "2026-12-17T08:50:36.961Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
