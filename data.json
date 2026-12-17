@@ -48,9 +48,9 @@
         24,
         12,
         5,
-        1
+        2
       ],
-      "totalPoints": 82
+      "totalPoints": 83
     },
     {
       "name": "ASEP",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612173539wwfkuE:nbAW2zjK6gVGyAvLvp5ZG0RL8O1o94p7",
+      "transactionDateIso": "2026-12-17T05:22:30.420Z",
+      "transactionDateLocal": "2026-12-17",
+      "saleType": "photo",
+      "memberNames": [
+        "ALDAN"
+      ],
+      "code3": "ALD",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "ALD_3121.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/1zGudNjzA8LPpY-5GA8w5Xb2OOROVvA6OhLzuSeFLM4/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTJiY2I2NTkxNjcwMDAxNTE1ODJkLmpwZWc.webp",
+      "contentId": "nbAW2zjK6gVGyAvLvp5ZG0RL8O1o94p7"
+    },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612177993M6mS0l:B9MLZxR38j7E378jX65yEmJzn2vy1l6a",
       "transactionDateIso": "2026-12-17T04:02:03.123Z",
@@ -494,7 +510,7 @@
       "code3": "ALD",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "ALD_4012.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/tkrIhXOswHZw4aoOyTdff4IQqCAGQ4sOJYVlthKjAb8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGIwNzE3MzdiMjkwMDAxMjFiMGEzLmpwZWc.webp",
       "contentId": "LJjYmA6odDbElbrR6X5xwpRvxzK8OPgQ"
@@ -510,7 +526,7 @@
       "code3": "O2H",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "O2H_1983.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/P8eigRRgzCECmBlRRxg1uK3Vi0gUg2VavOObdnIbXRM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZDNhNWVlYTlmMWUwMDAxYzhkODZkLmpwZWc.webp",
       "contentId": "xa0V4y19jnKwKrdLWKvVG5dXDbZWo7lY"
@@ -526,7 +542,7 @@
       "code3": "O2H",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "O2H_1980.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/M9xgklBWREhNUUfdwVAM-U8uOFpj3PT5XHnBlCv8pgI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZDNhODQ3MzdiMjkwMDAxMWVlMjY1LmpwZWc.webp",
       "contentId": "r6v4DPWYO5gkAnXjNb6rEa7mx9KoZpbe"
@@ -6788,7 +6804,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-17T05:25:47.283Z",
+  "updatedAt": "2026-12-17T05:36:23.349Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
