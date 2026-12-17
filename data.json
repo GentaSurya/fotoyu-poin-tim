@@ -169,7 +169,7 @@
       "code3": "MAA",
       "fototreeName": "Paket Sabtu Juli",
       "filename": "MAA_9896.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/o4l1wTSXv-CRlomKnHEI9ABkib20PjsD-fJkEqKEPOM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmFlZTgxNmE3ZGIzOGQwMDAxOGQ1MjE1LmpwZWc.webp",
       "contentId": "rBWA0axgVzPkYq5Z1PaMkqZ9NMOb8Dov"
@@ -6932,7 +6932,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-17T11:22:05.965Z",
+  "updatedAt": "2026-12-17T11:28:03.672Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
