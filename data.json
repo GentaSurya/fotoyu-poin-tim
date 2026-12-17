@@ -74,9 +74,9 @@
         29,
         5,
         8,
-        0
+        1
       ],
-      "totalPoints": 70
+      "totalPoints": 71
     },
     {
       "name": "FAISAL",
@@ -159,6 +159,22 @@
   ],
   "history": [
     {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612173907I6WjWf:XOlBnJYA0dKEnRlj13OJEmaZ34pz1PxM",
+      "transactionDateIso": "2026-12-17T01:05:50.070Z",
+      "transactionDateLocal": "2026-12-17",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "O2H",
+      "fototreeName": "Paket Rabu Juli",
+      "filename": "O2H_0525.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ux8FLyUV0etM1p-yaw3Zt8ihiH2BAkfhzU9E9tFiQJI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwNmNlYzdiYzk2NTMwMDAxY2MzNTkwLmpwZWc.webp",
+      "contentId": "XOlBnJYA0dKEnRlj13OJEmaZ34pz1PxM"
+    },
+    {
       "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612178347EZOE2z:VbJK6MPQD4eG1xQZBPqKEdj9mlOR3yoL",
       "transactionDateIso": "2026-12-17T01:02:03.034Z",
       "transactionDateLocal": "2026-12-17",
@@ -169,7 +185,7 @@
       "code3": "FMN",
       "fototreeName": "Desa Adat Sanur",
       "filename": "FMN_0133.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/iBgF-4n2EIOIyIqOgAT4Jl-q7rUpZVjJtB6F58Ssia8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyMzIyZmNmM2EyZTMwMDAxOWJmMzllLmpwZWc.webp",
       "contentId": "VbJK6MPQD4eG1xQZBPqKEdj9mlOR3yoL"
@@ -185,7 +201,7 @@
       "code3": "FMN",
       "fototreeName": "Desa Adat Sanur",
       "filename": "FMN_8783.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/bRtadqGL39i2Ivat7fekmeetXv6UhEOAK6AyjQs8QRo/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyMzIyNDVjNDk4ZDkwMDAxZmUwMDBlLmpwZWc.webp",
       "contentId": "nbAW2zjK6gVGyANgp2yAG0RL8O1o94p7"
@@ -6708,7 +6724,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-17T01:04:36.045Z",
+  "updatedAt": "2026-12-17T01:13:57.901Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
