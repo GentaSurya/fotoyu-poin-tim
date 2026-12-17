@@ -139,9 +139,9 @@
         14,
         6,
         2,
-        2
+        3
       ],
-      "totalPoints": 73
+      "totalPoints": 74
     },
     {
       "name": "YUBI",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612174769em2X9w:a1vg0n4YxAKkP1K7NV9rERdBZeMNPQLJ",
+      "transactionDateIso": "2026-12-17T13:13:40.318Z",
+      "transactionDateLocal": "2026-12-17",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "Paket Kamis Juli",
+      "filename": "WIN_5490.JPG",
+      "status": "PENDING",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/kmZvXFn2nUU3APPAFKfoTYxguiqWf22v6z6kLbl60kQ/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyM2UwMmRjNDk4ZDkwMDAxMTc1YzJkLmpwZWc.webp",
+      "contentId": "a1vg0n4YxAKkP1K7NV9rERdBZeMNPQLJ"
+    },
     {
       "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612178804Yr1w3X:VbJK6MPQD4eG1xQn1PdWEdj9mlOR3yoL",
       "transactionDateIso": "2026-12-17T12:55:17.005Z",
@@ -7140,7 +7156,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-17T13:13:35.840Z",
+  "updatedAt": "2026-12-17T13:16:30.420Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
