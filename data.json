@@ -201,7 +201,7 @@
       "code3": "ALD",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "ALD_3121.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/1zGudNjzA8LPpY-5GA8w5Xb2OOROVvA6OhLzuSeFLM4/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTJiY2I2NTkxNjcwMDAxNTE1ODJkLmpwZWc.webp",
       "contentId": "nbAW2zjK6gVGyAvLvp5ZG0RL8O1o94p7"
@@ -6836,7 +6836,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-17T05:56:12.950Z",
+  "updatedAt": "2026-12-17T06:14:24.615Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
