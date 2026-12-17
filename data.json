@@ -169,7 +169,7 @@
       "code3": "O2H",
       "fototreeName": "Paket Rabu Juli",
       "filename": "O2H_0525.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ux8FLyUV0etM1p-yaw3Zt8ihiH2BAkfhzU9E9tFiQJI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwNmNlYzdiYzk2NTMwMDAxY2MzNTkwLmpwZWc.webp",
       "contentId": "XOlBnJYA0dKEnRlj13OJEmaZ34pz1PxM"
@@ -270,7 +270,7 @@
       "code3": "ALD",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "ALD_2944.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/She23_zTeBJDUWVbDL09SkdsXSNn9fxwkhUBW65FWJw/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZDJiYmM2ZWVlZjAwMDAxYjM2Mjg2LmpwZWc.webp",
       "contentId": "Xdjv70WpeODE8DeY7AapEPLAyb8xVBQz"
@@ -334,7 +334,7 @@
       "code3": "SAA",
       "fototreeName": "Paket Rabu Juli",
       "filename": "SAA_6287.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ouDPY1wbCuG3S9DjXpwCsZ5bUMTvYn0J6KCgf4KSHcQ/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxOWVhMjZlN2VjMjgwMDAxOTVjOTI3LmpwZWc.webp",
       "contentId": "R3pDjnZbyaPwrovrgp6JkW0NJ6Lr9lBo"
@@ -366,7 +366,7 @@
       "code3": "WIN",
       "fototreeName": "NTB Run 2026",
       "filename": "WIN_5306.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/tglsNDteQKR_QX7BMsp01vMZK3Eel3nR9wdHUQChi9U/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGViOGYxMTc3NmYwMDAxMGJkYWUwLmpwZWc.webp",
       "contentId": "R3pDjnZbyaPwrov5yR5NkW0NJ6Lr9lBo"
@@ -382,7 +382,7 @@
       "code3": "FSL",
       "fototreeName": "NTB RUN 2026",
       "filename": "FSL_9427.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/0DNATHMhhWFDaMHp9cDRAWMj4nnzUVVfc2wujJmWfiU/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGU0ZWIyMTlkYjcwMDAxYTVmYjc5LmpwZWc.webp",
       "contentId": "4yMZBN7lojWke4r69jbLwzrR3mbgAQ5O"
@@ -6724,7 +6724,7 @@
       "contentId": "QyPgMRXZq6NwzOvobnrxk59K7zWYan2V"
     }
   ],
-  "updatedAt": "2026-12-17T01:23:58.065Z",
+  "updatedAt": "2026-12-17T01:33:58.304Z",
   "previousWeek": {
     "weekStart": "2026-12-04",
     "weekEnd": "2026-12-10",
