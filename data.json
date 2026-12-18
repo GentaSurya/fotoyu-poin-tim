@@ -133,7 +133,7 @@
     {
       "name": "YONA",
       "dailyPoints": [
-        3,
+        5,
         0,
         0,
         0,
@@ -141,7 +141,7 @@
         0,
         0
       ],
-      "totalPoints": 3
+      "totalPoints": 5
     },
     {
       "name": "YUBI",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612185142dp9Jmu:XbPKvmL0Nx4Gp14vK3Mow679WVrMaRBD",
+      "transactionDateIso": "2026-12-18T04:19:41.279Z",
+      "transactionDateLocal": "2026-12-18",
+      "saleType": "video",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "VCB",
+      "fototreeName": "-",
+      "filename": "VCB_2193.mp4",
+      "status": "WAITING_HIRES",
+      "points": 2,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/RpoTHNuK6dCLWHOUPECedt19CLOroaZpQ9iKRC6ZeZA/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvdmlkZW9zL29yaWdpbmFsL3RodW1ibmFpbC82YjI0NmZmNjkxNGZiNjAwMDE5NDQyNmQuanBn.webp",
+      "contentId": "XbPKvmL0Nx4Gp14vK3Mow679WVrMaRBD"
+    },
     {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612185296xTKxqZ:Rq71Qovb0eAkN6189dlokjp2WdDBym9O",
       "transactionDateIso": "2026-12-18T02:18:54.614Z",
@@ -319,7 +335,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-18T04:09:54.931Z",
+  "updatedAt": "2026-12-18T04:19:54.777Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
