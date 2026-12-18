@@ -133,7 +133,7 @@
     {
       "name": "YONA",
       "dailyPoints": [
-        5,
+        9,
         0,
         0,
         0,
@@ -141,7 +141,7 @@
         0,
         0
       ],
-      "totalPoints": 5
+      "totalPoints": 9
     },
     {
       "name": "YUBI",
@@ -158,6 +158,38 @@
     }
   ],
   "history": [
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612182606vqhcOx:Zred57vjp8BGXg4LO7NYEDNA29LM0xal",
+      "transactionDateIso": "2026-12-18T06:33:28.447Z",
+      "transactionDateLocal": "2026-12-18",
+      "saleType": "video",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "VCB",
+      "fototreeName": "-",
+      "filename": "VCB_7313.mp4",
+      "status": "WAITING_HIRES",
+      "points": 2,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/tU_xOIpexD3O00esXnxbHTdasDrHXB_nJ0tIbqPOkC8/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvdmlkZW9zL29yaWdpbmFsL3RodW1ibmFpbC82YjA2MWNjMmJjOTY1MzAwMDFiNDcwMTkuanBn.webp",
+      "contentId": "Zred57vjp8BGXg4LO7NYEDNA29LM0xal"
+    },
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612182606vqhcOx:XbPKvmL0Nx4Gp19b73MPw679WVrMaRBD",
+      "transactionDateIso": "2026-12-18T06:33:28.447Z",
+      "transactionDateLocal": "2026-12-18",
+      "saleType": "video",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "VCB",
+      "fototreeName": "-",
+      "filename": "VCB_8303.mp4",
+      "status": "WAITING_HIRES",
+      "points": 2,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/exVpAtrZ0sSci9WnRmUOJuJrz194Zan83yAdP38Gaf0/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvdmlkZW9zL29yaWdpbmFsL3RodW1ibmFpbC82YjBjYjg5YmY5Mzg3ZDAwMDE0OWM4Y2YuanBn.webp",
+      "contentId": "XbPKvmL0Nx4Gp19b73MPw679WVrMaRBD"
+    },
     {
       "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612186142cMpF2A:6yZDMYRevzbE9Qe33zzBE1W4x2gAqXO9",
       "transactionDateIso": "2026-12-18T06:00:14.046Z",
@@ -351,7 +383,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-18T06:12:41.909Z",
+  "updatedAt": "2026-12-18T06:34:51.272Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
