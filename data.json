@@ -169,7 +169,7 @@
       "code3": "WIN",
       "fototreeName": "Paket Senin Juli",
       "filename": "WIN_5193.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/6JZbLzFCsD3ttlMAqq5sOYxiGcTyorgOD6voZBfDVUE/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwNmJjMGI1YTVlYmUwMDAxZmFmNGY2LmpwZWc.webp",
       "contentId": "Rq71Qovb0eAkN6189dlokjp2WdDBym9O"
@@ -319,7 +319,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-18T03:20:22.423Z",
+  "updatedAt": "2026-12-18T03:29:54.510Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
