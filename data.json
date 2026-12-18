@@ -345,7 +345,7 @@
       "code3": "VCB",
       "fototreeName": "-",
       "filename": "VCB_2193.mp4",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 2,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/RpoTHNuK6dCLWHOUPECedt19CLOroaZpQ9iKRC6ZeZA/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvdmlkZW9zL29yaWdpbmFsL3RodW1ibmFpbC82YjI0NmZmNjkxNGZiNjAwMDE5NDQyNmQuanBn.webp",
       "contentId": "XbPKvmL0Nx4Gp14vK3Mow679WVrMaRBD"
@@ -511,7 +511,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-18T11:03:53.647Z",
+  "updatedAt": "2026-12-18T11:13:54.126Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
