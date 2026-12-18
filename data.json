@@ -233,7 +233,7 @@
       "code3": "JNI",
       "fototreeName": "Paket Jumat Juli",
       "filename": "JNI_3591.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/IISkZVC6qtXWoGROhMcFPoVCZbJzCVvUcLFy1iTBN9A/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyNDg0ZDZjNDk4ZDkwMDAxMjc0Mjk2LmpwZWc.webp",
       "contentId": "XOlBnJYA0dKEnR33nqK6EmaZ34pz1PxM"
@@ -479,7 +479,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-18T10:43:53.450Z",
+  "updatedAt": "2026-12-18T10:53:53.579Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
