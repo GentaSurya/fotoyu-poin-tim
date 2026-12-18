@@ -81,7 +81,7 @@
     {
       "name": "FAISAL",
       "dailyPoints": [
-        0,
+        1,
         0,
         0,
         0,
@@ -89,7 +89,7 @@
         0,
         0
       ],
-      "totalPoints": 0
+      "totalPoints": 1
     },
     {
       "name": "FENDI",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:af502dad-c156-4bd0-8213-b202d82151c6:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612181813VHwvzF:oVK7jM90WPxG6jKoB9nqGXrmJdYvg23y",
+      "transactionDateIso": "2026-12-18T10:43:37.923Z",
+      "transactionDateLocal": "2026-12-18",
+      "saleType": "photo",
+      "memberNames": [
+        "FAISAL"
+      ],
+      "code3": "FSL",
+      "fototreeName": "Paket Kamis Juli",
+      "filename": "FSL_8953.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/-9RV9rlZXXnJ-zNXNE4_EKjyT3yaTK1YiYEKfGGs9ZY/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyNTBjMTE2NjIwZGMwMDAxZDVkNzgzLmpwZWc.webp",
+      "contentId": "oVK7jM90WPxG6jKoB9nqGXrmJdYvg23y"
+    },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:0b54994b-d4cd-4013-8d5a-d27edad90e39:26121834458ZrhJb:rBWA0axgVzPkYqvMnQelkqZ9NMOb8Dov",
       "transactionDateIso": "2026-12-18T10:31:34.576Z",
@@ -463,7 +479,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-18T10:41:19.274Z",
+  "updatedAt": "2026-12-18T10:43:53.450Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
