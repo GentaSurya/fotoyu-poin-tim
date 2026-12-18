@@ -313,7 +313,7 @@
       "code3": "ALD",
       "fototreeName": "Paket Kamis Juli",
       "filename": "ALD_6797.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/KxNpFbljE8TCgdcvzwLdu5Wdgiw8KuTECsRFX6NhEVM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyNDdjNWY5MTRmYjYwMDAxOTk4MmU2LmpwZWc.webp",
       "contentId": "N4Oz2gq8LdxEVZ55ApvbEPYBvXj1K3oV"
@@ -329,7 +329,7 @@
       "code3": "ALD",
       "fototreeName": "Paket Kamis Juli",
       "filename": "ALD_7054.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/oCtT2SCvlALEcpwFuLK9IPUamiMdVJyccEuO39dBGJc/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyNDdjN2FhNjU1ZmEwMDAxZmVkOGI0LmpwZWc.webp",
       "contentId": "N4Oz2gq8LdxEVZ55A7Q2EPYBvXj1K3oV"
@@ -345,7 +345,7 @@
       "code3": "ALD",
       "fototreeName": "Paket Kamis Juli",
       "filename": "ALD_2944.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ZxOv-smoaSH-pQwDaEFOjTK-EeYotN8CN5YYANED6XM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyNDc0MzM5MTRmYjYwMDAxOTVhMWVmLmpwZWc.webp",
       "contentId": "7mnMVX8o2Aak4QZeOQ2pE6p54ZY3zbQJ"
@@ -431,7 +431,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-18T08:39:27.623Z",
+  "updatedAt": "2026-12-18T08:48:12.397Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
