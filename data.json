@@ -313,7 +313,7 @@
       "code3": "FMN",
       "fototreeName": "Desa Adat Sanur",
       "filename": "FMN_2033.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/FZ0XczS6VPtuSdLJUArxVBIqGe4kEPfUTub3adr3lmc/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyNWMxYTU5ZThkOTgwMDAxYTc2M2IzLmpwZWc.webp",
       "contentId": "qPW7AgNKav4wWbJrZONLGX2mndozRe93"
@@ -852,7 +852,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-19T08:05:41.260Z",
+  "updatedAt": "2026-12-19T08:15:41.348Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
