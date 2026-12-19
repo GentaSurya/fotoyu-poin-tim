@@ -43,14 +43,14 @@
       "name": "ALDAN",
       "dailyPoints": [
         5,
-        4,
+        5,
         0,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 9
+      "totalPoints": 10
     },
     {
       "name": "ASEP",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612195853QBRlpV:LJjYmA6odDbElbrJvlXdwpRvxzK8OPgQ",
+      "transactionDateIso": "2026-12-19T12:03:21.037Z",
+      "transactionDateLocal": "2026-12-19",
+      "saleType": "photo",
+      "memberNames": [
+        "ALDAN"
+      ],
+      "code3": "ALD",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "ALD_8988.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/AOZ0wQMHMm-NltCtfERfXA18A_p6T-MAYQngWB1Wh2c/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTU0ZGRjNDQ3NjIwMDAxZTA0Y2VkLmpwZWc.webp",
+      "contentId": "LJjYmA6odDbElbrJvlXdwpRvxzK8OPgQ"
+    },
     {
       "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612195608V8mxsv:ngZPDrmL1yVGONVZjNQxEaqXAYQboOJp",
       "transactionDateIso": "2026-12-19T11:55:20.162Z",
@@ -1028,7 +1044,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-19T12:01:01.224Z",
+  "updatedAt": "2026-12-19T12:06:53.061Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
