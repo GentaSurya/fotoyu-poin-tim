@@ -43,14 +43,14 @@
       "name": "ALDAN",
       "dailyPoints": [
         5,
-        2,
+        3,
         0,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 7
+      "totalPoints": 8
     },
     {
       "name": "ASEP",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612191650sjnxf0:Rq71Qovb0eAkN6Z4nJ6Akjp2WdDBym9O",
+      "transactionDateIso": "2026-12-19T08:51:51.561Z",
+      "transactionDateLocal": "2026-12-19",
+      "saleType": "photo",
+      "memberNames": [
+        "ALDAN"
+      ],
+      "code3": "ALD",
+      "fototreeName": "Paket Rabu Juli",
+      "filename": "ALD_5039.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/LJyk8v_cgmGmKuPwKAfhXoWdC9e1-8S92OSmsu6pzB0/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyMWRmZjJmM2EyZTMwMDAxODgwN2NkLmpwZWc.webp",
+      "contentId": "Rq71Qovb0eAkN6Z4nJ6Akjp2WdDBym9O"
+    },
     {
       "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:261219998486dc4j:Rq71Qovb0eAkN6ZYA27ykjp2WdDBym9O",
       "transactionDateIso": "2026-12-19T07:52:07.070Z",
@@ -852,7 +868,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-19T08:25:41.695Z",
+  "updatedAt": "2026-12-19T09:20:19.185Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
