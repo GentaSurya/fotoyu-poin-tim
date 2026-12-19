@@ -95,27 +95,27 @@
       "name": "FENDI",
       "dailyPoints": [
         1,
-        2,
+        5,
         0,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 3
+      "totalPoints": 6
     },
     {
       "name": "FERMAN",
       "dailyPoints": [
         1,
-        7,
+        9,
         0,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 8
+      "totalPoints": 10
     },
     {
       "name": "JUNI",
@@ -158,6 +158,86 @@
     }
   ],
   "history": [
+    {
+      "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612195608V8mxsv:ngZPDrmL1yVGONVZjNQxEaqXAYQboOJp",
+      "transactionDateIso": "2026-12-19T11:55:20.162Z",
+      "transactionDateLocal": "2026-12-19",
+      "saleType": "photo",
+      "memberNames": [
+        "FENDI"
+      ],
+      "code3": "ACE",
+      "fototreeName": "Paket Sabtu Juli",
+      "filename": "ACE_2406.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/XLV1_3ont_Sam1NU70zP87I5HzoknHhERQEo8tseUVw/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyNjZlODExNGU5MmEwMDAxMmQ5ZDUzLmpwZWc.webp",
+      "contentId": "ngZPDrmL1yVGONVZjNQxEaqXAYQboOJp"
+    },
+    {
+      "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612195608V8mxsv:gM1YO8Lo3nVGb3MRj3Mdwx50lbAdXQRv",
+      "transactionDateIso": "2026-12-19T11:55:20.162Z",
+      "transactionDateLocal": "2026-12-19",
+      "saleType": "photo",
+      "memberNames": [
+        "FENDI"
+      ],
+      "code3": "ACE",
+      "fototreeName": "Paket Sabtu Juli",
+      "filename": "ACE_2427.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/THRhdXS_CBnbAA-1m7HsPHRX4fqEuGknr4xUwJHR6tA/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyNjZlODBhY2RiYTUwMDAxMzkwNTJhLmpwZWc.webp",
+      "contentId": "gM1YO8Lo3nVGb3MRj3Mdwx50lbAdXQRv"
+    },
+    {
+      "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612195608V8mxsv:a1vg0n4YxAKkP16N1lVYERdBZeMNPQLJ",
+      "transactionDateIso": "2026-12-19T11:55:20.162Z",
+      "transactionDateLocal": "2026-12-19",
+      "saleType": "photo",
+      "memberNames": [
+        "FENDI"
+      ],
+      "code3": "ACE",
+      "fototreeName": "Paket Sabtu Juli",
+      "filename": "ACE_9777.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/HjvRbcqPBYMckdEbWqCfrqlrzOOTsipdSn10koCiB6M/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwMTZkYjAwOGVmZWQwMDAxZGNmYTU5LmpwZWc.webp",
+      "contentId": "a1vg0n4YxAKkP16N1lVYERdBZeMNPQLJ"
+    },
+    {
+      "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612197845455kWm:3bJnYWrvK6OEJ4OaJqgJwlmaVBxXZqjz",
+      "transactionDateIso": "2026-12-19T11:44:57.750Z",
+      "transactionDateLocal": "2026-12-19",
+      "saleType": "photo",
+      "memberNames": [
+        "FERMAN"
+      ],
+      "code3": "FMN",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "FMN_6319.JPG",
+      "status": "PENDING",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/wBs_oobd5JP8qkzKNoRPDby7N0w2nzokRVk_nTq8a1A/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyNjZlYmIxNTI2NTQwMDAxYmNkZDJhLmpwZWc.webp",
+      "contentId": "3bJnYWrvK6OEJ4OaJqgJwlmaVBxXZqjz"
+    },
+    {
+      "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612195028mMmm68:4oAOZa086BWwo9jWedbpERydM7eD9grj",
+      "transactionDateIso": "2026-12-19T11:26:05.569Z",
+      "transactionDateLocal": "2026-12-19",
+      "saleType": "photo",
+      "memberNames": [
+        "FERMAN"
+      ],
+      "code3": "FMN",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "FMN_9806.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/MXN2DuiPMe8Y3ON7JQwPPgIYfHBDAqTmsKB-K0ey5h8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyNWRjYjA5ZThkOTgwMDAxYWYxYWM0LmpwZWc.webp",
+      "contentId": "4oAOZa086BWwo9jWedbpERydM7eD9grj"
+    },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612197127EpjguG:Z0AjWQoxgbOExZx7XrgKwmzpV8qeY6lP",
       "transactionDateIso": "2026-12-19T10:46:53.763Z",
@@ -948,7 +1028,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-19T11:10:37.152Z",
+  "updatedAt": "2026-12-19T11:56:55.106Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
@@ -1392,7 +1472,7 @@
         "code3": "FMN",
         "fototreeName": "Desa Adat Sanur",
         "filename": "FMN_7565.JPG",
-        "status": "PENDING",
+        "status": "COMPLETED",
         "points": 1,
         "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/hqV5DHeSxgBJKjT_4DUc9XhPqEJxUGgD0zxGtsIJ_EU/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyM2I5ZTE5MTRmYjYwMDAxODY4OGU5LmpwZWc.webp",
         "contentId": "a1vg0n4YxAKkP1K77AVvERdBZeMNPQLJ"
@@ -1408,7 +1488,7 @@
         "code3": "MAA",
         "fototreeName": "Paket Sabtu Juli",
         "filename": "MAA_9896.JPG",
-        "status": "PENDING",
+        "status": "COMPLETED",
         "points": 1,
         "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/o4l1wTSXv-CRlomKnHEI9ABkib20PjsD-fJkEqKEPOM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmFlZTgxNmE3ZGIzOGQwMDAxOGQ1MjE1LmpwZWc.webp",
         "contentId": "rBWA0axgVzPkYq5Z1PaMkqZ9NMOb8Dov"
