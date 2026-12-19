@@ -121,14 +121,14 @@
       "name": "JUNI",
       "dailyPoints": [
         3,
-        6,
+        7,
         0,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 9
+      "totalPoints": 10
     },
     {
       "name": "YONA",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612197651NwBW1m:a1vg0n4YxAKkP1KyO8xdERdBZeMNPQLJ",
+      "transactionDateIso": "2026-12-19T13:09:36.560Z",
+      "transactionDateLocal": "2026-12-19",
+      "saleType": "photo",
+      "memberNames": [
+        "JUNI"
+      ],
+      "code3": "JNI",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "JNI_0263.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/RPuFD3ZIPYYzCR5TknmR1QVlrI1MnEE3EXNGNrYa4Hs/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyNjU3ZDE3ZTk5ZGEwMDAxMWJiNWRmLmpwZWc.webp",
+      "contentId": "a1vg0n4YxAKkP1KyO8xdERdBZeMNPQLJ"
+    },
     {
       "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612197355K4MYfR:ngZPDrmL1yVGONVZQ72oEaqXAYQboOJp",
       "transactionDateIso": "2026-12-19T12:54:38.736Z",
@@ -1156,7 +1172,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-19T13:06:55.236Z",
+  "updatedAt": "2026-12-19T13:16:55.438Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
@@ -1392,7 +1408,7 @@
         "code3": "WIN",
         "fototreeName": "Paket Kamis Juli",
         "filename": "WIN_5490.JPG",
-        "status": "PENDING",
+        "status": "COMPLETED",
         "points": 1,
         "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/kmZvXFn2nUU3APPAFKfoTYxguiqWf22v6z6kLbl60kQ/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyM2UwMmRjNDk4ZDkwMDAxMTc1YzJkLmpwZWc.webp",
         "contentId": "a1vg0n4YxAKkP1K7NV9rERdBZeMNPQLJ"
