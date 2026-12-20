@@ -57,13 +57,13 @@
       "dailyPoints": [
         2,
         4,
-        10,
+        11,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 16
+      "totalPoints": 17
     },
     {
       "name": "DARMA",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612200055CdY1Dd:a1vg0n4YxAKkP1KNRpO2ERdBZeMNPQLJ",
+      "transactionDateIso": "2026-12-20T13:35:04.492Z",
+      "transactionDateLocal": "2026-12-20",
+      "saleType": "photo",
+      "memberNames": [
+        "ASEP"
+      ],
+      "code3": "SAA",
+      "fototreeName": "Paket Minggu Juli",
+      "filename": "SAA_6781.JPG",
+      "status": "PENDING",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/DbdICXVv0aJj-Ue4Xn0wKKGIE68Gz1u_EQQ9xdYRKMo/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyN2Q5OTgwMzVmMWEwMDAxMmFjN2JhLmpwZWc.webp",
+      "contentId": "a1vg0n4YxAKkP1KNRpO2ERdBZeMNPQLJ"
+    },
     {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612207883Ns5waK:Z0AjWQoxgbOExZxqjxNZwmzpV8qeY6lP",
       "transactionDateIso": "2026-12-20T13:31:51.859Z",
@@ -3078,7 +3094,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-20T13:33:06.456Z",
+  "updatedAt": "2026-12-20T13:38:23.150Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
