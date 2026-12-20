@@ -70,13 +70,13 @@
       "dailyPoints": [
         1,
         4,
-        9,
+        11,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 14
+      "totalPoints": 16
     },
     {
       "name": "FAISAL",
@@ -159,6 +159,38 @@
   ],
   "history": [
     {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:26122000104w3xf3:oVK7jM90WPxG6jK1xQB5GXrmJdYvg23y",
+      "transactionDateIso": "2026-12-20T13:17:40.883Z",
+      "transactionDateLocal": "2026-12-20",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "O2H",
+      "fototreeName": "Paket Minggu Juli",
+      "filename": "O2H_0084.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/k0y7DwfIy8z8F-C4_Q5LM2cSxw9WpXIlbD1OxSTrL2U/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyNzNmMzNjZTI2NzYwMDAxZTc1ZTQ2LmpwZWc.webp",
+      "contentId": "oVK7jM90WPxG6jK1xQB5GXrmJdYvg23y"
+    },
+    {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612202452SKFZZd:5mgZbM0DyoWGQPg1n9LPEn4Bap2N8P3Q",
+      "transactionDateIso": "2026-12-20T13:14:34.083Z",
+      "transactionDateLocal": "2026-12-20",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "O2H",
+      "fototreeName": "Paket Minggu Juli",
+      "filename": "O2H_8255.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/-g2t8XfeLvY-eqCU7k0527FaFIIGG7YleXfKA--k1Rw/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxNGIwYzQyOWZkNDkwMDAxZTFiMDllLmpwZWc.webp",
+      "contentId": "5mgZbM0DyoWGQPg1n9LPEn4Bap2N8P3Q"
+    },
+    {
       "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612209066bhShb8:lWp53ja72QZkvpVxKyMJG9KoM1PXyNAg",
       "transactionDateIso": "2026-12-20T12:47:21.736Z",
       "transactionDateLocal": "2026-12-20",
@@ -184,7 +216,7 @@
       ],
       "code3": "JNI",
       "fototreeName": "Paket Jumat Juli",
-      "filename": "91 foto klaim",
+      "filename": "188 foto klaim",
       "status": "WAITING_HIRES",
       "points": 4,
       "poolPoints": 4,
@@ -2982,7 +3014,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-20T13:08:22.989Z",
+  "updatedAt": "2026-12-20T13:18:21.262Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
