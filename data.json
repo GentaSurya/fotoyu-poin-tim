@@ -122,13 +122,13 @@
       "dailyPoints": [
         3,
         9,
-        19,
+        20,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 31
+      "totalPoints": 32
     },
     {
       "name": "YONA",
@@ -159,6 +159,22 @@
   ],
   "history": [
     {
+      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612209066bhShb8:lWp53ja72QZkvpVxKyMJG9KoM1PXyNAg",
+      "transactionDateIso": "2026-12-20T12:47:21.736Z",
+      "transactionDateLocal": "2026-12-20",
+      "saleType": "photo",
+      "memberNames": [
+        "JUNI"
+      ],
+      "code3": "JNI",
+      "fototreeName": "Paket Minggu Juli",
+      "filename": "JNI_9907.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/9X_Iws5qKaC9LEO_Hyr3suL2E8p6Z_d4fllEXiwnVLU/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyN2E0MGU0MjJlZWMwMDAxYWQxNDlkLmpwZWc.webp",
+      "contentId": "lWp53ja72QZkvpVxKyMJG9KoM1PXyNAg"
+    },
+    {
       "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612200395dIG9M7:xa0V4y19jnKwKr1yrKzaG5dXDbZWo7lY",
       "transactionDateIso": "2026-12-20T12:32:32.320Z",
       "transactionDateLocal": "2026-12-20",
@@ -185,7 +201,7 @@
       "code3": "WIN",
       "fototreeName": "Paket Minggu Juli",
       "filename": "WIN_3904.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/vTXO71KOzNYpTmt-LllPcr0nTJ9LpKhc8MZHuZ4kPwc/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyN2MyMTk0OWUzNGQwMDAxOGNiNTMyLmpwZWc.webp",
       "contentId": "J12QZxalLNvE7lx1xxjaG8mjKqVbnB3P"
@@ -233,7 +249,7 @@
       "code3": "WIN",
       "fototreeName": "Paket Minggu Juli",
       "filename": "WIN_4222.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/rbOaAmq7ezVtDpNLRjjetuAkESb-40-Eo6fiEoM9tyQ/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyN2MyMmY3ZWE1YTAwMDAxNDJkMjc3LmpwZWc.webp",
       "contentId": "aBgl14JvxKOw0XQ7QeZ6wyPZeYjN7bp0"
@@ -265,7 +281,7 @@
       "code3": "WIN",
       "fototreeName": "Paket Minggu Juli",
       "filename": "WIN_9193.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/8leLbZHn-aah2HJ8IQx1BVFfIMYVb6O03UU31Tv0XbY/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyNzJlNTE3ODdiYTIwMDAxNjdlOTY2LmpwZWc.webp",
       "contentId": "N4Oz2gq8LdxEVZ50x0PeEPYBvXj1K3oV"
@@ -281,7 +297,7 @@
       "code3": "FMN",
       "fototreeName": "Paket Minggu Juli",
       "filename": "FMN_0276.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/uaPJtqd2gmYDaEt7khuPAbzmk4sz4lXW4H2zOkAkk48/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyN2JmNGY5MTRmYjYwMDAxZTAxMDRhLmpwZWc.webp",
       "contentId": "qAlL0yW384VEaL9ML7ejkYZB5dKRz6e1"
@@ -297,7 +313,7 @@
       "code3": "ACE",
       "fototreeName": "Paket Minggu Juli",
       "filename": "ACE_0561.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/m31knk1vD1290de0atqll6a1tv-nXNAW8K6Jol46pds/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL29yaWdpbmFsLzZiMjdiODA2ODA2ZGRmMDAwMWY4YjJmYi5qcGVn.webp",
       "contentId": "3bJnYWrvK6OEJ4OdxvMnwlmaVBxXZqjz"
@@ -2948,7 +2964,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-20T12:38:21.989Z",
+  "updatedAt": "2026-12-20T12:48:22.191Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
