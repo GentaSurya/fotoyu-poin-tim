@@ -135,13 +135,13 @@
       "dailyPoints": [
         11,
         3,
-        24,
+        25,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 38
+      "totalPoints": 39
     },
     {
       "name": "YUBI",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612201891AS8ebG:xa0V4y19jnKwKr1jqaLDG5dXDbZWo7lY",
+      "transactionDateIso": "2026-12-20T10:20:38.510Z",
+      "transactionDateLocal": "2026-12-20",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "Paket Minggu Juli",
+      "filename": "WIN_4181.JPG",
+      "status": "PENDING",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/diTlRSwl8wBe-IF9ldPhaJBy0XRmBAgkb2mk4Sezdes/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyN2FjYWQ3ODdiYTIwMDAxNzM4MTUwLmpwZWc.webp",
+      "contentId": "xa0V4y19jnKwKr1jqaLDG5dXDbZWo7lY"
+    },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612201180Ctbcwh:QyPgMRXZq6NwzOAzb75nk59K7zWYan2V",
       "transactionDateIso": "2026-12-20T10:12:20.820Z",
@@ -297,7 +313,7 @@
       "code3": "WIN",
       "fototreeName": "Paket Minggu Juli",
       "filename": "WIN_1522.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/cHqwmAQaQWT98pgjhjR3xFJAHfAlKgRA9aH58CUwr2s/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyNzJhODM1ZjgyZGMwMDAxOTcxODlhLmpwZWc.webp",
       "contentId": "B9MLZxR38j7E378NVyXyEmJzn2vy1l6a"
@@ -2612,7 +2628,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-20T10:18:21.779Z",
+  "updatedAt": "2026-12-20T10:28:21.700Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
