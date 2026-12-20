@@ -135,13 +135,13 @@
       "dailyPoints": [
         11,
         3,
-        27,
+        28,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 41
+      "totalPoints": 42
     },
     {
       "name": "YUBI",
@@ -159,6 +159,22 @@
   ],
   "history": [
     {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612203449y95ux6:aBgl14JvxKOw0XQ7QeZ6wyPZeYjN7bp0",
+      "transactionDateIso": "2026-12-20T12:00:50.451Z",
+      "transactionDateLocal": "2026-12-20",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "Paket Minggu Juli",
+      "filename": "WIN_4222.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/rbOaAmq7ezVtDpNLRjjetuAkESb-40-Eo6fiEoM9tyQ/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyN2MyMmY3ZWE1YTAwMDAxNDJkMjc3LmpwZWc.webp",
+      "contentId": "aBgl14JvxKOw0XQ7QeZ6wyPZeYjN7bp0"
+    },
+    {
       "id": "item:af502dad-c156-4bd0-8213-b202d82151c6:0b54994b-d4cd-4013-8d5a-d27edad90e39:26122061080R7dGZ:3bJnYWrvK6OEJ4OWrPnJwlmaVBxXZqjz",
       "transactionDateIso": "2026-12-20T11:45:45.525Z",
       "transactionDateLocal": "2026-12-20",
@@ -169,7 +185,7 @@
       "code3": "FSL",
       "fototreeName": "Paket Minggu Juni",
       "filename": "FSL_2420.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/0dZzNaHR0qdozgZA1BhPdH2kPhPBZjK5vY9lvoS1OGI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyN2I5MzE2NjIwZGMwMDAxMDQ1ZWViLmpwZWc.webp",
       "contentId": "3bJnYWrvK6OEJ4OWrPnJwlmaVBxXZqjz"
@@ -2868,7 +2884,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-20T11:58:21.854Z",
+  "updatedAt": "2026-12-20T12:08:22.151Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
@@ -3248,7 +3264,7 @@
         "code3": "O2H",
         "fototreeName": "Paket Kamis Juli",
         "filename": "O2H_0644.JPG",
-        "status": "PENDING",
+        "status": "COMPLETED",
         "points": 1,
         "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/NGhcP6vUGi_jH0NJAtybNOJ3fSDJ_zrNpw4yGyAID08/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyM2I5ZTdkMTFiMzcwMDAxNjc3Mjg5LmpwZWc.webp",
         "contentId": "XbPKvmL0Nx4Gp149XzdRw679WVrMaRBD"
