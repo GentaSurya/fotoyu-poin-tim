@@ -201,7 +201,7 @@
       "code3": "O2H",
       "fototreeName": "Paket Minggu Juli",
       "filename": "O2H_9046.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/gW4PJBTpikztnjGcpdU6yx2bLgCGd5cOP6CYNXZNqfI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyNzQxYjdhNTMwMzUwMDAxYzlmM2FiLmpwZWc.webp",
       "contentId": "nbAW2zjK6gVGyANqPBrYG0RL8O1o94p7"
@@ -345,7 +345,7 @@
       "code3": "FMN",
       "fototreeName": "Paket Minggu Juli",
       "filename": "FMN_7382.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/P1mCQLOfg447CCF4ASie_UJUtNVSF-ObZXOtDLyf1Rg/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyN2NlMzE1YzNiODcwMDAxZTU1ODE1LmpwZWc.webp",
       "contentId": "r6v4DPWYO5gkAn0AZmbOEa7mx9KoZpbe"
@@ -3368,7 +3368,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-20T22:27:27.938Z",
+  "updatedAt": "2026-12-20T22:37:27.487Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
