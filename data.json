@@ -72,11 +72,11 @@
         4,
         12,
         6,
-        0,
+        1,
         0,
         0
       ],
-      "totalPoints": 23
+      "totalPoints": 24
     },
     {
       "name": "FAISAL",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612219707p99yje:PJrOWmn72KqkZ427qP8QGavbegDy6Ml8",
+      "transactionDateIso": "2026-12-21T23:49:12.624Z",
+      "transactionDateLocal": "2026-12-22",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "O2H",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "O2H_3354.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/QUkRXFnyOftNP7sd_oR-GwH4XJfyVFPnJ8xqSZuzI1Y/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTRkYWYyMTlkYjcwMDAxYjYzMTg2LmpwZWc.webp",
+      "contentId": "PJrOWmn72KqkZ427qP8QGavbegDy6Ml8"
+    },
     {
       "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:26122105793CFy7N:4yMZBN7lojWke4rxq6Z8wzrR3mbgAQ5O",
       "transactionDateIso": "2026-12-21T23:45:36.548Z",
@@ -3565,7 +3581,7 @@
       "code3": "ALD",
       "fototreeName": "Paket Selasa Juli",
       "filename": "ALD_9006.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/PuZu-5s-cTVT5Ha1MT_tNkOM_vBPAMobDR906JnTSgc/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyMDgxNmNmM2EyZTMwMDAxNWM4YzgzLmpwZWc.webp",
       "contentId": "gM1YO8Lo3nVGb32L4z5rwx50lbAdXQRv"
@@ -3960,7 +3976,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-21T23:46:32.723Z",
+  "updatedAt": "2026-12-21T23:56:32.516Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
