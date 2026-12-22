@@ -47,10 +47,10 @@
         16,
         12,
         3,
-        0,
+        1,
         0
       ],
-      "totalPoints": 48
+      "totalPoints": 49
     },
     {
       "name": "ASEP",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612226055nNOwkP:7mnMVX8o2Aak4QNmq1B3E6p54ZY3zbQJ",
+      "transactionDateIso": "2026-12-22T23:50:51.033Z",
+      "transactionDateLocal": "2026-12-23",
+      "saleType": "photo",
+      "memberNames": [
+        "ALDAN"
+      ],
+      "code3": "ALD",
+      "fototreeName": "Paket Rabu Juni",
+      "filename": "ALD_5225.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/hcWrSBHBat9eMRUsVKegvShPHkIH6dG04IDKSZmZv2M/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyYjBhNTk1ZjgyZGMwMDAxZTM3N2VkLmpwZWc.webp",
+      "contentId": "7mnMVX8o2Aak4QNmq1B3E6p54ZY3zbQJ"
+    },
     {
       "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612224450ANI85y:qPW7AgNKav4wWb2OoLagGX2mndozRe93",
       "transactionDateIso": "2026-12-22T14:59:34.231Z",
@@ -493,7 +509,7 @@
       "code3": "O2H",
       "fototreeName": "Bali Coast Trail 2026",
       "filename": "O2H_3354.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/QUkRXFnyOftNP7sd_oR-GwH4XJfyVFPnJ8xqSZuzI1Y/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTRkYWYyMTlkYjcwMDAxYjYzMTg2LmpwZWc.webp",
       "contentId": "PJrOWmn72KqkZ427qP8QGavbegDy6Ml8"
@@ -4300,7 +4316,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-22T23:45:36.700Z",
+  "updatedAt": "2026-12-22T23:55:36.748Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
