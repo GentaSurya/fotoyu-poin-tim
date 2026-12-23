@@ -201,7 +201,7 @@
       "code3": "WIN",
       "fototreeName": "Desa Adat Sanur",
       "filename": "WIN_4868.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/kdyk2c3t_XaxiZfJj2LNyJOXXVi2dQZ2shMcD4BO70I/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyOTQ2M2RiYWQyY2MwMDAxZDllOGE5LmpwZWc.webp",
       "contentId": "XbPKvmL0Nx4Gp14zvaWRw679WVrMaRBD"
@@ -4316,7 +4316,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-23T00:25:36.875Z",
+  "updatedAt": "2026-12-23T00:35:36.778Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
