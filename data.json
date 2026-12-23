@@ -169,7 +169,7 @@
       "code3": "ALD",
       "fototreeName": "Paket Rabu Juni",
       "filename": "ALD_5225.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/hcWrSBHBat9eMRUsVKegvShPHkIH6dG04IDKSZmZv2M/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyYjBhNTk1ZjgyZGMwMDAxZTM3N2VkLmpwZWc.webp",
       "contentId": "7mnMVX8o2Aak4QNmq1B3E6p54ZY3zbQJ"
@@ -4316,7 +4316,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-23T00:05:36.740Z",
+  "updatedAt": "2026-12-23T00:15:36.600Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
