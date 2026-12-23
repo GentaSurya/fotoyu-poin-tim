@@ -185,7 +185,7 @@
       "code3": "WIN",
       "fototreeName": "Desa Adat Sanur",
       "filename": "WIN_5062.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/0hkieERCmYSdKs0wYjnv0zPQLgxSBaNd1VFstRGUQkk/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyYmE3NjI1ZjgyZGMwMDAxZjU4M2EwLmpwZWc.webp",
       "contentId": "RyWeJMQlqOdkDj17V9A7G4m2n5xB806N"
@@ -201,7 +201,7 @@
       "code3": "WIN",
       "fototreeName": "Desa Adat Sanur",
       "filename": "WIN_5854.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/uLtNR1HZMZ-6Hq-J9_EYKKkXtjuVPO3r07HF_TouJiU/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyYmE3YzJjYmExM2MwMDAxNjNmMzRhLmpwZWc.webp",
       "contentId": "Xdjv70WpeODE8D5jWQPXEPLAyb8xVBQz"
@@ -4556,7 +4556,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-23T12:06:07.883Z",
+  "updatedAt": "2026-12-23T12:16:07.933Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
