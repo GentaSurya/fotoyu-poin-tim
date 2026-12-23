@@ -57,13 +57,13 @@
       "dailyPoints": [
         2,
         4,
-        11,
+        12,
         2,
-        3,
+        4,
         7,
         0
       ],
-      "totalPoints": 29
+      "totalPoints": 31
     },
     {
       "name": "DARMA",
@@ -138,10 +138,10 @@
         29,
         6,
         4,
-        5,
+        6,
         0
       ],
-      "totalPoints": 58
+      "totalPoints": 59
     },
     {
       "name": "YUBI",
@@ -301,6 +301,22 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/0hkieERCmYSdKs0wYjnv0zPQLgxSBaNd1VFstRGUQkk/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyYmE3NjI1ZjgyZGMwMDAxZjU4M2EwLmpwZWc.webp",
       "contentId": "RyWeJMQlqOdkDj17V9A7G4m2n5xB806N"
+    },
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:f76338e6-9c80-4be3-b3b7-1fd4385d4f6b:2612236231Vr3JZQ:jbxQ2Pa4pJWEjR8VPXdWEor3B89ROy1Y",
+      "transactionDateIso": "2026-12-23T11:11:14.389Z",
+      "transactionDateLocal": "2026-12-23",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "Momenmu",
+      "filename": "WIN_3063.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/EMhmjsGQtOW5SNKAeAb1jhodDAqS2_IqOH2jMG9rnys/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9KNG9BT1phMDg2Qld3bzlObUtORVJ5ZE03ZUQ5Z3JqTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmFlNjk5OTg5OTlkNjEwMDAxMmRjYmI1LmpwZWc.webp",
+      "contentId": "jbxQ2Pa4pJWEjR8VPXdWEor3B89ROy1Y"
     },
     {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612230471WmKD51:Xdjv70WpeODE8D5jWQPXEPLAyb8xVBQz",
@@ -557,6 +573,22 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/kdyk2c3t_XaxiZfJj2LNyJOXXVi2dQZ2shMcD4BO70I/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyOTQ2M2RiYWQyY2MwMDAxZDllOGE5LmpwZWc.webp",
       "contentId": "XbPKvmL0Nx4Gp14zvaWRw679WVrMaRBD"
+    },
+    {
+      "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:f76338e6-9c80-4be3-b3b7-1fd4385d4f6b:2612220497DOq21M:onVBMrDJ9XQw50OJb1QMGpj6d7ZgWP20",
+      "transactionDateIso": "2026-12-22T14:35:38.208Z",
+      "transactionDateLocal": "2026-12-22",
+      "saleType": "photo",
+      "memberNames": [
+        "ASEP"
+      ],
+      "code3": "SAA",
+      "fototreeName": "Momenmu",
+      "filename": "SAA_2065.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/tkBKxd5gZBu6onzomdbRXu1qkGDHxp5gF6f0GT9rBco/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9KNG9BT1phMDg2Qld3bzlObUtORVJ5ZE03ZUQ5Z3JqTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmFmZWRkYmYzNzdhYzEwMDAxODhiOTRhLmpwZWc.webp",
+      "contentId": "onVBMrDJ9XQw50OJb1QMGpj6d7ZgWP20"
     },
     {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612221612Q5Rd0A:xa0V4y19jnKwKr1Nox5vG5dXDbZWo7lY",
@@ -3271,6 +3303,22 @@
       "contentId": "R3pDjnZbyaPwroRJXQ6nkW0NJ6Lr9lBo"
     },
     {
+      "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:f76338e6-9c80-4be3-b3b7-1fd4385d4f6b:2612209898BW9a1y:ZLJjYmA6odDbEl8RmM8XEpRvxzK8OPgQ",
+      "transactionDateIso": "2026-12-20T01:51:14.054Z",
+      "transactionDateLocal": "2026-12-20",
+      "saleType": "photo",
+      "memberNames": [
+        "ASEP"
+      ],
+      "code3": "SAA",
+      "fototreeName": "Momenmu",
+      "filename": "SAA_9981.JPG",
+      "status": "COMPLETED",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/6mlgv0zaMjRckNvBWKnG4cgtqNjim21PQdt2_Oj2UZg/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9KNG9BT1phMDg2Qld3bzlObUtORVJ5ZE03ZUQ5Z3JqTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyOTViNTFjZGM2MWYwMDAxMjIyODVmLmpwZWc.webp",
+      "contentId": "ZLJjYmA6odDbEl8RmM8XEpRvxzK8OPgQ"
+    },
+    {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612202640wYPjJF:7mnMVX8o2Aak4QZAKpoVE6p54ZY3zbQJ",
       "transactionDateIso": "2026-12-20T01:47:16.916Z",
       "transactionDateLocal": "2026-12-20",
@@ -4668,7 +4716,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-23T23:39:22.204Z",
+  "updatedAt": "2026-12-23T23:46:18.499Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
@@ -4729,12 +4777,12 @@
           2,
           8,
           23,
-          10,
+          11,
           1,
           1,
           4
         ],
-        "totalPoints": 49
+        "totalPoints": 50
       },
       {
         "name": "DARMA",
@@ -4804,15 +4852,15 @@
       {
         "name": "YONA",
         "dailyPoints": [
-          1,
-          7,
+          2,
+          8,
           41,
           14,
           6,
           2,
           3
         ],
-        "totalPoints": 74
+        "totalPoints": 76
       },
       {
         "name": "YUBI",
@@ -8072,6 +8120,22 @@
         "contentId": "4oAOZa086BWwo94Oj86KERydM7eD9grj"
       },
       {
+        "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:f76338e6-9c80-4be3-b3b7-1fd4385d4f6b:2612139671MbJKDc:aBgl14JvxKOw0XvAo22MwyPZeYjN7bp0",
+        "transactionDateIso": "2026-12-13T16:48:20.746Z",
+        "transactionDateLocal": "2026-12-14",
+        "saleType": "photo",
+        "memberNames": [
+          "ASEP"
+        ],
+        "code3": "SAA",
+        "fototreeName": "Momenmu",
+        "filename": "SAA_4110.JPG",
+        "status": "COMPLETED",
+        "points": 1,
+        "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/hEbKZ-jl33sjrwnEJAykttfhbffWLZ970xplHw65POc/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9KNG9BT1phMDg2Qld3bzlObUtORVJ5ZE03ZUQ5Z3JqTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyMTI3NDU2NjIwZGMwMDAxODNmNWJjLmpwZWc.webp",
+        "contentId": "aBgl14JvxKOw0XvAo22MwyPZeYjN7bp0"
+      },
+      {
         "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612139113751yA8:blZMQPLq4mnkdlrmoAe0kjrzK5Nx3BA1",
         "transactionDateIso": "2026-12-13T16:46:03.199Z",
         "transactionDateLocal": "2026-12-14",
@@ -11198,6 +11262,22 @@
         "contentId": "rBWA0axgVzPkYqY1eP9ykqZ9NMOb8Dov"
       },
       {
+        "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:f76338e6-9c80-4be3-b3b7-1fd4385d4f6b:2612124868TzNjXN:YrBWA0axgVzPkYNLd7KNEqZ9NMOb8Dov",
+        "transactionDateIso": "2026-12-12T12:49:36.288Z",
+        "transactionDateLocal": "2026-12-12",
+        "saleType": "photo",
+        "memberNames": [
+          "YONA"
+        ],
+        "code3": "WIN",
+        "fototreeName": "Manahan Loop",
+        "filename": "WIN_8443.JPG",
+        "status": "COMPLETED",
+        "points": 1,
+        "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/RkQ4qOtpWOaX501BOFAkpqyoti9p1vTOtrGAKi00xF8/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9KNG9BT1phMDg2Qld3bzlObUtORVJ5ZE03ZUQ5Z3JqTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTBlNWIzZjZmOWYwMDAxNjU3ZWYzLmpwZWc.webp",
+        "contentId": "YrBWA0axgVzPkYNLd7KNEqZ9NMOb8Dov"
+      },
+      {
         "id": "pkg:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612123907za43z9:pkg",
         "transactionDateIso": "2026-12-12T12:20:10.236Z",
         "transactionDateLocal": "2026-12-12",
@@ -11537,6 +11617,22 @@
         "points": 1,
         "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/k9emKVarn0nfrTJDn_hGURyZ4zdd9-je9F3gLD1fYoU/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxYzg1YWRlNDhkM2YwMDAxMTVlZmM5LmpwZWc.webp",
         "contentId": "gM1YO8Lo3nVGb3mlL0JRwx50lbAdXQRv"
+      },
+      {
+        "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:f76338e6-9c80-4be3-b3b7-1fd4385d4f6b:2612117653Z02Neo:XoPyW87aOA1k2jbRg25Wk4MLg36vQBJz",
+        "transactionDateIso": "2026-12-11T15:03:55.250Z",
+        "transactionDateLocal": "2026-12-11",
+        "saleType": "photo",
+        "memberNames": [
+          "YONA"
+        ],
+        "code3": "WIN",
+        "fototreeName": "Momenmu",
+        "filename": "WIN_0242.JPG",
+        "status": "COMPLETED",
+        "points": 1,
+        "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Pi938a_11z8Uog8YDgSH02m96Feh6pJjIO90zaMfmcw/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9KNG9BT1phMDg2Qld3bzlObUtORVJ5ZE03ZUQ5Z3JqTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZTBmMDZjZDQ3ZjgwMDAxMGQyNGFjLmpwZWc.webp",
+        "contentId": "XoPyW87aOA1k2jbRg25Wk4MLg36vQBJz"
       },
       {
         "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:0b54994b-d4cd-4013-8d5a-d27edad90e39:26121124042yClta:oVK7jM90WPxG6jYmb2n6GXrmJdYvg23y",
