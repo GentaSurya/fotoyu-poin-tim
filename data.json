@@ -55,7 +55,7 @@
     {
       "name": "ASEP",
       "dailyPoints": [
-        0,
+        1,
         0,
         0,
         0,
@@ -63,7 +63,7 @@
         0,
         0
       ],
-      "totalPoints": 0
+      "totalPoints": 1
     },
     {
       "name": "DARMA",
@@ -159,6 +159,22 @@
   ],
   "history": [
     {
+      "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612241019RRf5dX:4zZoAOgp3YxwRD1OmxzNENyvDWKLVJ1R",
+      "transactionDateIso": "2026-12-24T23:46:24.770Z",
+      "transactionDateLocal": "2026-12-25",
+      "saleType": "photo",
+      "memberNames": [
+        "ASEP"
+      ],
+      "code3": "SAA",
+      "fototreeName": "Paket Kamis Juli",
+      "filename": "SAA_5818.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/LHoWjkJSidJZTTXXR6aMI6pWTISJ7Qw98aEtw8NTPiM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyYzVmM2VjYmExM2MwMDAxNzNlNjk3LmpwZWc.webp",
+      "contentId": "4zZoAOgp3YxwRD1OmxzNENyvDWKLVJ1R"
+    },
+    {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612247414YPKRwJ:jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y",
       "transactionDateIso": "2026-12-24T23:18:54.149Z",
       "transactionDateLocal": "2026-12-25",
@@ -175,7 +191,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-24T23:40:15.116Z",
+  "updatedAt": "2026-12-24T23:50:16.433Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
