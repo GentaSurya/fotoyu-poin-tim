@@ -133,7 +133,7 @@
     {
       "name": "YONA",
       "dailyPoints": [
-        0,
+        1,
         0,
         0,
         0,
@@ -141,7 +141,7 @@
         0,
         0
       ],
-      "totalPoints": 0
+      "totalPoints": 1
     },
     {
       "name": "YUBI",
@@ -157,8 +157,25 @@
       "totalPoints": 0
     }
   ],
-  "history": [],
-  "updatedAt": "2026-12-24T23:10:15.298Z",
+  "history": [
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612247414YPKRwJ:jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y",
+      "transactionDateIso": "2026-12-24T23:18:54.149Z",
+      "transactionDateLocal": "2026-12-25",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "Paket Jumat Juli",
+      "filename": "WIN_0794.JPG",
+      "status": "PENDING",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/VNySPm9GtRs0IbD0RCwEdQSx7_0jPOG9OJJ8LKjupWw/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyZGE4OTg2NDkxYjAwMDAxZmFiZTk0LmpwZWc.webp",
+      "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
+    }
+  ],
+  "updatedAt": "2026-12-24T23:20:15.401Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
