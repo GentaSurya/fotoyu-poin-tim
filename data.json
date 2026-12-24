@@ -126,9 +126,9 @@
         7,
         2,
         5,
-        0
+        1
       ],
-      "totalPoints": 56
+      "totalPoints": 57
     },
     {
       "name": "YONA",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612247938lvIdiR:jbxQ2Pa4pJWEjRLBOnBAEor3B89ROy1Y",
+      "transactionDateIso": "2026-12-24T08:31:42.801Z",
+      "transactionDateLocal": "2026-12-24",
+      "saleType": "photo",
+      "memberNames": [
+        "JUNI"
+      ],
+      "code3": "JNI",
+      "fototreeName": "ChromaTree",
+      "filename": "JNI_4343.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/OIv4kkWqyV5ZeMd_16_Fsui1-JeYU7B6fqduFD-_SyM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmFmMTE0YjA5ZTIwYmQwMDAxMmY1OWIzLmpwZWc.webp",
+      "contentId": "jbxQ2Pa4pJWEjRLBOnBAEor3B89ROy1Y"
+    },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612248757U1v67P:onVBMrDJ9XQw50AOv4P6Gpj6d7ZgWP20",
       "transactionDateIso": "2026-12-24T04:42:50.286Z",
@@ -191,8 +207,8 @@
       "points": 1,
       "poolPoints": 5,
       "participantCount": 5,
-      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Weyrqze9a4XbvSjtq6z2ttNsozkzfAgJi0tFZ-x4UNA/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGIwZTU3MzdiMjkwMDAxMjFiMTc4LmpwZWc.webp",
-      "contentId": "e3Rpm1927rawq4vB6nzBGzdWKDAByN8j"
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/xqTI1gOy4DByN0zrSDEeE7fswoBVW11N6aFpgH2lcTE/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGIwZTNlYTlmMWUwMDAxY2I1ZGU0LmpwZWc.webp",
+      "contentId": "B9MLZxR38j7E37qPzbz9EmJzn2vy1l6a"
     },
     {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612241083uz3dX8:XoPyW87aOA1k2jKJJB4Bk4MLg36vQBJz",
@@ -4932,7 +4948,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-24T08:30:57.763Z",
+  "updatedAt": "2026-12-24T09:14:53.996Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
