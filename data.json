@@ -158,7 +158,7 @@
     }
   ],
   "history": [],
-  "updatedAt": "2026-12-24T23:00:15.206Z",
+  "updatedAt": "2026-12-24T23:10:15.298Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
@@ -394,7 +394,7 @@
         "code3": "SAA",
         "fototreeName": "Paket Kamis Juli",
         "filename": "SAA_2252.JPG",
-        "status": "WAITING_HIRES",
+        "status": "PENDING",
         "points": 1,
         "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/MMDJy-qFg_lXYKqi7rhfQYF2FSdyrq_AiAOdKQs6tUw/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyY2ZjYjRhZWM3ZWEwMDAxYjVmMzVlLmpwZWc.webp",
         "contentId": "r6v4DPWYO5gkAn1l1g1ZEa7mx9KoZpbe"
