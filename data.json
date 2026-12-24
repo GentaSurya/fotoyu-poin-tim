@@ -74,9 +74,9 @@
         6,
         5,
         0,
-        0
+        1
       ],
-      "totalPoints": 28
+      "totalPoints": 29
     },
     {
       "name": "FAISAL",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612241083uz3dX8:XoPyW87aOA1k2jKJJB4Bk4MLg36vQBJz",
+      "transactionDateIso": "2026-12-24T02:02:29.972Z",
+      "transactionDateLocal": "2026-12-24",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "O2H",
+      "fototreeName": "Paket Kamis Juli",
+      "filename": "O2H_1564.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/aSmpPWcQ4I4D2GmvyooIj9oK4lypzQ4U4XPqGlOf9w4/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyYzZjZmM5ZTJmMWEwMDAxODhlYjNmLmpwZWc.webp",
+      "contentId": "XoPyW87aOA1k2jKJJB4Bk4MLg36vQBJz"
+    },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612241269zMcpqf:Z0AjWQoxgbOExZxA9ZNMwmzpV8qeY6lP",
       "transactionDateIso": "2026-12-24T01:52:56.869Z",
@@ -649,7 +665,7 @@
       "code3": "VAD",
       "fototreeName": "-",
       "filename": "VAD_5411.mp4",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 2,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/uGZSiEFmkXC8aWkJXVEU6-eLqkKNO47ceaHseEpCnYw/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvdmlkZW9zL29yaWdpbmFsL3RodW1ibmFpbC82YjJiMTUyMGJlNDFlZTAwMDE2YzdmNTQuanBn.webp",
       "contentId": "QyPgMRXZq6NwzO4o3Lzlk59K7zWYan2V"
@@ -4860,7 +4876,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-24T01:55:39.534Z",
+  "updatedAt": "2026-12-24T02:05:39.381Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
