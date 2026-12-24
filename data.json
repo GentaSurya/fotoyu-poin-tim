@@ -48,9 +48,9 @@
         12,
         3,
         4,
-        4
+        5
       ],
-      "totalPoints": 56
+      "totalPoints": 57
     },
     {
       "name": "ASEP",
@@ -74,9 +74,9 @@
         6,
         5,
         0,
-        1
+        2
       ],
-      "totalPoints": 29
+      "totalPoints": 30
     },
     {
       "name": "FAISAL",
@@ -113,9 +113,9 @@
         4,
         3,
         0,
-        1
+        2
       ],
-      "totalPoints": 32
+      "totalPoints": 33
     },
     {
       "name": "JUNI",
@@ -221,6 +221,26 @@
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/IMAK7v2f56hXkS2kkIVPmQgUyT5L0ebVqV-xNO1AyPM/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyYzc5MGQ0OWUzNGQwMDAxZGFkNWEyLmpwZWc.webp",
       "contentId": "onVBMrDJ9XQw50ApPLrbGpj6d7ZgWP20"
+    },
+    {
+      "id": "pkg:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612247521QfSSn1:pkg",
+      "transactionDateIso": "2026-12-24T01:23:18.430Z",
+      "transactionDateLocal": "2026-12-24",
+      "saleType": "package",
+      "memberNames": [
+        "ALDAN",
+        "DARMA",
+        "FERMAN"
+      ],
+      "code3": "ALD, FMN, GEN, INF, O2H",
+      "fototreeName": "Bali Coast Trail 2026",
+      "filename": "60 foto klaim",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "poolPoints": 5,
+      "participantCount": 5,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Zq6D1EkDi9A6VCa8ygtsG1P6Ba53eVklZj0U_5lAaj0/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZDAwOWU5MDc3NzkwMDAxMjc0OGZiLmpwZWc.webp",
+      "contentId": "XOlBnJYA0dKEnRr5nx2aEmaZ34pz1PxM"
     },
     {
       "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612248655Ong8AT:qPW7AgNKav4wWblnO9poGX2mndozRe93",
@@ -4876,7 +4896,7 @@
       "contentId": "XbPKvmL0Nx4Gp149mMxWw679WVrMaRBD"
     }
   ],
-  "updatedAt": "2026-12-24T02:05:39.381Z",
+  "updatedAt": "2026-12-24T02:15:39.406Z",
   "previousWeek": {
     "weekStart": "2026-12-11",
     "weekEnd": "2026-12-17",
