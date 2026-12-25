@@ -329,7 +329,7 @@
       "code3": "VFN",
       "fototreeName": "-",
       "filename": "VFN_6945.mp4",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 2,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/caBVpklM2vrqaxzc1uWj_5vLEVDS0clY4ne9pBrOovw/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvdmlkZW9zL29yaWdpbmFsL3RodW1ibmFpbC82YjFlMjE1NTk4YTRmNTAwMDEzOWNhMmUuanBn.webp",
       "contentId": "Rq71Qovb0eAkN6V3qAXAkjp2WdDBym9O"
@@ -1055,7 +1055,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-25T21:49:43.488Z",
+  "updatedAt": "2026-12-25T21:55:56.176Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
