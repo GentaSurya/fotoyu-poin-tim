@@ -69,14 +69,14 @@
       "name": "DARMA",
       "dailyPoints": [
         1,
-        2,
+        3,
         0,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 3
+      "totalPoints": 4
     },
     {
       "name": "FAISAL",
@@ -147,17 +147,49 @@
       "name": "YUBI",
       "dailyPoints": [
         7,
-        0,
+        1,
         0,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 7
+      "totalPoints": 8
     }
   ],
   "history": [
+    {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612250566FhZoWH:LJjYmA6odDbElbNQ1nqXwpRvxzK8OPgQ",
+      "transactionDateIso": "2026-12-25T23:53:54.811Z",
+      "transactionDateLocal": "2026-12-26",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "O2H",
+      "fototreeName": "Paket Sabtu Juli",
+      "filename": "O2H_7487.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/e64t9xPViXUCXLlSkj3ef6it2bDZ0-hDkch3GYalRds/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyZWY4NWY2ZGJhNzAwMDAxZGZlNGRlLmpwZWc.webp",
+      "contentId": "LJjYmA6odDbElbNQ1nqXwpRvxzK8OPgQ"
+    },
+    {
+      "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612258319awYAiP:a1vg0n4YxAKkP1pylp5dERdBZeMNPQLJ",
+      "transactionDateIso": "2026-12-25T23:52:22.055Z",
+      "transactionDateLocal": "2026-12-26",
+      "saleType": "photo",
+      "memberNames": [
+        "YUBI"
+      ],
+      "code3": "YBI",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "YBI_6083.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/uNog3KdXK10XfyRLXAdwzIJnIoUVtkLy93gteecwI-8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyZTUyNGQ2ZGJhNzAwMDAxZGJmMjY2LmpwZWc.webp",
+      "contentId": "a1vg0n4YxAKkP1pylp5dERdBZeMNPQLJ"
+    },
     {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612251294CVS3gw:Z0AjWQoxgbOExZr6gLDVwmzpV8qeY6lP",
       "transactionDateIso": "2026-12-25T16:10:44.703Z",
@@ -1055,7 +1087,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-25T23:46:30.715Z",
+  "updatedAt": "2026-12-25T23:56:31.042Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
@@ -1635,7 +1667,7 @@
         "code3": "ALD",
         "fototreeName": "Paket Kamis Juni",
         "filename": "ALD_9232.JPG",
-        "status": "PENDING",
+        "status": "COMPLETED",
         "points": 1,
         "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/_CElEGV44dM6jB694IPd3IfBONAlwjof6uS78Ks0o2U/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyYzYxNmJjZGM2MWYwMDAxNWE5N2Q1LmpwZWc.webp",
         "contentId": "xa0V4y19jnKwKr47MAVDG5dXDbZWo7lY"
