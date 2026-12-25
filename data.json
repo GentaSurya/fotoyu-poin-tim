@@ -120,7 +120,7 @@
     {
       "name": "JUNI",
       "dailyPoints": [
-        5,
+        6,
         0,
         0,
         0,
@@ -128,7 +128,7 @@
         0,
         0
       ],
-      "totalPoints": 5
+      "totalPoints": 6
     },
     {
       "name": "YONA",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:26122591155zcHh3:onVBMrDJ9XQw50A2162bGpj6d7ZgWP20",
+      "transactionDateIso": "2026-12-25T02:23:31.262Z",
+      "transactionDateLocal": "2026-12-25",
+      "saleType": "photo",
+      "memberNames": [
+        "JUNI"
+      ],
+      "code3": "JNI",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "JNI_8444.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/rS9v45fpj38kxj98uxd1bZYdFDr2it8F1YeV-ViHk1c/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyZGMyOTY2ZGJhNzAwMDAxY2VkZWUwLmpwZWc.webp",
+      "contentId": "onVBMrDJ9XQw50A2162bGpj6d7ZgWP20"
+    },
     {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612258021lgxwZq:PJrOWmn72KqkZ4yv0AyeGavbegDy6Ml8",
       "transactionDateIso": "2026-12-25T02:07:09.631Z",
@@ -351,7 +367,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-25T02:22:06.464Z",
+  "updatedAt": "2026-12-25T02:24:57.818Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
