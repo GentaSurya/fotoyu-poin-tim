@@ -233,7 +233,7 @@
       "code3": "ACE",
       "fototreeName": "Paket Sabtu Juli",
       "filename": "ACE_1418.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/53mgHDzDphIs5MQr6UnMEUKir1OdcvZYaQsgPWpXw1U/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyNjZlMjQ5MTRmYjYwMDAxYzhhMGJiLmpwZWc.webp",
       "contentId": "r6v4DPWYO5gkAn0Qv913Ea7mx9KoZpbe"
@@ -505,7 +505,7 @@
       "code3": "ACE",
       "fototreeName": "Paket Sabtu Juli",
       "filename": "ACE_1442.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/4zq2dMJLbrYVrBxgwfgAQ6oaOaNdZehcHP4-r9QxPDc/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyNjZlMGU5ZThkOTgwMDAxYjU1MWRhLmpwZWc.webp",
       "contentId": "4zZoAOgp3YxwRDNx8Q2WENyvDWKLVJ1R"
@@ -751,7 +751,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-25T10:24:51.256Z",
+  "updatedAt": "2026-12-25T10:29:14.942Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
