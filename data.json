@@ -108,14 +108,14 @@
       "name": "FERMAN",
       "dailyPoints": [
         10,
-        2,
+        3,
         0,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 12
+      "totalPoints": 13
     },
     {
       "name": "JUNI",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612263970FDwrC5:lWp53ja72QZkvp1eMZpqG9KoM1PXyNAg",
+      "transactionDateIso": "2026-12-26T01:34:30.548Z",
+      "transactionDateLocal": "2026-12-26",
+      "saleType": "photo",
+      "memberNames": [
+        "FERMAN"
+      ],
+      "code3": "FMN",
+      "fototreeName": "Paket Sabtu Juli",
+      "filename": "FMN_2519.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/7hSjJjf1U7r-9D0fus-DiYcbdzeOfhQp053ezZOAWL8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyZjE2MzIzMDQ0OTMwMDAxOTYxYzdmLmpwZWc.webp",
+      "contentId": "lWp53ja72QZkvp1eMZpqG9KoM1PXyNAg"
+    },
     {
       "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:0b54994b-d4cd-4013-8d5a-d27edad90e39:26122692755OGIed:5xLOdKvo49aEBY1aADO4k0n6BJVQjqWY",
       "transactionDateIso": "2026-12-26T01:02:50.877Z",
@@ -1151,7 +1167,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-26T01:26:31.078Z",
+  "updatedAt": "2026-12-26T01:36:31.267Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
