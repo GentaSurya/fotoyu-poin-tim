@@ -69,14 +69,14 @@
       "name": "DARMA",
       "dailyPoints": [
         1,
-        10,
+        11,
         0,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 11
+      "totalPoints": 12
     },
     {
       "name": "FAISAL",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:26122662769Tz2ZF:7mnMVX8o2Aak4Qg7AOQeE6p54ZY3zbQJ",
+      "transactionDateIso": "2026-12-26T13:45:20.938Z",
+      "transactionDateLocal": "2026-12-26",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "O2H",
+      "fototreeName": "Ubud Running Festival 2026",
+      "filename": "O2H_0235.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/iXJm8teauEJw-ECiMfL6wEMkwuhIbXaktQXTcH5ISbk/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwMjY1NjlhNjQ4YzkwMDAxMTcxMDcxLmpwZWc.webp",
+      "contentId": "7mnMVX8o2Aak4Qg7AOQeE6p54ZY3zbQJ"
+    },
     {
       "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612260427zSBQPs:6yZDMYRevzbE9QXoVM66E1W4x2gAqXO9",
       "transactionDateIso": "2026-12-26T13:00:52.394Z",
@@ -697,7 +713,7 @@
       "code3": "VBI",
       "fototreeName": "-",
       "filename": "VBI_7346.mp4",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 2,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/-QDCGJFs4i3QzraNBKwshD6_lStDMFfVQHVRUCSm09g/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvdmlkZW9zL29yaWdpbmFsL3RodW1ibmFpbC82YjEzNGE5YjlkMDJkMjAwMDFiMjVhNTcuanBn.webp",
       "contentId": "XoPyW87aOA1k2jLMLbrYk4MLg36vQBJz"
@@ -1535,7 +1551,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-26T13:35:46.910Z",
+  "updatedAt": "2026-12-26T13:45:46.739Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
