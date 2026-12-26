@@ -95,14 +95,14 @@
       "name": "FENDI",
       "dailyPoints": [
         8,
-        0,
+        1,
         0,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 8
+      "totalPoints": 9
     },
     {
       "name": "FERMAN",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:261226748205BYdb:RyWeJMQlqOdkDj1VebAqG4m2n5xB806N",
+      "transactionDateIso": "2026-12-26T08:06:25.664Z",
+      "transactionDateLocal": "2026-12-26",
+      "saleType": "photo",
+      "memberNames": [
+        "FENDI"
+      ],
+      "code3": "ACE",
+      "fototreeName": "Paket Jumat Juli",
+      "filename": "ACE_0505.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ZqCcQW_miYf8Z8BzBrBN_7kCSTipo_HXxZtV7fKSKG0/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyZTUwMmEwZDZiMTQwMDAxYThhYTI2LmpwZWc.webp",
+      "contentId": "RyWeJMQlqOdkDj1VebAqG4m2n5xB806N"
+    },
     {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612261462wbz3c3:Zred57vjp8BGXgWJMOO8EDNA29LM0xal",
       "transactionDateIso": "2026-12-26T05:36:27.480Z",
@@ -1311,7 +1327,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-26T08:01:00.217Z",
+  "updatedAt": "2026-12-26T08:11:00.372Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
