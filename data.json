@@ -135,13 +135,13 @@
       "dailyPoints": [
         10,
         4,
-        36,
+        37,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 50
+      "totalPoints": 51
     },
     {
       "name": "YUBI",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612272323vLWzBN:xa0V4y19jnKwKr4JJRAOG5dXDbZWo7lY",
+      "transactionDateIso": "2026-12-27T14:30:54.296Z",
+      "transactionDateLocal": "2026-12-27",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "Paket Minggu Juli",
+      "filename": "WIN_2721.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/uWXZd3SvnQrXr3nCyXkn7SXOT342Xu8A4VoZ_AIDCzc/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDVjOWE2ZGJhNzAwMDAxZjkzNzljLmpwZWc.webp",
+      "contentId": "xa0V4y19jnKwKr4JJRAOG5dXDbZWo7lY"
+    },
     {
       "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612272971iEMYSg:Xdjv70WpeODE8D5npm4XEPLAyb8xVBQz",
       "transactionDateIso": "2026-12-27T14:07:47.800Z",
@@ -3695,7 +3711,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-27T14:22:52.302Z",
+  "updatedAt": "2026-12-27T14:32:52.173Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
