@@ -713,7 +713,7 @@
       "code3": "JNI",
       "fototreeName": "ChromaTree",
       "filename": "JNI_7503.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/WoSdSkT3lXrVGLUpubsKnr0Oht_gjwUpVk-gTWI4vKE/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDhjZjg4ODNhZGQwMDAxOTViNTA4LmpwZWc.webp",
       "contentId": "4yMZBN7lojWke4W7Q8JLwzrR3mbgAQ5O"
@@ -857,7 +857,7 @@
       "code3": "JNI",
       "fototreeName": "ChromaTree",
       "filename": "JNI_4151.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/MhRk8COxFcgcr2Uxjem2-lakKxRphGO_1iYUWplbWxI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDc1MGI4ODNhZGQwMDAxOTIxNGE3LmpwZWc.webp",
       "contentId": "RyWeJMQlqOdkDj15AbK5G4m2n5xB806N"
@@ -3503,7 +3503,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-27T12:32:52.141Z",
+  "updatedAt": "2026-12-27T12:42:51.891Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
