@@ -233,7 +233,7 @@
       "code3": "WIN",
       "fototreeName": "Paket Minggu Juli",
       "filename": "WIN_3653.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/EeNcdGZXxQdtDJd0qkLy3Igln2QMhyAMl8i0cUEtc5Q/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDVkMmQxMmUzMTAwMDAxYzE3ZWMyLmpwZWc.webp",
       "contentId": "J12QZxalLNvE7lzMajn3G8mjKqVbnB3P"
@@ -2847,7 +2847,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-27T07:11:27.519Z",
+  "updatedAt": "2026-12-27T07:12:50.620Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
