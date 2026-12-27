@@ -96,13 +96,13 @@
       "dailyPoints": [
         8,
         1,
-        8,
+        9,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 17
+      "totalPoints": 18
     },
     {
       "name": "FERMAN",
@@ -122,13 +122,13 @@
       "dailyPoints": [
         12,
         6,
-        7,
+        8,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 25
+      "totalPoints": 26
     },
     {
       "name": "YONA",
@@ -158,6 +158,38 @@
     }
   ],
   "history": [
+    {
+      "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612278432dMiA1G:PJrOWmn72KqkZ4yoRPyVGavbegDy6Ml8",
+      "transactionDateIso": "2026-12-27T10:02:29.855Z",
+      "transactionDateLocal": "2026-12-27",
+      "saleType": "photo",
+      "memberNames": [
+        "FENDI"
+      ],
+      "code3": "ACE",
+      "fototreeName": "Paket Minggu Juli",
+      "filename": "ACE_1139.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/kX-_QEPg6uJLpKRlum8_7z2pepvPB2Wep0GwtJblFCY/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDc0ZmM3NDE0ZjAwMDAxMGNkNzczLmpwZWc.webp",
+      "contentId": "PJrOWmn72KqkZ4yoRPyVGavbegDy6Ml8"
+    },
+    {
+      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612277928iytUUv:WXxR0bzyMe3GmWAy7my3k7YPNVl58mQO",
+      "transactionDateIso": "2026-12-27T09:55:29.076Z",
+      "transactionDateLocal": "2026-12-27",
+      "saleType": "photo",
+      "memberNames": [
+        "JUNI"
+      ],
+      "code3": "JNI",
+      "fototreeName": "Paket Minggu Juli",
+      "filename": "JNI_0084.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/SaeFSOVOSJBHEp3BIzoOlf38yih-Oq1_6iAjOtwln8k/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDVmYjZlMzE1OWEwMDAxMTBjNzIyLmpwZWc.webp",
+      "contentId": "WXxR0bzyMe3GmWAy7my3k7YPNVl58mQO"
+    },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612272297u3EnJC:jbxQ2Pa4pJWEjRKP39VAEor3B89ROy1Y",
       "transactionDateIso": "2026-12-27T09:31:08.849Z",
@@ -3135,7 +3167,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-27T09:52:51.483Z",
+  "updatedAt": "2026-12-27T10:02:51.443Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
