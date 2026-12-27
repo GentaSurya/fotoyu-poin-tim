@@ -83,13 +83,13 @@
       "dailyPoints": [
         0,
         1,
-        5,
+        6,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 6
+      "totalPoints": 7
     },
     {
       "name": "FENDI",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:af502dad-c156-4bd0-8213-b202d82151c6:0b54994b-d4cd-4013-8d5a-d27edad90e39:26122779222b3b9c:LJjYmA6odDbElbN5zV3bwpRvxzK8OPgQ",
+      "transactionDateIso": "2026-12-27T05:42:01.730Z",
+      "transactionDateLocal": "2026-12-27",
+      "saleType": "photo",
+      "memberNames": [
+        "FAISAL"
+      ],
+      "code3": "FSL",
+      "fototreeName": "Paket Minggu Juli",
+      "filename": "FSL_7359.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/xNQuXkeYxyFyzMxUc4iFKAzAai-ZjMOroE83tA5QKZU/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDczZGRlMjg5YTMwMDAxOWRmYTZlLmpwZWc.webp",
+      "contentId": "LJjYmA6odDbElbN5zV3bwpRvxzK8OPgQ"
+    },
     {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612275958X80r36:5xLOdKvo49aEBY1ZlBAgk0n6BJVQjqWY",
       "transactionDateIso": "2026-12-27T05:29:40.740Z",
@@ -2655,7 +2671,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-27T05:33:58.108Z",
+  "updatedAt": "2026-12-27T05:43:58.487Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
