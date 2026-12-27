@@ -70,13 +70,13 @@
       "dailyPoints": [
         1,
         12,
-        27,
+        28,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 40
+      "totalPoints": 41
     },
     {
       "name": "FAISAL",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612270132FS2gR5:6yZDMYRevzbE9QJ7XWZOE1W4x2gAqXO9",
+      "transactionDateIso": "2026-12-27T12:09:30.339Z",
+      "transactionDateLocal": "2026-12-27",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "O2H",
+      "fototreeName": "Paket Jumat Juni",
+      "filename": "O2H_3192.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/4RxgjxlBIx8lKsanr6RgX14p48JTPo8xAZtNWpVDhjQ/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDdkYWMyYTQ4MzEwMDAxN2ExMzAzLmpwZWc.webp",
+      "contentId": "6yZDMYRevzbE9QJ7XWZOE1W4x2gAqXO9"
+    },
     {
       "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612275994th71ra:qAlL0yW384VEaL7BnRADkYZB5dKRz6e1",
       "transactionDateIso": "2026-12-27T11:45:06.170Z",
@@ -1097,7 +1113,7 @@
       "code3": "JNI",
       "fototreeName": "ChromaTree",
       "filename": "JNI_2222.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/T-T7wVzLwiudVYeGR9TKnF4LxM27gYiJGve4wQdSJRw/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDkxMDQ2ZGJhNzAwMDAxMDQ0M2E0LmpwZWc.webp",
       "contentId": "rBWA0axgVzPkYqWN61MykqZ9NMOb8Dov"
@@ -3471,7 +3487,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-27T12:02:52.261Z",
+  "updatedAt": "2026-12-27T12:12:51.814Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
