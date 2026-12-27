@@ -617,7 +617,7 @@
       "code3": "VBI",
       "fototreeName": "-",
       "filename": "VBI_9830.mp4",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 2,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/lFfsSegy_In3u2t2CPnOr_syBSzcYugjEKgIIXFb7sw/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvdmlkZW9zL29yaWdpbmFsL3RodW1ibmFpbC82YjMwZTYwZWVkYjZmYTAwMDE1NTU5MTYuanBn.webp",
       "contentId": "XOlBnJYA0dKEnRyReJQpEmaZ34pz1PxM"
@@ -3727,7 +3727,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-27T15:02:50.925Z",
+  "updatedAt": "2026-12-27T15:10:26.122Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
