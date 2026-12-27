@@ -70,13 +70,13 @@
       "dailyPoints": [
         1,
         12,
-        0,
+        1,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 13
+      "totalPoints": 14
     },
     {
       "name": "FAISAL",
@@ -135,13 +135,13 @@
       "dailyPoints": [
         10,
         4,
-        18,
+        19,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 32
+      "totalPoints": 33
     },
     {
       "name": "YUBI",
@@ -158,6 +158,38 @@
     }
   ],
   "history": [
+    {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612278795Bh1uDt:Z0AjWQoxgbOExZrzp81KwmzpV8qeY6lP",
+      "transactionDateIso": "2026-12-27T03:13:43.493Z",
+      "transactionDateLocal": "2026-12-27",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "O2H",
+      "fototreeName": "Paket Jumat Juni",
+      "filename": "O2H_8391.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/WPYzCl30iBpE58AP30PrYo1dCr1BvnnCYnsEoYPgWeQ/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDdlZmFlZGI2ZmEwMDAxNTEwMmFiLmpwZWc.webp",
+      "contentId": "Z0AjWQoxgbOExZrzp81KwmzpV8qeY6lP"
+    },
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612272021XLPQu6:Rq71Qovb0eAkN6yRo5QAkjp2WdDBym9O",
+      "transactionDateIso": "2026-12-27T03:06:01.333Z",
+      "transactionDateLocal": "2026-12-27",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "Paket Minggu Juli",
+      "filename": "WIN_6886.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/lUlqjkZpZmD_3UfK8rNF5cG1A39U_6KG-wTADpfUoLw/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDU1MzVlODljNGEwMDAxYWE0NmRhLmpwZWc.webp",
+      "contentId": "Rq71Qovb0eAkN6yRo5QAkjp2WdDBym9O"
+    },
     {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612270716U1Vd9B:B9MLZxR38j7E37x3J3VxEmJzn2vy1l6a",
       "transactionDateIso": "2026-12-27T02:54:22.829Z",
@@ -1849,7 +1881,7 @@
       "code3": "YBI",
       "fototreeName": "Desa Adat Sanur",
       "filename": "YBI_5798.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Lx4kwzNMsiQmcxDs0cR15LMjeID_rx_OTFis3l2pnLs/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyZGNiMWM4ZGU3NzEwMDAxMmM1NjgxLmpwZWc.webp",
       "contentId": "Od4xMa526o0Ggz83yJ15EDy9mQjWZ8Ye"
@@ -2063,7 +2095,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-27T03:03:58.084Z",
+  "updatedAt": "2026-12-27T03:13:57.790Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
