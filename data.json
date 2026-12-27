@@ -70,13 +70,13 @@
       "dailyPoints": [
         1,
         12,
-        30,
+        31,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 43
+      "totalPoints": 44
     },
     {
       "name": "FAISAL",
@@ -148,16 +148,48 @@
       "dailyPoints": [
         7,
         5,
-        8,
+        9,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 20
+      "totalPoints": 21
     }
   ],
   "history": [
+    {
+      "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612272971iEMYSg:Xdjv70WpeODE8D5npm4XEPLAyb8xVBQz",
+      "transactionDateIso": "2026-12-27T14:07:47.800Z",
+      "transactionDateLocal": "2026-12-27",
+      "saleType": "photo",
+      "memberNames": [
+        "YUBI"
+      ],
+      "code3": "YBI",
+      "fototreeName": "Paket Minggu Juli",
+      "filename": "YBI_7885.JPG",
+      "status": "PENDING",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/-cO_8YYJEiGxCTTcmC4QtfFnY8lE7_0KYPJLz0E7v0c/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMTFiYmZmODlhNzQwMDAxZDlmZTA1LmpwZWc.webp",
+      "contentId": "Xdjv70WpeODE8D5npm4XEPLAyb8xVBQz"
+    },
+    {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612273865BLN3r8:J12QZxalLNvE7lzaLMzdG8mjKqVbnB3P",
+      "transactionDateIso": "2026-12-27T14:04:28.874Z",
+      "transactionDateLocal": "2026-12-27",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "O2H",
+      "fototreeName": "Paket Jumat Juni",
+      "filename": "O2H_4727.JPG",
+      "status": "PENDING",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/IsJt2NfcMzgwrX-VSvd-A7MjOOy9bKb3Yx5Ywq2w-_c/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMTFiMjI2YzFhODEwMDAxYTVlNmFhLmpwZWc.webp",
+      "contentId": "J12QZxalLNvE7lzaLMzdG8mjKqVbnB3P"
+    },
     {
       "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612275266I4bBTH:6yZDMYRevzbE9QJ2j918E1W4x2gAqXO9",
       "transactionDateIso": "2026-12-27T13:45:00.465Z",
@@ -2281,7 +2313,7 @@
       "code3": "O2H",
       "fototreeName": "Ubud Running Festival 2026",
       "filename": "O2H_0235.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/iXJm8teauEJw-ECiMfL6wEMkwuhIbXaktQXTcH5ISbk/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwMjY1NjlhNjQ4YzkwMDAxMTcxMDcxLmpwZWc.webp",
       "contentId": "7mnMVX8o2Aak4Qg7AOQeE6p54ZY3zbQJ"
@@ -3663,7 +3695,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-27T14:02:52.241Z",
+  "updatedAt": "2026-12-27T14:12:52.006Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
