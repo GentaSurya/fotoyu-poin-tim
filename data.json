@@ -184,7 +184,7 @@
       ],
       "code3": "FSL, GEN, MKS",
       "fototreeName": "Paket Minggu Juli",
-      "filename": "12 foto klaim",
+      "filename": "13 foto klaim",
       "status": "WAITING_HIRES",
       "points": 2,
       "poolPoints": 7,
@@ -3163,7 +3163,7 @@
       "code3": "JNI",
       "fototreeName": "Paket Jumat Juli",
       "filename": "JNI_7007.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/sv5KCQOQFi6x4T469ic7kYjd-qmdZ1oTmvWu3CD4QNY/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyZjlhYWE0OWUzNGQwMDAxMTBiNzAyLmpwZWc.webp",
       "contentId": "rBWA0axgVzPkYqWA36PmkqZ9NMOb8Dov"
@@ -4577,7 +4577,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-28T14:23:08.504Z",
+  "updatedAt": "2026-12-28T14:33:09.115Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
