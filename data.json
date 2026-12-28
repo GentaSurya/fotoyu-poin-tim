@@ -473,7 +473,7 @@
       "code3": "JNI",
       "fototreeName": "Paket Minggu Juli",
       "filename": "JNI_7953.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/75kwBZhof1UQZnWaBZ8MLHDIIjaY7RogYSR5-p3OWvM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDVlYWU4ODNhZGQwMDAxOGIzYmRiLmpwZWc.webp",
       "contentId": "4yMZBN7lojWke4WzaYX7wzrR3mbgAQ5O"
@@ -489,7 +489,7 @@
       "code3": "JNI",
       "fototreeName": "Paket Minggu Juli",
       "filename": "JNI_7952.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/aPqCvTBOgkwRZ-NSY14nU7WesZXNGPtIXz93GGjCV5k/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDVlYTk3NDE0ZjAwMDAxMDVlODZmLmpwZWc.webp",
       "contentId": "4yMZBN7lojWke4WzaRL0wzrR3mbgAQ5O"
@@ -2265,7 +2265,7 @@
       "code3": "FSL",
       "fototreeName": "Paket Minggu Juli",
       "filename": "FSL_8812.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/I0Nw3fN1L8jsVdxPoeeFaj7IupgckPcX_g6eklf5pi8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDVlMmQ2YTBhN2IwMDAxODE5N2VhLmpwZWc.webp",
       "contentId": "4zZoAOgp3YxwRD1M4nxRENyvDWKLVJ1R"
@@ -2297,7 +2297,7 @@
       "code3": "WIN",
       "fototreeName": "Paket Minggu Juli",
       "filename": "WIN_0969.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/oe12gHtzvWkApDM2LZEEPhCxsmvNfSSlNp9WPXYuQQE/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDc1NDg2YzFhODEwMDAxOWQ4MDU4LmpwZWc.webp",
       "contentId": "4zZoAOgp3YxwRD1KD0ZDENyvDWKLVJ1R"
@@ -4063,7 +4063,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-28T02:28:36.480Z",
+  "updatedAt": "2026-12-28T02:38:36.454Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
