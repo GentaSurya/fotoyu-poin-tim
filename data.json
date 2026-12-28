@@ -97,12 +97,12 @@
         8,
         1,
         10,
-        8,
+        9,
         0,
         0,
         0
       ],
-      "totalPoints": 27
+      "totalPoints": 28
     },
     {
       "name": "FERMAN",
@@ -123,12 +123,12 @@
         12,
         6,
         12,
-        6,
+        7,
         0,
         0,
         0
       ],
-      "totalPoints": 36
+      "totalPoints": 37
     },
     {
       "name": "YONA",
@@ -136,12 +136,12 @@
         10,
         4,
         37,
-        7,
+        8,
         0,
         0,
         0
       ],
-      "totalPoints": 58
+      "totalPoints": 59
     },
     {
       "name": "YUBI",
@@ -158,6 +158,54 @@
     }
   ],
   "history": [
+    {
+      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612282968B5xHGB:ngZPDrmL1yVGON11bloWEaqXAYQboOJp",
+      "transactionDateIso": "2026-12-28T05:15:27.853Z",
+      "transactionDateLocal": "2026-12-28",
+      "saleType": "photo",
+      "memberNames": [
+        "JUNI"
+      ],
+      "code3": "JNI",
+      "fototreeName": "Paket Jumat Juli",
+      "filename": "JNI_9033.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/MhHthyf_iPG4Dh-oegLvRmMGgI51kRXCLgBu6Q2NuWo/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyY2U4NWU5ZTJmMWEwMDAxOTI0NDY2LmpwZWc.webp",
+      "contentId": "ngZPDrmL1yVGON11bloWEaqXAYQboOJp"
+    },
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612281153aWjrka:XbPKvmL0Nx4Gp1556LQRw679WVrMaRBD",
+      "transactionDateIso": "2026-12-28T05:13:34.896Z",
+      "transactionDateLocal": "2026-12-28",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "Paket Kamis Juli",
+      "filename": "WIN_0766.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/q8ZvERXiC47uGZ6zVUQ_HbJTnuhW_1TCf47EAeZwghM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyY2U4NTEwZTkzNzEwMDAxOWFjYTZiLmpwZWc.webp",
+      "contentId": "XbPKvmL0Nx4Gp1556LQRw679WVrMaRBD"
+    },
+    {
+      "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612285710XbNXbv:N4Oz2gq8LdxEVZ1BVYbBEPYBvXj1K3oV",
+      "transactionDateIso": "2026-12-28T05:07:41.452Z",
+      "transactionDateLocal": "2026-12-28",
+      "saleType": "photo",
+      "memberNames": [
+        "FENDI"
+      ],
+      "code3": "ACE",
+      "fototreeName": "Paket Senin Juli",
+      "filename": "ACE_5711.JPG",
+      "status": "PENDING",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/evEqm30XOPydKc8iKoYOa0m-JpdMr3fgoBP8dTLkYuc/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMWVlZWU4NmRjYWIwMDAxNGM4YTExLmpwZWc.webp",
+      "contentId": "N4Oz2gq8LdxEVZ1BVYbBEPYBvXj1K3oV"
+    },
     {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612286244aOsLe3:WXxR0bzyMe3GmWA4lDjjk7YPNVl58mQO",
       "transactionDateIso": "2026-12-28T05:03:26.342Z",
@@ -4303,7 +4351,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-28T05:06:23.388Z",
+  "updatedAt": "2026-12-28T05:18:47.685Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
