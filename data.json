@@ -84,12 +84,12 @@
         0,
         1,
         10,
-        0,
+        2,
         0,
         0,
         0
       ],
-      "totalPoints": 11
+      "totalPoints": 13
     },
     {
       "name": "FENDI",
@@ -169,10 +169,28 @@
       "code3": "O2H",
       "fototreeName": "Paket Jumat Juni",
       "filename": "O2H_1869.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/CMcZb4hAayK7psULPyH_UHwNHCVr7gVu-a47Gt31Zyw/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDdkNWExMmUzMTAwMDAxY2FiNTM0LmpwZWc.webp",
       "contentId": "RyWeJMQlqOdkDj1Q7Xd6G4m2n5xB806N"
+    },
+    {
+      "id": "pkg:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612283015zAWXZD:pkg",
+      "transactionDateIso": "2026-12-28T13:26:56.793Z",
+      "transactionDateLocal": "2026-12-28",
+      "saleType": "package",
+      "memberNames": [
+        "FAISAL"
+      ],
+      "code3": "FSL, GEN, MKS",
+      "fototreeName": "Paket Minggu Juli",
+      "filename": "12 foto klaim",
+      "status": "WAITING_HIRES",
+      "points": 2,
+      "poolPoints": 7,
+      "participantCount": 3,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/_jKVdPdQRuLlLvVgt3tLEppFNS8Ln9QPEqTPq8jvGVo/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDgyMGJjNjY4ZTAwMDAxY2Y4YTM0LmpwZWc.webp",
+      "contentId": "XOlBnJYA0dKEnRPQa44JEmaZ34pz1PxM"
     },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612287690wngaIA:oVK7jM90WPxG6jPPgbraGXrmJdYvg23y",
@@ -345,7 +363,7 @@
       "code3": "WIN",
       "fototreeName": "Paket Minggu Juli",
       "filename": "WIN_7065.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/CeKSDHw_vHCBWj0mpJoZoQVhFRS4WYUSpIoPu-dPDcA/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDYwZjFmMjU0YzkwMDAxMTE1MmQ0LmpwZWc.webp",
       "contentId": "jbxQ2Pa4pJWEjRK33662Eor3B89ROy1Y"
@@ -4559,7 +4577,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-28T14:13:08.354Z",
+  "updatedAt": "2026-12-28T14:23:08.504Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
