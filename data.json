@@ -45,12 +45,12 @@
         1,
         0,
         2,
-        2,
+        3,
         0,
         0,
         0
       ],
-      "totalPoints": 5
+      "totalPoints": 6
     },
     {
       "name": "ASEP",
@@ -58,12 +58,12 @@
         6,
         1,
         13,
-        6,
+        7,
         0,
         0,
         0
       ],
-      "totalPoints": 26
+      "totalPoints": 27
     },
     {
       "name": "DARMA",
@@ -71,12 +71,12 @@
         1,
         12,
         31,
-        6,
+        7,
         0,
         0,
         0
       ],
-      "totalPoints": 50
+      "totalPoints": 51
     },
     {
       "name": "FAISAL",
@@ -159,6 +159,54 @@
   ],
   "history": [
     {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612287748tkb4iN:RyWeJMQlqOdkDj1Q7Xd6G4m2n5xB806N",
+      "transactionDateIso": "2026-12-28T13:34:04.445Z",
+      "transactionDateLocal": "2026-12-28",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "O2H",
+      "fototreeName": "Paket Jumat Juni",
+      "filename": "O2H_1869.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/CMcZb4hAayK7psULPyH_UHwNHCVr7gVu-a47Gt31Zyw/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDdkNWExMmUzMTAwMDAxY2FiNTM0LmpwZWc.webp",
+      "contentId": "RyWeJMQlqOdkDj1Q7Xd6G4m2n5xB806N"
+    },
+    {
+      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612287690wngaIA:oVK7jM90WPxG6jPPgbraGXrmJdYvg23y",
+      "transactionDateIso": "2026-12-28T12:30:49.906Z",
+      "transactionDateLocal": "2026-12-28",
+      "saleType": "photo",
+      "memberNames": [
+        "ALDAN"
+      ],
+      "code3": "ALD",
+      "fototreeName": "Paket Kamis Juni",
+      "filename": "ALD_2263.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Gi6wWoH28JFA87qoNDBuAFI1_5fSV5bsut8A0LDy-ds/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyY2VjNDZjYmExM2MwMDAxOGI3M2U0LmpwZWc.webp",
+      "contentId": "oVK7jM90WPxG6jPPgbraGXrmJdYvg23y"
+    },
+    {
+      "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:f76338e6-9c80-4be3-b3b7-1fd4385d4f6b:2612280429gdMbgw:aBgl14JvxKOw0Xvvn31MwyPZeYjN7bp0",
+      "transactionDateIso": "2026-12-28T12:13:58.423Z",
+      "transactionDateLocal": "2026-12-28",
+      "saleType": "photo",
+      "memberNames": [
+        "ASEP"
+      ],
+      "code3": "SAA",
+      "fototreeName": "Momenmu",
+      "filename": "SAA_6100.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/uiEHnF8orsJ1r0Sy-3Fexhk6O54DBd5F4kuaGD0wCwk/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9KNG9BT1phMDg2Qld3bzlObUtORVJ5ZE03ZUQ5Z3JqTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmFlMzE3MDU0NWEyN2EwMDAxN2JiMDNhLmpwZWc.webp",
+      "contentId": "aBgl14JvxKOw0Xvvn31MwyPZeYjN7bp0"
+    },
+    {
       "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612286562rY4Uqj:Xdjv70WpeODE8DzJKKoBEPLAyb8xVBQz",
       "transactionDateIso": "2026-12-28T11:03:49.535Z",
       "transactionDateLocal": "2026-12-28",
@@ -217,7 +265,7 @@
       "code3": "JNI",
       "fototreeName": "Paket Minggu Juli",
       "filename": "JNI_2816.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/rO8xBPaf72LH5uZZ9W_l4vKmqPtAjl5D-wWpK4n73Uw/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDYyOTcyYTQ4MzEwMDAxNzMyM2YyLmpwZWc.webp",
       "contentId": "qAlL0yW384VEaL7d14YykYZB5dKRz6e1"
@@ -233,7 +281,7 @@
       "code3": "JNI",
       "fototreeName": "Paket Minggu Juli",
       "filename": "JNI_1645.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/rgYJ4OjWTcg1mv6WgOL9oJvUDCCJdeRI08IC6d94cRQ/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDYxMWM3YjRmNjgwMDAxYjQ0ZTg1LmpwZWc.webp",
       "contentId": "a1vg0n4YxAKkP1p9OKoVERdBZeMNPQLJ"
@@ -249,7 +297,7 @@
       "code3": "YBI",
       "fototreeName": "Paket Minggu Juli",
       "filename": "YBI_3462.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/tw8nxX83JBp8BmOWWZPWEB00w2-j84BU1aw99PMETc4/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDc5YTlmODlhNzQwMDAxZDJmZDg0LmpwZWc.webp",
       "contentId": "QB420VWgMpdEL1Ojl87zGAvyoY5K18qO"
@@ -265,7 +313,7 @@
       "code3": "O2H",
       "fototreeName": "Paket Jumat Juni",
       "filename": "O2H_3418.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/hGbVRS1OuZDnwi7WytuCPFlPR8OS2DRz4Kxzsp3-LBA/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDgyY2JmODlhNzQwMDAxZDQ4NTc1LmpwZWc.webp",
       "contentId": "4zZoAOgp3YxwRD1mlnVRENyvDWKLVJ1R"
@@ -313,7 +361,7 @@
       "code3": "ACE",
       "fototreeName": "Paket Minggu Juli",
       "filename": "ACE_1887.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/U4-DFbM6-hx9cHBKtL4keqC6nuMQVri8Qeov80mmqLA/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDZkZjcxMDgyMjcwMDAxMjA5ZjI3LmpwZWc.webp",
       "contentId": "xa0V4y19jnKwKr48KbAeG5dXDbZWo7lY"
@@ -377,7 +425,7 @@
       "code3": "O2H",
       "fototreeName": "Paket Jumat Juni",
       "filename": "O2H_7726.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/mKeW53eA57oKk5dCdNX7TMx7Rf9aQXK9kZecbA7OhPs/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDdlZDZhNmI5YTkwMDAxNTM3YzIxLmpwZWc.webp",
       "contentId": "WXxR0bzyMe3GmWA4lDjjk7YPNVl58mQO"
@@ -393,7 +441,7 @@
       "code3": "O2H",
       "fototreeName": "Paket Jumat Juni",
       "filename": "O2H_7736.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/gXNFaartD61iWxKpxTia2MB8mNE_O9SNGrHIdUKqKPg/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDdlZDdkYjBiMTMwMDAxNGM5YmIxLmpwZWc.webp",
       "contentId": "PJrOWmn72KqkZ4yRY3Q1GavbegDy6Ml8"
@@ -873,7 +921,7 @@
       "code3": "ACE",
       "fototreeName": "Paket Jumat Juni",
       "filename": "ACE_2324.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/LDq8EZBmsVCfScmc_y2754rnDnttwOPfLv1o97etxF8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDc4MmJlODljNGEwMDAxYjRhMmY5LmpwZWc.webp",
       "contentId": "RyWeJMQlqOdkDj1e9oeaG4m2n5xB806N"
@@ -905,7 +953,7 @@
       "code3": "O2H",
       "fototreeName": "Paket Jumat Juni",
       "filename": "O2H_3994.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/2nJka33dWaHK8E-RREqNW3GPtEwJuJvtZ7oQPXWBsHE/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDgwOTJhYmNkN2EwMDAxYTY5OGEyLmpwZWc.webp",
       "contentId": "R3pDjnZbyaPwrobVa8DnkW0NJ6Lr9lBo"
@@ -1049,7 +1097,7 @@
       "code3": "O2H",
       "fototreeName": "Paket Jumat Juni",
       "filename": "O2H_2638.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/hQdwFFbCyn3KIXDxYTRZ6b3eHG9qyH3k4gOlsUcqCn0/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMTE1MTc4ODNhZGQwMDAxOWEzNGY5LmpwZWc.webp",
       "contentId": "r6v4DPWYO5gkAn1qdl7ZEa7mx9KoZpbe"
@@ -1177,7 +1225,7 @@
       "code3": "WIN",
       "fototreeName": "Paket Minggu Juli",
       "filename": "WIN_8158.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/V1g7RV0UwmR49g1PPsFYxN080vReZ82kE291ZERKqLg/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDU2YTRhMDE5ZjUwMDAxNWYzMTM2LmpwZWc.webp",
       "contentId": "Rq71Qovb0eAkN6yRmxxokjp2WdDBym9O"
@@ -1193,7 +1241,7 @@
       "code3": "O2H",
       "fototreeName": "Paket Jumat Juni",
       "filename": "O2H_3192.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/4RxgjxlBIx8lKsanr6RgX14p48JTPo8xAZtNWpVDhjQ/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDdkYWMyYTQ4MzEwMDAxN2ExMzAzLmpwZWc.webp",
       "contentId": "6yZDMYRevzbE9QJ7XWZOE1W4x2gAqXO9"
@@ -1225,7 +1273,7 @@
       "code3": "O2H",
       "fototreeName": "Paket Jumat Juni",
       "filename": "O2H_3334.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/mi7Kkbbr4viay723dWXwMt2U5C9oAbzWiRzV16sDCXk/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDgwNmIyYmRiZGQwMDAxYmZiMWM3LmpwZWc.webp",
       "contentId": "3bJnYWrvK6OEJ4pxJ6l5wlmaVBxXZqjz"
@@ -3145,7 +3193,7 @@
       "code3": "YBI",
       "fototreeName": "Paket Senin Juli",
       "filename": "YBI_4108.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/7wNzGyndnt2UI2E5STextcOiQSr4QuIYleWeIHXowYU/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwM2I4ODhhNjQ4YzkwMDAxMjQ1YjI5LmpwZWc.webp",
       "contentId": "6yZDMYRevzbE9QXoVM66E1W4x2gAqXO9"
@@ -3161,7 +3209,7 @@
       "code3": "YBI",
       "fototreeName": "Paket Sabtu Juli",
       "filename": "YBI_5565.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/CZJ4QVNUCzh6kUVerPfaZOkkhwyyQru7Js0HqzmeHm8/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyZmMwNDg2ZGJhNzAwMDAxZjNjMGFiLmpwZWc.webp",
       "contentId": "B9MLZxR38j7E37xdyPglEmJzn2vy1l6a"
@@ -3177,7 +3225,7 @@
       "code3": "FMN",
       "fototreeName": "Paket Sabtu Juli",
       "filename": "FMN_1860.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/TQVrQQFHjGwG1S0HOL9WE_9R0r2z_JRwCYfs-4Jb4BE/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyZjhmZjA1NTFkNGYwMDAxODc5ZDdjLmpwZWc.webp",
       "contentId": "N4Oz2gq8LdxEVZq0jgZOEPYBvXj1K3oV"
@@ -3193,7 +3241,7 @@
       "code3": "JNI",
       "fototreeName": "Paket Jumat Juli",
       "filename": "JNI_3696.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Pl_cu_B8yH4DDSmwKFVCQuxh2V1ilMXybmyiin11FKM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyZjhmZjgwZDZiMTQwMDAxYmQxYWE0LmpwZWc.webp",
       "contentId": "QB420VWgMpdEL1OxQx71GAvyoY5K18qO"
@@ -3209,7 +3257,7 @@
       "code3": "O2H",
       "fototreeName": "Paket Sabtu Juli",
       "filename": "O2H_7414.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/fzyHaG9Be_MCmN73zR4XmwJ3snHWo4P9v069fqq0vp8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyZjEyNmY0NDIxMDAwMDAxYWNmMTNmLmpwZWc.webp",
       "contentId": "xa0V4y19jnKwKr4WdxdnG5dXDbZWo7lY"
@@ -3225,7 +3273,7 @@
       "code3": "JNI",
       "fototreeName": "Desa Adat Sanur",
       "filename": "JNI_1702.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/a01bYwazCk44WZnubWjcBE2XNR0LflsbUp6C3B0oJiM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyZGMxNDJhZWM3ZWEwMDAxYzQ1ZjY4LmpwZWc.webp",
       "contentId": "gM1YO8Lo3nVGb3eabPazwx50lbAdXQRv"
@@ -3241,7 +3289,7 @@
       "code3": "YBI",
       "fototreeName": "Desa Adat Sanur",
       "filename": "YBI_9031.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/dmgH5TJ9KxcC5sVKYyhd3zHNbmzlqzoTopmYNf1szy8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyZGNkMWU2NDkxYjAwMDAxMDcxMzI2LmpwZWc.webp",
       "contentId": "5mgZbM0DyoWGQPYv9l1jEn4Bap2N8P3Q"
@@ -3257,7 +3305,7 @@
       "code3": "MAA",
       "fototreeName": "Paket Jumat Juli",
       "filename": "MAA_1363.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/TG3eCqyeEeHwNoMioHEhM02FjORQzQ4efZ6_iNUBc6E/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmFlZGIwOTJjN2M5MDUwMDAxZDhlMzBjLmpwZWc.webp",
       "contentId": "Zred57vjp8BGXg6XmDqzEDNA29LM0xal"
@@ -3273,7 +3321,7 @@
       "code3": "V2H",
       "fototreeName": "-",
       "filename": "V2H_0867.mp4",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 2,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/gi_xJnFXlSag0q9IHPMyhF5RyvIZT4mUCQYZJDVh_Hg/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvdmlkZW9zL29yaWdpbmFsL3RodW1ibmFpbC82YjJmMTUwZWM2NjhlMDAwMDFiNWRiZjEuanBn.webp",
       "contentId": "QyPgMRXZq6NwzO4pnag3k59K7zWYan2V"
@@ -3769,7 +3817,7 @@
       "code3": "FMN",
       "fototreeName": "Desa Adat Sanur",
       "filename": "FMN_0781.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/7OBFFkBI4Q4f6xf9Za4oBUdvEVi54kordPYKy1fgYe8/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyZTYwOWU2ZGJhNzAwMDAxZGQ5MWYyLmpwZWc.webp",
       "contentId": "XbPKvmL0Nx4Gp15aXL0Ww679WVrMaRBD"
@@ -3801,7 +3849,7 @@
       "code3": "JNI",
       "fototreeName": "Desa Adat Sanur",
       "filename": "JNI_5801.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/TFeYlK1p9VIMzaXRk3RX2dF9AtR3Savyhwv-n-gQbeQ/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyZTc4MTkzNzFjYjMwMDAxOTQ4MTIyLmpwZWc.webp",
       "contentId": "B9MLZxR38j7E37xPj869EmJzn2vy1l6a"
@@ -3817,7 +3865,7 @@
       "code3": "SAA",
       "fototreeName": "Paket Jumat Juli",
       "filename": "SAA_2209.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/YijAWfoTSsEQ1A3F0DHBiHvmxp8CMCoMC8XpM-DL3b0/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyZGI0OWQwZTkzNzEwMDAxYWE2NWRlLmpwZWc.webp",
       "contentId": "qAlL0yW384VEaL7zbW6YkYZB5dKRz6e1"
@@ -4511,7 +4559,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-28T11:08:33.475Z",
+  "updatedAt": "2026-12-28T13:39:58.475Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
