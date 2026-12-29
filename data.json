@@ -98,11 +98,11 @@
         1,
         10,
         11,
-        0,
+        1,
         0,
         0
       ],
-      "totalPoints": 30
+      "totalPoints": 31
     },
     {
       "name": "FERMAN",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612293911LDi3yV:jbxQ2Pa4pJWEjRQANLQAEor3B89ROy1Y",
+      "transactionDateIso": "2026-12-29T15:07:37.976Z",
+      "transactionDateLocal": "2026-12-29",
+      "saleType": "photo",
+      "memberNames": [
+        "FENDI"
+      ],
+      "code3": "ACE",
+      "fototreeName": "Paket Minggu Juli",
+      "filename": "ACE_9110.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/0EF2GnmSiCgE6JxabE8RUUBTXtO_8z6HIMpk9xsHu6Y/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyNzQ0ZmU4MDlhNGUwMDAxY2UxYTcxLmpwZWc.webp",
+      "contentId": "jbxQ2Pa4pJWEjRQANLQAEor3B89ROy1Y"
+    },
     {
       "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612296138jyAlwc:a1vg0n4YxAKkP1M1zWPxERdBZeMNPQLJ",
       "transactionDateIso": "2026-12-29T14:10:33.585Z",
@@ -1451,7 +1467,7 @@
       "code3": "SAA",
       "fototreeName": "Paket Senin Juli",
       "filename": "SAA_4482.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/4Qp2eBfVIi2HNOmjmegv6J3-rHbzUD8sH5AqqfbOUd4/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwNmJkYTU0ZjA5MTUwMDAxNTFlNjZmLmpwZWc.webp",
       "contentId": "XbPKvmL0Nx4Gp1Xe4LjPw679WVrMaRBD"
@@ -5009,7 +5025,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-29T14:45:05.350Z",
+  "updatedAt": "2026-12-29T15:27:12.299Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
