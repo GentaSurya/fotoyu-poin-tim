@@ -138,10 +138,10 @@
         37,
         9,
         2,
-        0,
+        1,
         0
       ],
-      "totalPoints": 62
+      "totalPoints": 63
     },
     {
       "name": "YUBI",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612299242hFSXP6:XbPKvmL0Nx4Gp1Q9b95Jw679WVrMaRBD",
+      "transactionDateIso": "2026-12-29T23:21:34.976Z",
+      "transactionDateLocal": "2026-12-30",
+      "saleType": "photo",
+      "memberNames": [
+        "YONA"
+      ],
+      "code3": "WIN",
+      "fototreeName": "Paket Rabu Juli",
+      "filename": "WIN_8940.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/w92g5Xb6QDeN54VI8AU6Jj9at34Bjy2TdSFeCjO38Gc/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzNDNmMjU5YzlkZjUwMDAxOTI0ODYwLmpwZWc.webp",
+      "contentId": "XbPKvmL0Nx4Gp1Q9b95Jw679WVrMaRBD"
+    },
     {
       "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612295399TUCqau:a1vg0n4YxAKkP1pZx9aPERdBZeMNPQLJ",
       "transactionDateIso": "2026-12-29T22:47:08.618Z",
@@ -1483,7 +1499,7 @@
       "code3": "ALD",
       "fototreeName": "Paket Minggu Juli",
       "filename": "ALD_4590.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/cxfkcKvROFMBub288UqOi0dmEhCp2yaSOzDaBYgci2Y/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmFlNjk4OTAwZjRhNzMwMDAxNGUxY2RkLmpwZWc.webp",
       "contentId": "B9MLZxR38j7E37mN5O8DEmJzn2vy1l6a"
@@ -5105,7 +5121,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-29T23:05:58.470Z",
+  "updatedAt": "2026-12-29T23:24:39.366Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
