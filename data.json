@@ -111,11 +111,11 @@
         8,
         10,
         3,
-        7,
+        8,
         0,
         0
       ],
-      "totalPoints": 38
+      "totalPoints": 39
     },
     {
       "name": "JUNI",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:9e950c09-a7b0-4444-ad41-7ea117c53709:2612291252j5NUT7:rPbMo71avnYwMQ1vr0zYweOALWNqRQd3",
+      "transactionDateIso": "2026-12-29T13:23:47.859Z",
+      "transactionDateLocal": "2026-12-29",
+      "saleType": "photo",
+      "memberNames": [
+        "FERMAN"
+      ],
+      "code3": "FMN",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "FMN_0482.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/67iAT2_8R3sHc89NXoSSq6vJXaX9Um6mJ3iBZKtGals/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyZGM1NzE2ZGJhNzAwMDAxZDA1MjNkLmpwZWc.webp",
+      "contentId": "rPbMo71avnYwMQ1vr0zYweOALWNqRQd3"
+    },
     {
       "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612291223jHSokx:XbPKvmL0Nx4Gp1Qo32mWw679WVrMaRBD",
       "transactionDateIso": "2026-12-29T13:16:39.257Z",
@@ -569,7 +585,7 @@
       "code3": "FSL, GEN, MKS",
       "fototreeName": "Paket Minggu Juli",
       "filename": "13 foto klaim",
-      "status": "WAITING_HIRES",
+      "status": "COMPLETED",
       "points": 2,
       "poolPoints": 7,
       "participantCount": 3,
@@ -1403,7 +1419,7 @@
       "code3": "SAA",
       "fototreeName": "Paket Senin Juli",
       "filename": "SAA_4482.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/4Qp2eBfVIi2HNOmjmegv6J3-rHbzUD8sH5AqqfbOUd4/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIwNmJkYTU0ZjA5MTUwMDAxNTFlNjZmLmpwZWc.webp",
       "contentId": "XbPKvmL0Nx4Gp1Xe4LjPw679WVrMaRBD"
@@ -4961,7 +4977,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-29T13:18:27.228Z",
+  "updatedAt": "2026-12-29T13:28:27.171Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
