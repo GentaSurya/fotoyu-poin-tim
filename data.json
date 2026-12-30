@@ -681,7 +681,7 @@
       "code3": "JNI",
       "fototreeName": "Desa Adat Sanur",
       "filename": "JNI_7434.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/X87bZI6DKP6s_oS0fXXD5b0mVNp3xyPVfQI5x5PlhuE/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMzkyZTk4NmRjYWIwMDAxNjcyZjM4LmpwZWc.webp",
       "contentId": "nbAW2zjK6gVGyAM6pAlYG0RL8O1o94p7"
@@ -5505,7 +5505,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-30T14:00:38.972Z",
+  "updatedAt": "2026-12-30T14:10:38.994Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
