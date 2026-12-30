@@ -969,7 +969,7 @@
       "code3": "FMN",
       "fototreeName": "Paket Senin Juli",
       "filename": "FMN_3407.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/cgmUJcznWrSo0unA2_dcI-NNEJe-l5i7iypmQ30r-Po/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMjM4ZWQ5MTVjMWUwMDAxODhmNmMyLmpwZWc.webp",
       "contentId": "4oAOZa086BWwo9yN2QgvERydM7eD9grj"
@@ -5601,7 +5601,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-30T15:52:03.345Z",
+  "updatedAt": "2026-12-30T16:02:03.097Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
