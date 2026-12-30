@@ -60,10 +60,10 @@
         13,
         7,
         0,
-        3,
+        4,
         0
       ],
-      "totalPoints": 30
+      "totalPoints": 31
     },
     {
       "name": "DARMA",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612309668F56vUM:VbJK6MPQD4eG1xo4np8WEdj9mlOR3yoL",
+      "transactionDateIso": "2026-12-30T06:44:47.577Z",
+      "transactionDateLocal": "2026-12-30",
+      "saleType": "photo",
+      "memberNames": [
+        "ASEP"
+      ],
+      "code3": "SAA",
+      "fototreeName": "Paket Rabu Juli",
+      "filename": "SAA_3363.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/TAI0asdLsxrRphIllL4rnvH_24xoVkmOXOsTZ9W-_xM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzNDRjYjc5MTVjMWUwMDAxYjQ5MmYxLmpwZWc.webp",
+      "contentId": "VbJK6MPQD4eG1xo4np8WEdj9mlOR3yoL"
+    },
     {
       "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612302625bf5s2P:blZMQPLq4mnkdlAg1xZ9kjrzK5Nx3BA1",
       "transactionDateIso": "2026-12-30T06:16:35.520Z",
@@ -489,7 +505,7 @@
       "code3": "FMN",
       "fototreeName": "Desa Adat Sanur",
       "filename": "FMN_0482.JPG",
-      "status": "WAITING_HIRES",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/67iAT2_8R3sHc89NXoSSq6vJXaX9Um6mJ3iBZKtGals/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyZGM1NzE2ZGJhNzAwMDAxZDA1MjNkLmpwZWc.webp",
       "contentId": "rPbMo71avnYwMQ1vr0zYweOALWNqRQd3"
@@ -5297,7 +5313,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-30T06:36:57.447Z",
+  "updatedAt": "2026-12-30T07:01:59.459Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
