@@ -2571,7 +2571,7 @@
       "code3": "SAA",
       "fototreeName": "Momenmu",
       "filename": "SAA_9705.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/FU16AfOrQayocVejr2-PkjBalAjyg9FrPczRF_fBxbQ/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9KNG9BT1phMDg2Qld3bzlObUtORVJ5ZE03ZUQ5Z3JqTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmFkZDY5NzcxYzQwMWMwMDAxZDg1NWM0LmpwZWc.webp",
       "contentId": "4zZoAOgp3YxwRDrx5Z32ENyvDWKLVJ1R"
@@ -5377,7 +5377,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-30T08:22:05.170Z",
+  "updatedAt": "2026-12-30T08:32:04.678Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
