@@ -169,7 +169,7 @@
       "code3": "SAA",
       "fototreeName": "Paket Rabu Juli",
       "filename": "SAA_2924.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/w7xMnL2gKFhX__h6Sox8mRcUpvZMPuOdcEwVJksMmyk/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzNDRjOWM1OTY3YzAwMDAxMWEwNTNlLmpwZWc.webp",
       "contentId": "blZMQPLq4mnkdlAg1xZ9kjrzK5Nx3BA1"
@@ -185,7 +185,7 @@
       "code3": "YBI",
       "fototreeName": "Paket Rabu Juli",
       "filename": "YBI_5036.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/CROIRw-7h1SS7F9biUd8d1hHb5cTGY9xtBq-Z-uJih8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzNDYxM2E1OTY3YzAwMDAxMjE0MmMxLmpwZWc.webp",
       "contentId": "a1vg0n4YxAKkP1MxzO8rERdBZeMNPQLJ"
@@ -329,7 +329,7 @@
       "code3": "YBI",
       "fototreeName": "Paket Rabu Juli",
       "filename": "YBI_5713.JPG",
-      "status": "WAITING_HIRES",
+      "status": "PENDING",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/bAnJKGoFvJ22FIeuo_3y2uMmK_ZFaqcWIMyImS9zh3c/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzNDQ3ZmM1OTY3YzAwMDAxMTg1NWZjLmpwZWc.webp",
       "contentId": "QB420VWgMpdEL1M7gayLGAvyoY5K18qO"
@@ -5297,7 +5297,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-30T06:16:57.520Z",
+  "updatedAt": "2026-12-30T06:26:58.255Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
