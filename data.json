@@ -73,10 +73,10 @@
         31,
         8,
         5,
-        4,
+        6,
         0
       ],
-      "totalPoints": 61
+      "totalPoints": 63
     },
     {
       "name": "FAISAL",
@@ -158,6 +158,38 @@
     }
   ],
   "history": [
+    {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612305838dKXROB:blZMQPLq4mnkdlWd10qDkjrzK5Nx3BA1",
+      "transactionDateIso": "2026-12-30T14:46:20.869Z",
+      "transactionDateLocal": "2026-12-30",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "O2H",
+      "fototreeName": "Paket Jumat Juli",
+      "filename": "O2H_1306.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/r0r2CORzy1zK-NuNk9JbwiWNvO4PPx1b396JZsaRg-I/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyZGJkZDFjYmExM2MwMDAxOWUyYzlhLmpwZWc.webp",
+      "contentId": "blZMQPLq4mnkdlWd10qDkjrzK5Nx3BA1"
+    },
+    {
+      "id": "item:55aac1c0-fe7c-4a2d-833b-06583564c9c0:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612304838tgUQ4c:7mnMVX8o2Aak4QNldJ1YE6p54ZY3zbQJ",
+      "transactionDateIso": "2026-12-30T14:43:57.198Z",
+      "transactionDateLocal": "2026-12-30",
+      "saleType": "photo",
+      "memberNames": [
+        "DARMA"
+      ],
+      "code3": "O2H",
+      "fototreeName": "Paket Jumat Juni",
+      "filename": "O2H_6681.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/AlTdZLphq6hVYEKGhlNcY-3pFWeJGTbVaUvv8fQ_yW4/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDgxMmZhZGNmZjkwMDAxMzYzYzNjLmpwZWc.webp",
+      "contentId": "7mnMVX8o2Aak4QNldJ1YE6p54ZY3zbQJ"
+    },
     {
       "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612304938dLgpBf:Od4xMa526o0GgzrWOz4VEDy9mQjWZ8Ye",
       "transactionDateIso": "2026-12-30T14:20:47.797Z",
@@ -1113,7 +1145,7 @@
       "code3": "O2H",
       "fototreeName": "Paket Jumat Juni",
       "filename": "O2H_3903.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/3tuu5r6nZgjfnXbyTN3uMEiYAI927Ohn3dAjYYOFtgM/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzMDg3YTc2YzFhODEwMDAxYTA4YmViLmpwZWc.webp",
       "contentId": "r6v4DPWYO5gkAn185DLOEa7mx9KoZpbe"
@@ -5537,7 +5569,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-30T14:40:38.877Z",
+  "updatedAt": "2026-12-30T14:50:38.990Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
