@@ -87,9 +87,9 @@
         2,
         2,
         3,
-        0
+        1
       ],
-      "totalPoints": 18
+      "totalPoints": 19
     },
     {
       "name": "FENDI",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:af502dad-c156-4bd0-8213-b202d82151c6:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612318589oqvqVQ:a1vg0n4YxAKkP1xVW1BdERdBZeMNPQLJ",
+      "transactionDateIso": "2026-12-31T03:58:07.770Z",
+      "transactionDateLocal": "2026-12-31",
+      "saleType": "photo",
+      "memberNames": [
+        "FAISAL"
+      ],
+      "code3": "FSL",
+      "fototreeName": "NTB Run 2026",
+      "filename": "FSL_3006.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/SuNz3w3i91xmzis1cyBhAtBoW6aYISDPco9gaD5cIRc/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIxZGUyZDljZDQ3ZjgwMDAxMDA1MTZlLmpwZWc.webp",
+      "contentId": "a1vg0n4YxAKkP1xVW1BdERdBZeMNPQLJ"
+    },
     {
       "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:9e950c09-a7b0-4444-ad41-7ea117c53709:2612319191wTUntT:qAlL0yW384VEaLKvALOXkYZB5dKRz6e1",
       "transactionDateIso": "2026-12-31T03:46:10.459Z",
@@ -5761,7 +5777,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-31T03:57:21.228Z",
+  "updatedAt": "2026-12-31T04:07:21.140Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
