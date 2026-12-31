@@ -48,9 +48,9 @@
         3,
         0,
         1,
-        1
+        2
       ],
-      "totalPoints": 8
+      "totalPoints": 9
     },
     {
       "name": "ASEP",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612314434Y76tyg:4yMZBN7lojWke4aOMr0xwzrR3mbgAQ5O",
+      "transactionDateIso": "2026-12-31T15:16:10.772Z",
+      "transactionDateLocal": "2026-12-31",
+      "saleType": "photo",
+      "memberNames": [
+        "ALDAN"
+      ],
+      "code3": "ALD",
+      "fototreeName": "Paket Minggu Juli",
+      "filename": "ALD_1148.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/3kNfl_5mhXRS0eP5tAu7E7DoVLvLyK4wOPF6NnUSE-8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyN2E2Y2U5ZTJmMWEwMDAxM2U1N2Y1LmpwZWc.webp",
+      "contentId": "4yMZBN7lojWke4aOMr0xwzrR3mbgAQ5O"
+    },
     {
       "id": "item:af502dad-c156-4bd0-8213-b202d82151c6:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612318388aWUuec:5mgZbM0DyoWGQPo3gD83En4Bap2N8P3Q",
       "transactionDateIso": "2026-12-31T14:51:09.077Z",
@@ -6068,7 +6084,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-31T15:08:50.566Z",
+  "updatedAt": "2026-12-31T15:18:50.850Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
