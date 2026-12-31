@@ -113,9 +113,9 @@
         3,
         8,
         2,
-        2
+        3
       ],
-      "totalPoints": 43
+      "totalPoints": 44
     },
     {
       "name": "JUNI",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:9e950c09-a7b0-4444-ad41-7ea117c53709:2612319191wTUntT:qAlL0yW384VEaLKvALOXkYZB5dKRz6e1",
+      "transactionDateIso": "2026-12-31T03:46:10.459Z",
+      "transactionDateLocal": "2026-12-31",
+      "saleType": "photo",
+      "memberNames": [
+        "FERMAN"
+      ],
+      "code3": "FMN",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "FMN_9759.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/hy0ZYIVM3qxek2Tg7a4AcXVP0xtXEJq5y1KPGPd5GVE/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzNWIwYzBhMDg1MmIwMDAxZTE3MmE3LmpwZWc.webp",
+      "contentId": "qAlL0yW384VEaLKvALOXkYZB5dKRz6e1"
+    },
     {
       "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:f76338e6-9c80-4be3-b3b7-1fd4385d4f6b:2612311056KDpIno:6yZDMYRevzbE9QB0mnqRE1W4x2gAqXO9",
       "transactionDateIso": "2026-12-31T03:19:54.528Z",
@@ -5745,7 +5761,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-31T03:37:21.204Z",
+  "updatedAt": "2026-12-31T03:47:21.287Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
