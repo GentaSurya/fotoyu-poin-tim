@@ -113,9 +113,9 @@
         3,
         8,
         2,
-        4
+        5
       ],
-      "totalPoints": 45
+      "totalPoints": 46
     },
     {
       "name": "JUNI",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612310983sJpCBo:5mgZbM0DyoWGQPYjjZjjEn4Bap2N8P3Q",
+      "transactionDateIso": "2026-12-31T08:55:39.561Z",
+      "transactionDateLocal": "2026-12-31",
+      "saleType": "photo",
+      "memberNames": [
+        "FERMAN"
+      ],
+      "code3": "FMN",
+      "fototreeName": "Paket Sabtu Juli",
+      "filename": "FMN_8290.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/w3mRLdLThnXeJMDeM6CW7WecI-3iMEIJJdZujgacTm8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIyZjJjNzM4ZGU3NzEwMDAxNDdhOTE4LmpwZWc.webp",
+      "contentId": "5mgZbM0DyoWGQPYjjZjjEn4Bap2N8P3Q"
+    },
     {
       "id": "item:9c32f1ff-1cc6-4a4f-8847-f0cf87d36514:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612318266f6VnWp:a1vg0n4YxAKkP1p4ReJ2ERdBZeMNPQLJ",
       "transactionDateIso": "2026-12-31T07:48:50.522Z",
@@ -665,7 +681,7 @@
       "code3": "MAA",
       "fototreeName": "Paket Minggu Juli",
       "filename": "MAA_3493.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/Z9ePqXYFsXlN1QOzPbDifgyakblB3iHvQMfcyuu1lbg/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmFlNjdhOTUyODkwODEwMDAxYzc2MGEzLmpwZWc.webp",
       "contentId": "a1vg0n4YxAKkP1oy0mMYERdBZeMNPQLJ"
@@ -1209,7 +1225,7 @@
       "code3": "VFN",
       "fototreeName": "-",
       "filename": "VFN_7196.mp4",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 2,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/pu-7sead-vexP7RT0vLobZj3a0AkzZzDuE1KzojCVMk/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvdmlkZW9zL29yaWdpbmFsL3RodW1ibmFpbC82YjMwNzViNDZjMWE4MTAwMDE5ZDlkZjkuanBn.webp",
       "contentId": "aBgl14JvxKOw0XZJp24MwyPZeYjN7bp0"
@@ -5889,7 +5905,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-31T08:37:01.506Z",
+  "updatedAt": "2026-12-31T09:00:36.354Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
