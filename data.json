@@ -126,9 +126,9 @@
         10,
         10,
         4,
-        1
+        2
       ],
-      "totalPoints": 55
+      "totalPoints": 56
     },
     {
       "name": "YONA",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:81a2bcdd-5506-4b17-b76b-7b1a29cb1cea:72356175-4cb0-43f3-bdfc-d1490ccff6ed:2612313402pFULtR:Xdjv70WpeODE8DopojdXEPLAyb8xVBQz",
+      "transactionDateIso": "2026-12-31T02:58:29.355Z",
+      "transactionDateLocal": "2026-12-31",
+      "saleType": "photo",
+      "memberNames": [
+        "JUNI"
+      ],
+      "code3": "JNI",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "JNI_7001.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/suPlb7fF2VIE1MKph8URENngVi2mhJczqzyE5rhbndI/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9OTXI2djREUFdZTzVna0F5bUsza2E3bXg5S29acGJlVi9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzNTllMDE5MTVjMWUwMDAxZGMyOTlhLmpwZWc.webp",
+      "contentId": "Xdjv70WpeODE8DopojdXEPLAyb8xVBQz"
+    },
     {
       "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:9e950c09-a7b0-4444-ad41-7ea117c53709:2612310098NwlOZq:4yMZBN7lojWke4PXjL6PwzrR3mbgAQ5O",
       "transactionDateIso": "2026-12-31T02:05:58.607Z",
@@ -649,7 +665,7 @@
       "code3": "SAA",
       "fototreeName": "Paket Rabu Juli",
       "filename": "SAA_3925.JPG",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "points": 1,
       "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/WTUbGcRuTbbKi1hGJ83bn2BohvL-hHuxpYV3yXgsItw/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzNDQ2Mzg4OThjYWEwMDAxODViMWFiLmpwZWc.webp",
       "contentId": "qPW7AgNKav4wWbMnRdA2GX2mndozRe93"
@@ -5713,7 +5729,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-31T02:57:21.299Z",
+  "updatedAt": "2026-12-31T03:07:21.243Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
