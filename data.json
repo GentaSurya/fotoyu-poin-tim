@@ -48,9 +48,9 @@
         3,
         0,
         1,
-        0
+        1
       ],
-      "totalPoints": 7
+      "totalPoints": 8
     },
     {
       "name": "ASEP",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:ccf372a4-4972-43c7-853a-13ee81ccd363:4bf5187d-7ccd-42c1-8591-2be608b6c3b5:2612316535ZpkAWx:oVK7jM90WPxG6jYrlWPQGXrmJdYvg23y",
+      "transactionDateIso": "2026-12-31T14:35:25.514Z",
+      "transactionDateLocal": "2026-12-31",
+      "saleType": "photo",
+      "memberNames": [
+        "ALDAN"
+      ],
+      "code3": "ALD",
+      "fototreeName": "Purwokerto Village Run 2026",
+      "filename": "ALD_1216.JPG",
+      "status": "PENDING",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/7nshaPxtHUfg3Xnce8pGL493H7MA5EZiHncEXEd_u-M/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy81WkxKalltQTZvZERiRWxkZWJtRXBSdnh6SzhPUGdRMy9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzNjY4NzdiY2FjMDcwMDAxZGQ3YmIwLmpwZWc.webp",
+      "contentId": "oVK7jM90WPxG6jYrlWPQGXrmJdYvg23y"
+    },
     {
       "id": "item:f4cdac78-9c4d-4b06-a1be-bee94e7292e5:0b54994b-d4cd-4013-8d5a-d27edad90e39:2612319295W5YMKK:Z0AjWQoxgbOExZglv1O8wmzpV8qeY6lP",
       "transactionDateIso": "2026-12-31T14:13:51.922Z",
@@ -6017,7 +6033,7 @@
       "contentId": "jbxQ2Pa4pJWEjRKpB8KNEor3B89ROy1Y"
     }
   ],
-  "updatedAt": "2026-12-31T14:28:50.493Z",
+  "updatedAt": "2026-12-31T14:38:50.546Z",
   "previousWeek": {
     "weekStart": "2026-12-18",
     "weekEnd": "2026-12-24",
