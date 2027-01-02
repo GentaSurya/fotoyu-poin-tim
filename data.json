@@ -69,14 +69,14 @@
       "name": "FERMAN",
       "dailyPoints": [
         0,
-        1,
+        4,
         0,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 1
+      "totalPoints": 4
     },
     {
       "name": "JUNI",
@@ -106,6 +106,54 @@
     }
   ],
   "history": [
+    {
+      "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:9e950c09-a7b0-4444-ad41-7ea117c53709:2701025900b8LR9E:6yZDMYRevzbE9QozKMdOE1W4x2gAqXO9",
+      "transactionDateIso": "2027-01-02T02:10:30.104Z",
+      "transactionDateLocal": "2027-01-02",
+      "saleType": "photo",
+      "memberNames": [
+        "FERMAN"
+      ],
+      "code3": "FMN",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "FMN_2001.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/fHFMmA1-dpRlDKI15UXd9zbUGlQb5yj3_VIu6WlKs7s/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzODUwNDZkMjY4NjUwMDAxNTA1NDJmLmpwZWc.webp",
+      "contentId": "6yZDMYRevzbE9QozKMdOE1W4x2gAqXO9"
+    },
+    {
+      "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:9e950c09-a7b0-4444-ad41-7ea117c53709:2701021022FSybvt:5xLOdKvo49aEBYBXejZ4k0n6BJVQjqWY",
+      "transactionDateIso": "2027-01-02T01:34:28.020Z",
+      "transactionDateLocal": "2027-01-02",
+      "saleType": "photo",
+      "memberNames": [
+        "FERMAN"
+      ],
+      "code3": "FMN",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "FMN_2290.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/peYRfW9i80wt6JKCL1kkX8dkrNPyT3Oj4M6VX2Cv1c4/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzODUwN2JiMDM3NzkwMDAxNWEwMmY2LmpwZWc.webp",
+      "contentId": "5xLOdKvo49aEBYBXejZ4k0n6BJVQjqWY"
+    },
+    {
+      "id": "item:637b5a34-5caa-4b50-a329-76e577f0749c:9e950c09-a7b0-4444-ad41-7ea117c53709:2701024151n6UgOw:jbxQ2Pa4pJWEjRmMq8xoEor3B89ROy1Y",
+      "transactionDateIso": "2027-01-02T01:32:30.154Z",
+      "transactionDateLocal": "2027-01-02",
+      "saleType": "photo",
+      "memberNames": [
+        "FERMAN"
+      ],
+      "code3": "FMN",
+      "fototreeName": "Desa Adat Sanur",
+      "filename": "FMN_4978.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/R1ue2uS-krkN__y1zj9JKde6P95NEuzrZe7V1x2o1E8/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzODRmYTVmOThhMTIwMDAxN2M4YmU1LmpwZWc.webp",
+      "contentId": "jbxQ2Pa4pJWEjRmMq8xoEor3B89ROy1Y"
+    },
     {
       "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2701021312d2tg5i:5mgZbM0DyoWGQPMjbQ20En4Bap2N8P3Q",
       "transactionDateIso": "2027-01-02T01:01:55.521Z",
@@ -411,7 +459,7 @@
       "contentId": "4zZoAOgp3YxwRD1mNnPoENyvDWKLVJ1R"
     }
   ],
-  "updatedAt": "2027-01-02T01:18:17.745Z",
+  "updatedAt": "2027-01-02T02:11:03.052Z",
   "previousWeek": {
     "weekStart": "2026-12-25",
     "weekEnd": "2026-12-31",
@@ -726,7 +774,7 @@
         "code3": "FMN",
         "fototreeName": "Desa Adat Sanur",
         "filename": "FMN_5292.JPG",
-        "status": "PENDING",
+        "status": "COMPLETED",
         "points": 1,
         "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/FzhVZoi1bNiuHkQZKsqa-Oy3886GrOX39rA4OpApsOw/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzNTk2YWE4OThjYWEwMDAxYWE5YzVmLmpwZWc.webp",
         "contentId": "4yMZBN7lojWke4PXjL6PwzrR3mbgAQ5O"
@@ -774,7 +822,7 @@
         "code3": "YBI",
         "fototreeName": "Desa Adat Sanur",
         "filename": "YBI_5190.JPG",
-        "status": "PENDING",
+        "status": "COMPLETED",
         "points": 1,
         "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/tQ6JKrxTYvofz8m_dDW8Eog6GpU3gl5XaGyPPBRVgSE/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy85clJ5V2VKTVFscU9ka0RneXFEdzRtMm41eEI4MDZOTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzNTliZjI5YzlkZjUwMDAxYmQ5ZDlhLmpwZWc.webp",
         "contentId": "blZMQPLq4mnkdlAp7alnkjrzK5Nx3BA1"
