@@ -56,14 +56,14 @@
       "name": "ASEP",
       "dailyPoints": [
         2,
-        0,
+        1,
         0,
         0,
         0,
         0,
         0
       ],
-      "totalPoints": 2
+      "totalPoints": 3
     },
     {
       "name": "DARMA",
@@ -158,6 +158,22 @@
     }
   ],
   "history": [
+    {
+      "id": "item:3b5f96c6-2fc1-4736-aed9-d886867d8e21:f76338e6-9c80-4be3-b3b7-1fd4385d4f6b:27010281145XTss4:4oAOZa086BWwo9o6B2eKERydM7eD9grj",
+      "transactionDateIso": "2027-01-02T00:22:32.593Z",
+      "transactionDateLocal": "2027-01-02",
+      "saleType": "photo",
+      "memberNames": [
+        "ASEP"
+      ],
+      "code3": "SAA",
+      "fototreeName": "Momenmu",
+      "filename": "SAA_4022.JPG",
+      "status": "WAITING_HIRES",
+      "points": 1,
+      "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/PKgrYk2EhKrFYt7lccDyWevSpSogLkNQGVJb-GXUGNw/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9KNG9BT1phMDg2Qld3bzlObUtORVJ5ZE03ZUQ5Z3JqTC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmFlZjA5YjNlYTRjMDAwMDAxOThhYTNlLmpwZWc.webp",
+      "contentId": "4oAOZa086BWwo9o6B2eKERydM7eD9grj"
+    },
     {
       "id": "item:0cf18f30-f9b9-4ed0-9688-30045a5f386d:0b54994b-d4cd-4013-8d5a-d27edad90e39:2701020245jVVzYS:J12QZxalLNvE7lp5D4WaG8mjKqVbnB3P",
       "transactionDateIso": "2027-01-02T00:05:05.885Z",
@@ -463,7 +479,7 @@
       "contentId": "4zZoAOgp3YxwRD1mNnPoENyvDWKLVJ1R"
     }
   ],
-  "updatedAt": "2027-01-02T00:15:40.266Z",
+  "updatedAt": "2027-01-02T00:25:40.534Z",
   "previousWeek": {
     "weekStart": "2026-12-25",
     "weekEnd": "2026-12-31",
@@ -1070,7 +1086,7 @@
         "code3": "FMN",
         "fototreeName": "Desa Adat Sanur",
         "filename": "FMN_6094.JPG",
-        "status": "PENDING",
+        "status": "COMPLETED",
         "points": 1,
         "thumbnailUrl": "https://cfsimgproxy.fototree.com/images/ih0fIhvRjCz9k4MjBb0Jr6wf0HbdcJQTM5gTj5nQgfw/watermark:1:ce:0:0:2/czM6Ly9jZG4uZm90b3l1LmNvbS91c2Vycy9tOU40T3oyZ3E4TGR4RVZsS3oyd1BZQnZYajFLM29WbC9naWZ0LXNob3AvcGhvdG9zL2NvbXByZXNzZWQvNmIzNTk2ZWVkMjY4NjUwMDAxMTg0ZDA4LmpwZWc.webp",
         "contentId": "blZMQPLq4mnkdlAvLpLZkjrzK5Nx3BA1"
